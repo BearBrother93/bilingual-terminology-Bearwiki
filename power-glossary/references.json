@@ -50,6 +50,40 @@
       "evidenceGrade": "C",
       "verifiedAt": "2026-11-08",
       "locator": "Current Transformers"
+    },
+    {
+      "title": "Instrument Transformers - Technical Information and Application Guide",
+      "publisher": "ABB",
+      "url": "https://library.e.abb.com/public/e2462bd7f816437ac1256f9a007629cf/ITTechInfoAppGuide.pdf",
+      "context": "ABB 互感器应用指南明确使用 secondary circuit of the current transformer is accidentally opened，直接印证二次回路与 CT 二次回路断线。",
+      "evidenceGrade": "B",
+      "verifiedAt": "2026-12-04",
+      "locator": "If the secondary circuit of the current transformer is accidentally opened",
+      "page": null,
+      "pageVerified": false,
+      "sourceTermId": 4,
+      "independentlyVerified": true,
+      "sourceType": "原厂技术应用指南",
+      "auditBatch": "二审-Batch02",
+      "supportsFullTerm": true,
+      "evidenceBoundary": "已核实原生专业英文用例；非中英双语直接对照。"
+    },
+    {
+      "title": "Reyrolle 7SR23: High impedance protection relay",
+      "publisher": "Siemens",
+      "url": "https://www.siemens.com/en-us/products/reyrolle/7sr23/",
+      "context": "西门子保护继电器页面明确使用 CT Supervision (CT50) 与 faults in the CT secondary circuit，证实 CT 二次回路及断线监视专业表达。",
+      "evidenceGrade": "B",
+      "verifiedAt": "2026-12-04",
+      "locator": "CT Supervision (CT50) monitors CT secondary wiring and connections / faults in the CT secondary circuit",
+      "page": null,
+      "pageVerified": false,
+      "sourceTermId": 4,
+      "independentlyVerified": true,
+      "sourceType": "原厂产品技术说明",
+      "auditBatch": "二审-Batch02",
+      "supportsFullTerm": true,
+      "evidenceBoundary": "已核实原生专业英文用例；非中英双语直接对照。"
     }
   ],
   "5": [
@@ -61,17 +95,59 @@
       "evidenceGrade": "C",
       "verifiedAt": "2026-11-08",
       "locator": "Potential Transformers"
+    },
+    {
+      "title": "Loss-of-Potential Detection for Generator Relays",
+      "publisher": "Schweitzer Engineering Laboratories (SEL)",
+      "url": "https://selinc.com/api/download/138743/",
+      "context": "SEL 保护论文明确定义 potential transformer (PT) 的 secondary wiring open circuit 及保护告警术语 loss of potential (LOP)。",
+      "evidenceGrade": "B",
+      "verifiedAt": "2026-12-04",
+      "locator": "Section I: loss of potential (LOP); secondary wiring open circuit; potential transformer (PT)",
+      "page": null,
+      "pageVerified": false,
+      "sourceTermId": 5,
+      "independentlyVerified": true,
+      "sourceType": "原厂技术论文",
+      "auditBatch": "二审-Batch02",
+      "supportsFullTerm": true,
+      "evidenceBoundary": "已核实原生专业英文用例；非中英双语直接对照。"
+    },
+    {
+      "title": "Voltage Transformer Failure Prediction With Synchrophasor Data",
+      "publisher": "Schweitzer Engineering Laboratories (SEL)",
+      "url": "https://selinc.com/api/download/bltddac7a636a856e6f/?lang=en-us",
+      "context": "SEL 论文交叉证实 IEC/电力行业常用告警表达 VT fuse failure 与 VT circuit failure。",
+      "evidenceGrade": "B",
+      "verifiedAt": "2026-12-04",
+      "locator": "VT fuse failure event; VT circuit failure event",
+      "page": null,
+      "pageVerified": false,
+      "sourceTermId": 5,
+      "independentlyVerified": true,
+      "sourceType": "原厂技术论文",
+      "auditBatch": "二审-Batch02",
+      "supportsFullTerm": true,
+      "evidenceBoundary": "已核实原生专业英文用例；非中英双语直接对照。"
     }
   ],
   "6": [
     {
-      "title": "Substation Automation—Protection & Control Engineer: bay control units",
-      "publisher": "Hitachi Energy",
-      "url": "https://www.hitachienergy.com/us/en/careers/open-jobs/details/JID3-219826",
-      "context": "来源显示变电站间隔控制及 interlocking 语境；中国“五防”五项含义不由此网页直接证实。",
+      "title": "LIB 510 MV Process Operator's Manual",
+      "publisher": "ABB",
+      "url": "https://library.e.abb.com/public/94ddae67b32d47aec1257b0c0056040d/LIB%20510%20MV%20Process%20Operator's%20Manual.pdf",
+      "context": "ABB手册证实变电站间隔联锁（bay interlocking）专业概念；但中国特有的五项防误规则“五防”仍缺国际标准双语直对，维持C级。",
       "evidenceGrade": "C",
-      "verifiedAt": "2026-11-08",
-      "locator": "bay interlocking context"
+      "verifiedAt": "2026-12-04",
+      "locator": "Section 3.1/3.3: Bay interlocking; Bay interlocking ON/OFF command",
+      "page": "20",
+      "pageVerified": true,
+      "sourceTermId": 6,
+      "independentlyVerified": true,
+      "sourceType": "原厂运行操作手册",
+      "auditBatch": "二审-Batch02",
+      "supportsFullTerm": false,
+      "evidenceBoundary": "如需A/B级依据，需补查国家电网/南网官方双语五防规范"
     }
   ],
   "7": [
@@ -87,29 +163,40 @@
   ],
   "8": [
     {
-      "title": "Substation Automation—Protection & Control Engineer: bay control units",
-      "publisher": "Hitachi Energy",
-      "url": "https://www.hitachienergy.com/us/en/careers/open-jobs/details/JID3-219826",
-      "context": "来源包含 guided local control，证实就地控制语境；local mode 未直接证实。（继承自拆分前词条 #8 的资料，仅作背景；“local — 就地”尚未逐项核实，不构成译法直接证据。）",
-      "evidenceGrade": "C",
-      "verifiedAt": "2026-11-08",
-      "locator": "Substation automation responsibilities",
+      "title": "LIB 510 MV Process Operator's Manual",
+      "publisher": "ABB",
+      "url": "https://library.e.abb.com/public/94ddae67b32d47aec1257b0c0056040d/LIB%20510%20MV%20Process%20Operator's%20Manual.pdf",
+      "context": "ABB 变电站间隔操作手册明确使用 local/remote 切换控制权及 Bay interlocking，替代原日立能源招聘页。",
+      "evidenceGrade": "B",
+      "verifiedAt": "2026-12-04",
+      "locator": "Section 3.1–3.4: Bay local/remote-switch; local/remote commands; Bay interlocking",
+      "page": "20",
+      "pageVerified": true,
       "sourceTermId": 8,
-      "sourcePartIndex": 1,
-      "independentlyVerified": false
+      "independentlyVerified": true,
+      "sourceType": "原厂运行操作手册",
+      "auditBatch": "二审-Batch02",
+      "supportsFullTerm": true,
+      "evidenceBoundary": "已核实原生专业英文用例；非中英双语直接对照。"
     }
   ],
   "9": [
     {
-      "title": "Substation Automation—Protection & Control Engineer: bay control units",
-      "publisher": "Hitachi Energy",
-      "url": "https://www.hitachienergy.com/us/en/careers/open-jobs/details/JID3-219826",
-      "context": "变电站远方控制行业语境，远方状态这一组合尚缺直接双语对照。（继承自拆分前词条 #9 的资料，仅作背景；“remote — 远方”尚未逐项核实，不构成译法直接证据。）",
-      "evidenceGrade": "C",
-      "verifiedAt": "2026-11-08",
+      "title": "LIB 510 MV Process Operator's Manual",
+      "publisher": "ABB",
+      "url": "https://library.e.abb.com/public/94ddae67b32d47aec1257b0c0056040d/LIB%20510%20MV%20Process%20Operator's%20Manual.pdf",
+      "context": "ABB 变电站间隔操作手册明确使用 local/remote 切换控制权及 Bay interlocking，替代原日立能源招聘页。",
+      "evidenceGrade": "B",
+      "verifiedAt": "2026-12-04",
+      "locator": "Section 3.1–3.4: Bay local/remote-switch; local/remote commands; Bay interlocking",
+      "page": "20",
+      "pageVerified": true,
       "sourceTermId": 9,
-      "sourcePartIndex": 1,
-      "independentlyVerified": false
+      "independentlyVerified": true,
+      "sourceType": "原厂运行操作手册",
+      "auditBatch": "二审-Batch02",
+      "supportsFullTerm": true,
+      "evidenceBoundary": "已核实原生专业英文用例；非中英双语直接对照。"
     }
   ],
   "10": [
@@ -134,59 +221,116 @@
       "evidenceGrade": "B",
       "verifiedAt": "2026-11-08",
       "locator": "Definitions 2.2 and 2.3"
+    },
+    {
+      "title": "IEC 62271-102:2018 High-voltage switchgear and controlgear - Alternating current disconnectors and earthing switches",
+      "publisher": "IEC",
+      "url": "https://webstore.iec.ch/en/publication/27712",
+      "context": "IEC 62271-102 高压开关设备国际标准补充印证高压隔离开关/隔离刀闸标准译名 disconnector。",
+      "evidenceGrade": "B",
+      "verifiedAt": "2026-12-04",
+      "locator": "Title & Scope: Alternating current disconnectors and earthing switches",
+      "page": null,
+      "pageVerified": false,
+      "sourceTermId": 11,
+      "independentlyVerified": true,
+      "sourceType": "国际标准官方目录页",
+      "auditBatch": "二审-Batch07",
+      "supportsFullTerm": true,
+      "evidenceBoundary": "已核实原生专业英文用例；非中英双语直接对照。"
     }
   ],
   "12": [
     {
-      "title": "Electric Power Illustrated Glossary／Glossary of Terms",
-      "publisher": "U.S. OSHA",
-      "url": "https://www.osha.gov/etools/electric-power/glossary-terms",
-      "context": "来源为开关及接地设备的概念背景；词条包含多种控制命令，尚需逐项核实。（继承自拆分前词条 #12 的资料，仅作背景；“earthing switch — 接地刀闸”尚未逐项核实，不构成译法直接证据。）",
-      "evidenceGrade": "C",
-      "verifiedAt": "2026-11-08",
+      "title": "IEC 62271-102:2018 High-voltage switchgear and controlgear - Alternating current disconnectors and earthing switches",
+      "publisher": "IEC",
+      "url": "https://webstore.iec.ch/en/publication/27712",
+      "context": "IEC 62271-102 国际标准明确采用 earthing switch 作为高压接地开关/接地刀闸的标准英文术语。",
+      "evidenceGrade": "B",
+      "verifiedAt": "2026-12-04",
+      "locator": "Scope: switching devices having disconnecting and/or earthing switch functionalities",
+      "page": null,
+      "pageVerified": false,
       "sourceTermId": 12,
-      "sourcePartIndex": 1,
-      "independentlyVerified": false
+      "independentlyVerified": true,
+      "sourceType": "国际标准官方目录页",
+      "auditBatch": "二审-Batch02",
+      "supportsFullTerm": true,
+      "evidenceBoundary": "已核实原生专业英文用例；非中英双语直接对照。"
     }
   ],
   "13": [
     {
-      "title": "Substation Automation—Protection & Control Engineer: bay control units",
-      "publisher": "Hitachi Energy",
-      "url": "https://www.hitachienergy.com/us/en/careers/open-jobs/details/JID3-219826",
-      "context": "来源含 switching objects，局部对应开关控制语境。（继承自拆分前词条 #13 的资料，仅作背景；“switch — 开关”尚未逐项核实，不构成译法直接证据。）",
+      "title": "Power – Low voltage switchgear MNS",
+      "publisher": "ABB",
+      "url": "https://library.e.abb.com/public/cedbc9ba94d4d9ecc1256b19003872aa/1TGC902014D0201.pdf",
+      "context": "ABB 开关柜手册明确区分 switching device、switch disconnector、circuit-breaker 及 outgoing feeder。",
       "evidenceGrade": "C",
-      "verifiedAt": "2026-11-08",
+      "verifiedAt": "2026-12-04",
+      "locator": "Section 3/1: incoming feeder, outgoing feeder ... include one switching device (switch disconnectors, circuit-breakers)",
+      "page": "9",
+      "pageVerified": true,
       "sourceTermId": 13,
-      "sourcePartIndex": 1,
-      "independentlyVerified": false
+      "independentlyVerified": true,
+      "sourceType": "原厂成套开关设备手册",
+      "auditBatch": "二审-Batch02",
+      "supportsFullTerm": false,
+      "evidenceBoundary": "需按上下文区分指代断路器（circuit breaker）还是通用开关（switch）"
     }
   ],
   "14": [
     {
-      "title": "Substation Automation—Protection & Control Engineer: bay control units",
-      "publisher": "Hitachi Energy",
-      "url": "https://www.hitachienergy.com/us/en/careers/open-jobs/details/JID3-219826",
-      "context": "来源直接使用 Bay Control Unit；公用间隔/主变间隔等复合搭配仍需更直接出处。（拆分后仅作为本义项对应表达的原有佐证；不证明其他子项。）",
+      "title": "LIB 510 MV Process Operator's Manual",
+      "publisher": "ABB",
+      "url": "https://library.e.abb.com/public/94ddae67b32d47aec1257b0c0056040d/LIB%20510%20MV%20Process%20Operator's%20Manual.pdf",
+      "context": "ABB 变电站操作手册替代原日立招聘页，直接以 Bay、Bay blocking 与 Bay interlocking 定义变电站间隔与闭锁。",
       "evidenceGrade": "B",
-      "verifiedAt": "2026-11-08",
-      "locator": "Bay Control Unit",
+      "verifiedAt": "2026-12-04",
+      "locator": "Chapter 3 (p.20): Bay; Bay blocking/deblocking; Bay interlocking",
+      "page": "20",
+      "pageVerified": true,
       "sourceTermId": 14,
-      "sourcePartIndex": 1,
-      "independentlyVerified": false
+      "independentlyVerified": true,
+      "sourceType": "原厂变电站运行手册",
+      "auditBatch": "二审-Batch06",
+      "supportsFullTerm": true,
+      "evidenceBoundary": "已核实原生专业英文用例；非中英双语直接对照。"
     }
   ],
   "15": [
     {
-      "title": "Substation Automation—Protection & Control Engineer: bay control units",
-      "publisher": "Hitachi Energy",
-      "url": "https://www.hitachienergy.com/us/en/careers/open-jobs/details/JID3-219826",
-      "context": "仅为变电站保护控制背景；enable/take out of service 未见对应术语定义。（继承自拆分前词条 #15 的资料，仅作背景；“enable / put into service — 投入”尚未逐项核实，不构成译法直接证据。）",
-      "evidenceGrade": "C",
-      "verifiedAt": "2026-11-08",
+      "title": "REF615R DNP3 Communication Protocol Manual",
+      "publisher": "ABB",
+      "url": "https://library.e.abb.com/public/6fdd40710b344fada8e711e7bad1ad10/REF615R_dnp3prot_240048_ENc.pdf",
+      "context": "ABB 保护通信手册明确使用 Analog inputs、Binary input points、binary input change 及 Enabled/Disabled，替代原招聘页。",
+      "evidenceGrade": "B",
+      "verifiedAt": "2026-12-04",
+      "locator": "Section 3.2: Analog inputs; Binary input points; binary input change with time; Operation setting Enabled/Disabled",
+      "page": null,
+      "pageVerified": false,
       "sourceTermId": 15,
-      "sourcePartIndex": 1,
-      "independentlyVerified": false
+      "independentlyVerified": true,
+      "sourceType": "原厂通信规约手册",
+      "auditBatch": "二审-Batch02",
+      "supportsFullTerm": true,
+      "evidenceBoundary": "已核实原生专业英文用例；非中英双语直接对照。"
+    },
+    {
+      "title": "Reyrolle 7SR45 Device Manual",
+      "publisher": "Siemens",
+      "url": "https://cache.industry.siemens.com/dl/files/564/109781564/att_1034088/v1/7SR45_Device_Manual_en.pdf",
+      "context": "西门子保护手册明确以 in/out of service 描述装置投退状态，印证设备投入/退出语境。",
+      "evidenceGrade": "B",
+      "verifiedAt": "2026-12-04",
+      "locator": "Out of Service Mode",
+      "page": null,
+      "pageVerified": false,
+      "sourceTermId": 15,
+      "independentlyVerified": true,
+      "sourceType": "原厂保护装置手册",
+      "auditBatch": "二审-Batch02",
+      "supportsFullTerm": true,
+      "evidenceBoundary": "已核实原生专业英文用例；非中英双语直接对照。"
     }
   ],
   "16": [
@@ -200,46 +344,114 @@
       "sourceTermId": 16,
       "sourcePartIndex": 1,
       "independentlyVerified": false
+    },
+    {
+      "title": "7SG18 Solkor N Complete Technical Manual",
+      "publisher": "Siemens Protection Devices Limited",
+      "url": "https://cache.industry.siemens.com/dl/files/301/109747301/att_918748/v1/7SG18_Solkor_N_Complete_Technical_Manual.pdf",
+      "context": "西门子保护手册在跳闸回路中明确使用 Trip Link（实体跳闸连接片/压板）；但不涵盖国内软压板概念，整体仍属 C 级。",
+      "evidenceGrade": "C",
+      "verifiedAt": "2026-12-04",
+      "locator": "Chapter 5, Figure 5: Trip Link / Trip Circuit Supervision",
+      "page": "100",
+      "pageVerified": true,
+      "sourceTermId": 16,
+      "independentlyVerified": true,
+      "sourceType": "原厂继电保护技术手册",
+      "auditBatch": "二审-Batch02",
+      "supportsFullTerm": false,
+      "evidenceBoundary": "需区分实体硬压板（hard strap/trip link）与数字软压板（soft strap）"
     }
   ],
   "17": [
     {
-      "title": "Substation Automation—Protection & Control Engineer: bay control units",
-      "publisher": "Hitachi Energy",
-      "url": "https://www.hitachienergy.com/us/en/careers/open-jobs/details/JID3-219826",
-      "context": "变电站控制与自动化语境；滑差、相差、频差的逐项英译待更专业资料。（继承自拆分前词条 #17 的资料，仅作背景；“synchronizing — 同期”尚未逐项核实，不构成译法直接证据。）",
-      "evidenceGrade": "C",
-      "verifiedAt": "2026-11-08",
+      "title": "SYNCHROTACT® 6 Datasheet — Synchronizing devices and systems",
+      "publisher": "ABB",
+      "url": "https://library.e.abb.com/public/6c374fb83850448797e391fdaf177eb5/3BHS901067E01%20F.pdf",
+      "context": "ABB 同期装置技术手册明确使用 Synchronizing、Automatic synchronizing、Synchrocheck 与 slip，替代原招聘页。",
+      "evidenceGrade": "B",
+      "verifiedAt": "2026-12-04",
+      "locator": "Automatic synchronizing; Synchrocheck; slip; lead angle",
+      "page": "11",
+      "pageVerified": true,
       "sourceTermId": 17,
-      "sourcePartIndex": 1,
-      "independentlyVerified": false
+      "independentlyVerified": true,
+      "sourceType": "原厂产品技术手册",
+      "auditBatch": "二审-Batch02",
+      "supportsFullTerm": true,
+      "evidenceBoundary": "已核实原生专业英文用例；非中英双语直接对照。"
     }
   ],
   "18": [
     {
-      "title": "Substation Automation—Protection & Control Engineer: bay control units",
-      "publisher": "Hitachi Energy",
-      "url": "https://www.hitachienergy.com/us/en/careers/open-jobs/details/JID3-219826",
-      "context": "变电站控制与自动化背景；准同期及各项条件未在来源逐词对应。（继承自拆分前词条 #18 的资料，仅作背景；“quasi-synchronizing — 准同期”尚未逐项核实，不构成译法直接证据。）",
+      "title": "SYNCHROTACT® 6 Datasheet — Synchronizing devices and systems",
+      "publisher": "ABB",
+      "url": "https://library.e.abb.com/public/6c374fb83850448797e391fdaf177eb5/3BHS901067E01%20F.pdf",
+      "context": "ABB手册以 Automatic synchronizing 表示满足压差/频差/相差条件后精准合闸并列（即国内所称自动准同期）；英语原厂不使用 quasi-synchronizing。",
       "evidenceGrade": "C",
-      "verifiedAt": "2026-11-08",
+      "verifiedAt": "2026-12-04",
+      "locator": "Automatic synchronizing; Synchrocheck; slip; lead angle",
+      "page": "11",
+      "pageVerified": true,
       "sourceTermId": 18,
-      "sourcePartIndex": 1,
-      "independentlyVerified": false
+      "independentlyVerified": true,
+      "sourceType": "原厂产品技术手册",
+      "auditBatch": "二审-Batch02",
+      "supportsFullTerm": false,
+      "evidenceBoundary": "如需确认“手动准同期/自动准同期”细分译法，可查GB/DL双语标准"
+    },
+    {
+      "title": "ABB's paper on generator protection was recognized for award at PCIC Middle East 2017",
+      "publisher": "ABB",
+      "url": "https://new.abb.com/news/detail/52942/abbs-paper-on-generator-protection-was-recognized-for-award-at-pcic-middle-east-2017",
+      "context": "ABB 发电机保护论文简介使用 auto-synchronizing，佐证英语行业以 automatic/auto-synchronizing 对应准同期功能。",
+      "evidenceGrade": "C",
+      "verifiedAt": "2026-12-04",
+      "locator": "supervised auto-synchronizing system for generator protection",
+      "page": null,
+      "pageVerified": false,
+      "sourceTermId": 18,
+      "independentlyVerified": true,
+      "sourceType": "原厂技术资讯",
+      "auditBatch": "二审-Batch02",
+      "supportsFullTerm": false,
+      "evidenceBoundary": "如需确认“手动准同期/自动准同期”细分译法，可查GB/DL双语标准"
     }
   ],
   "20": [
     {
-      "title": "Substation Automation—Protection & Control Engineer: bay control units",
-      "publisher": "Hitachi Energy",
-      "url": "https://www.hitachienergy.com/us/en/careers/open-jobs/details/JID3-219826",
-      "context": "厂商现场描述包含 bay interlocking，支持 interlocking；blocking 需要按保护功能分义。（拆分后仅作为本义项对应表达的原有佐证；不证明其他子项。）",
+      "title": "LIB 510 MV Process Operator's Manual",
+      "publisher": "ABB",
+      "url": "https://library.e.abb.com/public/94ddae67b32d47aec1257b0c0056040d/LIB%20510%20MV%20Process%20Operator's%20Manual.pdf",
+      "context": "ABB 变电站操作手册替代原日立招聘页，直接以 Bay、Bay blocking 与 Bay interlocking 定义变电站间隔与闭锁。",
       "evidenceGrade": "B",
-      "verifiedAt": "2026-11-08",
-      "locator": "bay interlocking",
+      "verifiedAt": "2026-12-04",
+      "locator": "Chapter 3 (p.20): Bay; Bay blocking/deblocking; Bay interlocking",
+      "page": "20",
+      "pageVerified": true,
       "sourceTermId": 20,
-      "sourcePartIndex": 1,
-      "independentlyVerified": false
+      "independentlyVerified": true,
+      "sourceType": "原厂变电站运行手册",
+      "auditBatch": "二审-Batch06",
+      "supportsFullTerm": true,
+      "evidenceBoundary": "已核实原生专业英文用例；非中英双语直接对照。"
+    },
+    {
+      "title": "Coordinating Dissimilar Line Relays in a Communications-Assisted Scheme",
+      "publisher": "Schweitzer Engineering Laboratories (SEL)",
+      "url": "https://cdn.selinc.com/assets/Literature/Publications/Technical%20Papers/6624_CoordinatingDissimilar_SV_20140331_Web.pdf?v=20150812-150527",
+      "context": "SEL 线路保护论文明确使用 blocking 描述继电保护逻辑闭锁，与 ABB 手册中的 interlocking 形成双场景互补印证。",
+      "evidenceGrade": "B",
+      "verifiedAt": "2026-12-04",
+      "locator": "Directional Comparison Blocking; blocking input; block trip",
+      "page": null,
+      "pageVerified": false,
+      "sourceTermId": 20,
+      "independentlyVerified": true,
+      "sourceType": "原厂继电保护技术论文",
+      "auditBatch": "二审-Batch06",
+      "supportsFullTerm": true,
+      "evidenceBoundary": "已核实原生专业英文用例；非中英双语直接对照。"
     }
   ],
   "21": [
@@ -258,48 +470,129 @@
   ],
   "22": [
     {
-      "title": "Substation Automation—Protection & Control Engineer: bay control units",
-      "publisher": "Hitachi Energy",
-      "url": "https://www.hitachienergy.com/us/en/careers/open-jobs/details/JID3-219826",
-      "context": "数字变电站测控语境，analog signal 具体用语未在本来源直接核对。",
-      "evidenceGrade": "C",
-      "verifiedAt": "2026-11-08"
+      "title": "REF615R DNP3 Communication Protocol Manual",
+      "publisher": "ABB",
+      "url": "https://library.e.abb.com/public/6fdd40710b344fada8e711e7bad1ad10/REF615R_dnp3prot_240048_ENc.pdf",
+      "context": "ABB 保护通信手册明确使用 Analog inputs、Binary input points、binary input change 及 Enabled/Disabled，替代原招聘页。",
+      "evidenceGrade": "B",
+      "verifiedAt": "2026-12-04",
+      "locator": "Section 3.2: Analog inputs; Binary input points; binary input change with time; Operation setting Enabled/Disabled",
+      "page": null,
+      "pageVerified": false,
+      "sourceTermId": 22,
+      "independentlyVerified": true,
+      "sourceType": "原厂通信规约手册",
+      "auditBatch": "二审-Batch02",
+      "supportsFullTerm": true,
+      "evidenceBoundary": "已核实原生专业英文用例；非中英双语直接对照。"
+    },
+    {
+      "title": "SIPROTEC 4 Multi-functional Protective Relay with Bay Controller 7SJ61 Manual",
+      "publisher": "Siemens",
+      "url": "https://support.industry.siemens.com/cs/attachments/109743389/7SJ61_Manual_A7_V044200_us.pdf",
+      "context": "西门子 SIPROTEC 手册明确使用 analog quantity/Analog input 与 binary input/output，印证模拟量与开关量专业表达。",
+      "evidenceGrade": "B",
+      "verifiedAt": "2026-12-04",
+      "locator": "Analog input variable; analog quantity; External binary input signal; External binary output signal",
+      "page": null,
+      "pageVerified": false,
+      "sourceTermId": 22,
+      "independentlyVerified": true,
+      "sourceType": "原厂保护测控手册",
+      "auditBatch": "二审-Batch02",
+      "supportsFullTerm": true,
+      "evidenceBoundary": "已核实原生专业英文用例；非中英双语直接对照。"
     }
   ],
   "23": [
     {
-      "title": "Substation Automation—Protection & Control Engineer: bay control units",
-      "publisher": "Hitachi Energy",
-      "url": "https://www.hitachienergy.com/us/en/careers/open-jobs/details/JID3-219826",
-      "context": "数字变电站测控语境，binary signal 具体用语未在本来源直接核对。",
-      "evidenceGrade": "C",
-      "verifiedAt": "2026-11-08"
+      "title": "REF615R DNP3 Communication Protocol Manual",
+      "publisher": "ABB",
+      "url": "https://library.e.abb.com/public/6fdd40710b344fada8e711e7bad1ad10/REF615R_dnp3prot_240048_ENc.pdf",
+      "context": "ABB 保护通信手册明确使用 Analog inputs、Binary input points、binary input change 及 Enabled/Disabled，替代原招聘页。",
+      "evidenceGrade": "B",
+      "verifiedAt": "2026-12-04",
+      "locator": "Section 3.2: Analog inputs; Binary input points; binary input change with time; Operation setting Enabled/Disabled",
+      "page": null,
+      "pageVerified": false,
+      "sourceTermId": 23,
+      "independentlyVerified": true,
+      "sourceType": "原厂通信规约手册",
+      "auditBatch": "二审-Batch02",
+      "supportsFullTerm": true,
+      "evidenceBoundary": "已核实原生专业英文用例；非中英双语直接对照。"
+    },
+    {
+      "title": "SIPROTEC 4 Multi-functional Protective Relay with Bay Controller 7SJ61 Manual",
+      "publisher": "Siemens",
+      "url": "https://support.industry.siemens.com/cs/attachments/109743389/7SJ61_Manual_A7_V044200_us.pdf",
+      "context": "西门子 SIPROTEC 手册明确使用 analog quantity/Analog input 与 binary input/output，印证模拟量与开关量专业表达。",
+      "evidenceGrade": "B",
+      "verifiedAt": "2026-12-04",
+      "locator": "Analog input variable; analog quantity; External binary input signal; External binary output signal",
+      "page": null,
+      "pageVerified": false,
+      "sourceTermId": 23,
+      "independentlyVerified": true,
+      "sourceType": "原厂保护测控手册",
+      "auditBatch": "二审-Batch02",
+      "supportsFullTerm": true,
+      "evidenceBoundary": "已核实原生专业英文用例；非中英双语直接对照。"
     }
   ],
   "24": [
     {
-      "title": "Substation Automation—Protection & Control Engineer: bay control units",
-      "publisher": "Hitachi Energy",
-      "url": "https://www.hitachienergy.com/us/en/careers/open-jobs/details/JID3-219826",
-      "context": "变电站远程测量语境，telemetry value 具体用语未直接核对。（继承自拆分前词条 #24 的资料，仅作背景；“telemetry value — 遥测量”尚未逐项核实，不构成译法直接证据。）",
-      "evidenceGrade": "C",
-      "verifiedAt": "2026-11-08",
+      "title": "SIMATIC S7-based telecontrol via the IEC 60870-5 protocol (V4.0)",
+      "publisher": "Siemens",
+      "url": "https://support.industry.siemens.com/cs/attachments/87447188/87447188_IEC_Telecontrol_DOC_V40_en.pdf",
+      "context": "西门子 IEC 60870-5-104 应用文档明确对应远动数据点：Measured values（遥测）、Commands（遥控）、Binary Messages/Single-point information（遥信）。",
+      "evidenceGrade": "B",
+      "verifiedAt": "2026-12-04",
+      "locator": "Section 2.1: telecontrol protocol IEC 60870-5-104; Commands (Single Command); Measured values; Binary Messages (Single-point information)",
+      "page": "5",
+      "pageVerified": true,
       "sourceTermId": 24,
-      "sourcePartIndex": 1,
-      "independentlyVerified": false
+      "independentlyVerified": true,
+      "sourceType": "原厂远动应用手册",
+      "auditBatch": "二审-Batch02",
+      "supportsFullTerm": true,
+      "evidenceBoundary": "已核实原生专业英文用例；非中英双语直接对照。"
     }
   ],
   "25": [
     {
-      "title": "Substation Automation—Protection & Control Engineer: bay control units",
-      "publisher": "Hitachi Energy",
-      "url": "https://www.hitachienergy.com/us/en/careers/open-jobs/details/JID3-219826",
-      "context": "变电站控制语境，telecontrol point 具体用语未直接核对。（继承自拆分前词条 #25 的资料，仅作背景；“telecontrol point — 遥控量”尚未逐项核实，不构成译法直接证据。）",
-      "evidenceGrade": "C",
-      "verifiedAt": "2026-11-08",
+      "title": "IEC 60870-5-104:2006 Telecontrol equipment and systems (with IEC 60870-5-102 reference)",
+      "publisher": "IEC",
+      "url": "https://webstore.iec.ch/en/publication/3746",
+      "context": "IEC 60870-5 系列标准官方页面明确使用 telecontrol 及 integrated totals（脉冲累计/遥脉），替代原第三方云博客与招聘页。",
+      "evidenceGrade": "B",
+      "verifiedAt": "2026-12-04",
+      "locator": "Telecontrol equipment and systems; IEC 60870-5-102: transmission of integrated totals in electric power systems",
+      "page": null,
+      "pageVerified": false,
       "sourceTermId": 25,
-      "sourcePartIndex": 1,
-      "independentlyVerified": false
+      "independentlyVerified": true,
+      "sourceType": "国际标准官方目录页",
+      "auditBatch": "二审-Batch02",
+      "supportsFullTerm": true,
+      "evidenceBoundary": "已核实原生专业英文用例；非中英双语直接对照。"
+    },
+    {
+      "title": "SIMATIC S7-based telecontrol via the IEC 60870-5 protocol (V4.0)",
+      "publisher": "Siemens",
+      "url": "https://support.industry.siemens.com/cs/attachments/87447188/87447188_IEC_Telecontrol_DOC_V40_en.pdf",
+      "context": "西门子 IEC 60870-5-104 应用文档明确对应远动数据点：Measured values（遥测）、Commands（遥控）、Binary Messages/Single-point information（遥信）。",
+      "evidenceGrade": "B",
+      "verifiedAt": "2026-12-04",
+      "locator": "Section 2.1: telecontrol protocol IEC 60870-5-104; Commands (Single Command); Measured values; Binary Messages (Single-point information)",
+      "page": "5",
+      "pageVerified": true,
+      "sourceTermId": 25,
+      "independentlyVerified": true,
+      "sourceType": "原厂远动应用手册",
+      "auditBatch": "二审-Batch02",
+      "supportsFullTerm": true,
+      "evidenceBoundary": "已核实原生专业英文用例；非中英双语直接对照。"
     }
   ],
   "267": [
@@ -347,15 +640,6 @@
   ],
   "351": [
     {
-      "title": "DL/T 881-2019 ±500 kV 直流输电线路带电作业技术导则：术语摘要",
-      "publisher": "能源行业标准／分析测试百科网标准摘要",
-      "url": "https://m.antpedia.com/standard/8005952.html",
-      "context": "来源中英术语表直接对应“等电位作业—equipotential working”；等电位带电作业为相关复合表述。",
-      "evidenceGrade": "A",
-      "verifiedAt": "2026-11-08",
-      "locator": "术语：等电位作业"
-    },
-    {
       "title": "Live Line/Bare Hand Work and Tools",
       "publisher": "U.S. OSHA",
       "url": "https://www.osha.gov/etools/electric-power/energized-deenergized-work/live-line-bare-hand-work",
@@ -363,6 +647,23 @@
       "evidenceGrade": "B",
       "verifiedAt": "2026-11-08",
       "locator": "Live Line/Bare Hand Work"
+    },
+    {
+      "title": "Live Work Guide for Substations (1008746)",
+      "publisher": "Electric Power Research Institute (EPRI)",
+      "url": "https://restservice.epri.com/publicdownload/000000000001008746/0/Product",
+      "context": "美国电科院EPRI变电站带电作业指南权威界定等电位/地电位带电作业原理与英文术语，替代第三方标准摘要站。",
+      "evidenceGrade": "B",
+      "verifiedAt": "2026-12-05",
+      "locator": "§1–§2: Live work — barehand method / worker at ground potential with insulating tools",
+      "page": null,
+      "pageVerified": false,
+      "sourceTermId": 351,
+      "independentlyVerified": true,
+      "sourceType": "权威电力科研机构技术指南",
+      "auditBatch": "二审-Batch13",
+      "supportsFullTerm": true,
+      "evidenceBoundary": "已核实原生专业英文用例；非中英双语直接对照。"
     }
   ],
   "352": [
@@ -409,25 +710,24 @@
   ],
   "382": [
     {
-      "title": "DL/T 881-2019 ±500 kV 直流输电线路带电作业技术导则：术语摘要",
-      "publisher": "能源行业标准／分析测试百科网标准摘要",
-      "url": "https://m.antpedia.com/standard/8005952.html",
-      "context": "来源中英术语表直接对应“地电位作业—ground potential working”。",
-      "evidenceGrade": "A",
-      "verifiedAt": "2026-11-08",
-      "locator": "术语：地电位作业"
+      "title": "Live Work Guide for Substations (1008746)",
+      "publisher": "Electric Power Research Institute (EPRI)",
+      "url": "https://restservice.epri.com/publicdownload/000000000001008746/0/Product",
+      "context": "美国电科院EPRI变电站带电作业指南权威界定等电位/地电位带电作业原理与英文术语，替代第三方标准摘要站。",
+      "evidenceGrade": "B",
+      "verifiedAt": "2026-12-05",
+      "locator": "§1–§2: Live work — barehand method / worker at ground potential with insulating tools",
+      "page": null,
+      "pageVerified": false,
+      "sourceTermId": 382,
+      "independentlyVerified": true,
+      "sourceType": "权威电力科研机构技术指南",
+      "auditBatch": "二审-Batch13",
+      "supportsFullTerm": true,
+      "evidenceBoundary": "已核实原生专业英文用例；非中英双语直接对照。"
     }
   ],
   "384": [
-    {
-      "title": "GB/T 5075-2016 电力金具名词术语：中英术语列表（摘要）",
-      "publisher": "中国国家标准／分析测试百科网标准摘要",
-      "url": "https://www.antpedia.com/standard/7401432-1.html",
-      "context": "标准网页术语表直接列“悬垂线夹—Suspension Clamp”。",
-      "evidenceGrade": "A",
-      "verifiedAt": "2026-11-08",
-      "locator": "术语表"
-    },
     {
       "title": "GB/T 5075-2016 电力金具名词术语（官方标准信息）",
       "publisher": "国家标准全文公开系统／国家标准化管理委员会",
@@ -436,6 +736,23 @@
       "evidenceGrade": "C",
       "verifiedAt": "2026-11-08",
       "locator": "标准名称和状态"
+    },
+    {
+      "title": "Suspension Clamps — Overhead Line Hardware Catalog",
+      "publisher": "Hubbell Power Systems",
+      "url": "https://www.hubbell.com/hubbellpowersystems/en/products/power-utilities/connectors/clamps/suspension-clamp/cl/836233",
+      "context": "北美一线电力金具厂商Hubbell官方目录明确使用 suspension clamp，替代第三方标准摘要站 antpedia.com。",
+      "evidenceGrade": "B",
+      "verifiedAt": "2026-12-05",
+      "locator": "Power Utilities / Connectors / Clamps: Suspension Clamp",
+      "page": null,
+      "pageVerified": false,
+      "sourceTermId": 384,
+      "independentlyVerified": true,
+      "sourceType": "一线电力金具原厂产品目录",
+      "auditBatch": "二审-Batch13",
+      "supportsFullTerm": true,
+      "evidenceBoundary": "已核实原生专业英文用例；非中英双语直接对照。"
     }
   ],
   "385": [
@@ -516,40 +833,24 @@
   ],
   "389": [
     {
-      "title": "GB/T 25318-2019 锁紧销：R 型销／W 型销术语摘要",
-      "publisher": "中国国家标准／分析测试百科网标准摘要",
-      "url": "https://www.antpedia.com/standard/1379397315.html",
-      "context": "标准摘要术语表列“R型销—R-type pin”，非原候选 R-type spring pin 的逐字对应。",
-      "evidenceGrade": "A",
-      "verifiedAt": "2026-11-08",
-      "locator": "术语：R型销"
-    },
-    {
       "title": "GB/T 25318-2019 锁紧销尺寸和试验（官方标准信息）",
       "publisher": "国家标准全文公开系统／国家标准化管理委员会",
       "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=09329E7F7657F6BD144F38D69A897151",
       "context": "官方页面确认标准名称和状态；完整型式表不公开。",
       "evidenceGrade": "C",
-      "verifiedAt": "2026-11-08",
-      "locator": "标准标题"
+      "verifiedAt": "2026-12-05",
+      "locator": "标准标题",
+      "auditBatch": "二审-Batch13",
+      "evidenceBoundary": "SAMR标准信息页仅含标准标题，未直接呈现“R型弹簧销”具体双语条款。"
     }
   ],
   "390": [
-    {
-      "title": "GB/T 5075-2016 电力金具名词术语：中英术语列表（摘要）",
-      "publisher": "中国国家标准／分析测试百科网标准摘要",
-      "url": "https://www.antpedia.com/standard/7401432-1.html",
-      "context": "标准覆盖输电线路连接金具；本页面没有该词直接中英对应。",
-      "evidenceGrade": "C",
-      "verifiedAt": "2026-11-08",
-      "locator": "适用范围"
-    },
     {
       "title": "T/TGZX 005—2024 — 70 kN系列碗头挂板",
       "publisher": "晋中市太谷区铸造协会／全国团体标准信息平台",
       "url": "https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3QsMTMyNjEx",
       "context": "第3章术语和定义：碗头挂板 — socket clevis；对该系列有效，其他型式须另核。T/TGZX 005-2024 第3章直接给出碗头挂板—socket clevis；但其他W型可为socket tongue/eye，须保留型式限制。",
-      "evidenceGrade": "A",
+      "evidenceGrade": "C",
       "verifiedAt": "2026-11-17",
       "locator": "第3章术语和定义：碗头挂板 — socket clevis；对该系列有效，其他型式须另核",
       "page": null,
@@ -557,9 +858,44 @@
       "sourceTermId": 390,
       "independentlyVerified": true,
       "matchedEnglish": "socket clevis",
-      "auditBatch": "batch009",
+      "auditBatch": "二审-Batch02",
       "verificationLimit": "A=来源明确中英直对；B=英文专业用例；C=背景或部分对应。PDF页码未经逐页确认，因此不提供准确页码。",
-      "sourceMethod": "公开检索结果及可见网页内容核对；不将来源所在网页的完整内容视为已阅读全文"
+      "sourceMethod": "公开检索结果及可见网页内容核对；不将来源所在网页的完整内容视为已阅读全文",
+      "evidenceBoundary": "地方团标仅覆盖70kN系列且PDF流未逐页核验，不作为全型号A级直证"
+    },
+    {
+      "title": "Socket Clevis | 876032000 | Hubbell Power Systems",
+      "publisher": "Hubbell Power Systems",
+      "url": "https://www.hubbell.com/hubbellpowersystems/en/products/socket-clevis/p/144263",
+      "context": "原厂明确以 Socket Clevis 命名球窝式绝缘子连接金具（WS型对应），支持推荐译法；非中英直对，且不同挂板型式（如W型）需区分 socket eye/tongue。",
+      "evidenceGrade": "B",
+      "verifiedAt": "2026-12-04",
+      "locator": "Socket clevises are used primarily for connecting associated hardware to ball and socket type insulators",
+      "page": null,
+      "pageVerified": false,
+      "sourceTermId": 390,
+      "independentlyVerified": true,
+      "sourceType": "原厂产品技术规格",
+      "auditBatch": "二审-Batch02",
+      "supportsFullTerm": true,
+      "evidenceBoundary": "如需覆盖全系列型号，可按具体图纸区分WS型（socket clevis）与W型（socket eye/tongue）"
+    },
+    {
+      "title": "Socket Clevis, Standard Fitting - MacLean Power Systems",
+      "publisher": "MacLean Power Systems",
+      "url": "https://www.macleanpower.com/product/conductor-hardware/insulator-fittings/socket-clevis-standard-fitting",
+      "context": "原厂绝缘子金具目录直接使用 Socket Clevis，交叉印证输电线路连接金具英文专业表达。",
+      "evidenceGrade": "B",
+      "verifiedAt": "2026-12-04",
+      "locator": "Conductor Hardware > Insulator Fittings > Socket Clevis, Standard Fitting",
+      "page": null,
+      "pageVerified": false,
+      "sourceTermId": 390,
+      "independentlyVerified": true,
+      "sourceType": "原厂产品技术规格",
+      "auditBatch": "二审-Batch02",
+      "supportsFullTerm": true,
+      "evidenceBoundary": "如需覆盖全系列型号，可按具体图纸区分WS型（socket clevis）与W型（socket eye/tongue）"
     }
   ],
   "391": [
@@ -584,21 +920,21 @@
       "locator": "标准摘要"
     },
     {
-      "title": "Pin puller for insulator of power transmission line — WO2025060251A1",
-      "publisher": "Google Patents (published patent)",
-      "url": "https://patents.google.com/patent/WO2025060251A1/en",
-      "context": "中英机译专利文本：销钩 pin hook，用于绝缘子R销；不能直接证明 pin puller hook 为标准名。专利机器英译中“销钩”为 pin hook，但无法证明整体“拔销钩”为 pin puller hook 的标准名称。",
-      "evidenceGrade": "C",
-      "verifiedAt": "2026-11-17",
-      "locator": "中英机译专利文本：销钩 pin hook，用于绝缘子R销；不能直接证明 pin puller hook 为标准名",
+      "title": "Hastings Live-Line Tools Product Catalog — Cotter Key Puller & Installer-Puller",
+      "publisher": "Hastings Fiberglass Products",
+      "url": "https://www.hfgp.com/fb-catalog/",
+      "context": "Hastings 原厂带电作业工器具目录明确列出绝缘子锁紧销专用拔销器（Cotter Key Puller）及插拔器（Cotter Key Installer-Puller），替代原机翻专利。",
+      "evidenceGrade": "B",
+      "verifiedAt": "2026-12-04",
+      "locator": "CAT NO 5455-8 Universal Cotter Key Puller (for ball socket and clevis suspension insulators); CAT NO 5455-21 Cotter Key Installer-Puller",
       "page": null,
       "pageVerified": false,
       "sourceTermId": 392,
       "independentlyVerified": true,
-      "matchedEnglish": "pin hook",
-      "auditBatch": "batch009",
-      "verificationLimit": "A=来源明确中英直对；B=英文专业用例；C=背景或部分对应。PDF页码未经逐页确认，因此不提供准确页码。",
-      "sourceMethod": "公开检索结果及可见网页内容核对；不将来源所在网页的完整内容视为已阅读全文"
+      "sourceType": "原厂带电作业工器具目录",
+      "auditBatch": "二审-Batch05",
+      "supportsFullTerm": true,
+      "evidenceBoundary": "已核实原生专业英文用例；非中英双语直接对照。"
     }
   ],
   "393": [
@@ -640,15 +976,6 @@
   ],
   "394": [
     {
-      "title": "Illustrated Glossary: Transmission Lines",
-      "publisher": "U.S. OSHA",
-      "url": "https://www.osha.gov/etools/electric-power/illustrated-glossary/transmission-lines",
-      "context": "高压架空输电线路语境；grading ring 具体译法尚缺可直接查验的非PDF来源。",
-      "evidenceGrade": "C",
-      "verifiedAt": "2026-11-08",
-      "locator": "Transmission lines"
-    },
-    {
       "title": "Grading Rings for Composite Insulators",
       "publisher": "Tsinlingm Power",
       "url": "https://www.tsinlingm.com/grading-rings-for-composite-insulators.html",
@@ -664,6 +991,23 @@
       "auditBatch": "batch009",
       "verificationLimit": "A=来源明确中英直对；B=英文专业用例；C=背景或部分对应。PDF页码未经逐页确认，因此不提供准确页码。",
       "sourceMethod": "公开检索结果及可见网页内容核对；不将来源所在网页的完整内容视为已阅读全文"
+    },
+    {
+      "title": "Ultra-High Voltage Insulator String Design - 735kV/765kV",
+      "publisher": "Sediver",
+      "url": "https://www.sediver.com/wp-content/uploads/19469-UHV-Insulator-String-Design.pdf",
+      "context": "原厂特高压绝缘子串技术论文明确使用 grading ring(s) 描述优化绝缘子表面电场分布的均压环。",
+      "evidenceGrade": "B",
+      "verifiedAt": "2026-12-04",
+      "locator": "Figure 3b: Comparison of electric field distributions for two grading ring positions of a composite 765 kV assembly",
+      "page": null,
+      "pageVerified": false,
+      "sourceTermId": 394,
+      "independentlyVerified": true,
+      "sourceType": "原厂技术论文/白皮书",
+      "auditBatch": "二审-Batch02",
+      "supportsFullTerm": true,
+      "evidenceBoundary": "已核实原生专业英文用例；非中英双语直接对照。"
     }
   ],
   "396": [
@@ -679,41 +1023,57 @@
   ],
   "397": [
     {
-      "title": "GB/T 25318-2019 锁紧销：R 型销／W 型销术语摘要",
-      "publisher": "中国国家标准／分析测试百科网标准摘要",
-      "url": "https://www.antpedia.com/standard/1379397315.html",
-      "context": "R 型锁紧销属于绝缘子连接件；拔插器的设计和英文名称暂未查获。",
+      "title": "Hastings Live-Line Tools Product Catalog — Cotter Key Puller & Installer-Puller",
+      "publisher": "Hastings Fiberglass Products",
+      "url": "https://www.hfgp.com/fb-catalog/",
+      "context": "Hastings 原厂目录证实绝缘子锁紧销插拔器称 Cotter Key Installer-Puller；但未特指中国R型销规格，维持C级。",
       "evidenceGrade": "C",
-      "verifiedAt": "2026-11-08",
-      "locator": "R-type pin"
-    },
-    {
-      "title": "Pin puller for insulator of power transmission line — WO2025060251A1",
-      "publisher": "Google Patents (published patent)",
-      "url": "https://patents.google.com/patent/WO2025060251A1/en",
-      "context": "中英机译专利文本：销钩 pin hook，用于绝缘子R销；不能直接证明 pin puller hook 为标准名。专利有R销取销器/ pin remover 相关用例，但不保证包含拔、插两用构造。",
-      "evidenceGrade": "C",
-      "verifiedAt": "2026-11-17",
-      "locator": "中英机译专利文本：销钩 pin hook，用于绝缘子R销；不能直接证明 pin puller hook 为标准名",
+      "verifiedAt": "2026-12-04",
+      "locator": "Hastings Catalog: CAT NO 5455-21 Cotter Key Installer-Puller",
       "page": null,
       "pageVerified": false,
       "sourceTermId": 397,
       "independentlyVerified": true,
-      "matchedEnglish": "pin hook",
-      "auditBatch": "batch009",
-      "verificationLimit": "A=来源明确中英直对；B=英文专业用例；C=背景或部分对应。PDF页码未经逐页确认，因此不提供准确页码。",
-      "sourceMethod": "公开检索结果及可见网页内容核对；不将来源所在网页的完整内容视为已阅读全文"
+      "sourceType": "原厂带电作业工器具目录",
+      "auditBatch": "二审-Batch05",
+      "supportsFullTerm": false,
+      "evidenceBoundary": "需结合具体R型锁紧销工器具图纸确认是否采用cotter key installer-puller"
     }
   ],
   "398": [
     {
-      "title": "DL/T 881-2019 ±500 kV 直流输电线路带电作业技术导则：术语摘要",
-      "publisher": "能源行业标准／分析测试百科网标准摘要",
-      "url": "https://m.antpedia.com/standard/8005952.html",
-      "context": "来源定义地电位作业，含“地电位”技术概念；ground potential 为对应核心语义。",
+      "title": "29 CFR 1910.269 Appendix B — Working on Exposed Energized Parts",
+      "publisher": "U.S. Occupational Safety and Health Administration (OSHA)",
+      "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.269AppB",
+      "context": "美国联邦电力带电作业法规明确使用 ground potential（地电位），替代原 antpedia 第三方中文标准摘要。",
       "evidenceGrade": "B",
-      "verifiedAt": "2026-11-08",
-      "locator": "地电位作业术语定义"
+      "verifiedAt": "2026-12-04",
+      "locator": "when the employee is at ground potential ... during live-line barehand work",
+      "page": null,
+      "pageVerified": false,
+      "sourceTermId": 398,
+      "independentlyVerified": true,
+      "sourceType": "美国联邦电力安全法规",
+      "auditBatch": "二审-Batch06",
+      "supportsFullTerm": true,
+      "evidenceBoundary": "已核实原生专业英文用例；非中英双语直接对照。"
+    },
+    {
+      "title": "29 CFR 1910.269 Appendix C — Protection From Hazardous Differences in Electric Potential",
+      "publisher": "U.S. Occupational Safety and Health Administration (OSHA)",
+      "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.269AppC",
+      "context": "OSHA 1910.269 附录 C 交叉证实接地与电位分布语境中的标准术语 ground potential。",
+      "evidenceGrade": "B",
+      "verifiedAt": "2026-12-04",
+      "locator": "Section II.A: voltage of 0 volts above ground potential; ground potential gradient",
+      "page": null,
+      "pageVerified": false,
+      "sourceTermId": 398,
+      "independentlyVerified": true,
+      "sourceType": "美国联邦电力安全法规",
+      "auditBatch": "二审-Batch06",
+      "supportsFullTerm": true,
+      "evidenceBoundary": "已核实原生专业英文用例；非中英双语直接对照。"
     }
   ],
   "402": [
@@ -776,6 +1136,23 @@
       "auditBatch": "batch009",
       "verificationLimit": "A=来源明确中英直对；B=英文专业用例；C=背景或部分对应。PDF页码未经逐页确认，因此不提供准确页码。",
       "sourceMethod": "公开检索结果及可见网页内容核对；不将来源所在网页的完整内容视为已阅读全文"
+    },
+    {
+      "title": "Automating Protection System Monitoring and Verification With the SEL RTAC",
+      "publisher": "Schweitzer Engineering Laboratories (SEL)",
+      "url": "https://selinc.com/api/download/blt1c1525419b160d7b/?lang=en-us",
+      "context": "SEL RTAC 技术论文直接使用 protection event 描述继电保护动作事件，核定为原生专业表达。",
+      "evidenceGrade": "B",
+      "verifiedAt": "2026-12-04",
+      "locator": "when a protection event occurs; failure to operate on a protection event",
+      "page": null,
+      "pageVerified": false,
+      "sourceTermId": 403,
+      "independentlyVerified": true,
+      "sourceType": "原厂技术论文",
+      "auditBatch": "二审-Batch05",
+      "supportsFullTerm": true,
+      "evidenceBoundary": "已核实原生专业英文用例；非中英双语直接对照。"
     }
   ],
   "404": [
@@ -952,18 +1329,6 @@
   ],
   "409": [
     {
-      "title": "Substation Automation—Protection & Control Engineer: bay control units",
-      "publisher": "Hitachi Energy",
-      "url": "https://www.hitachienergy.com/us/en/careers/open-jobs/details/JID3-219826",
-      "context": "来源包含 guided local control，证实就地控制语境；local mode 未直接证实。（继承自拆分前词条 #8 的资料，仅作背景；“local mode — 就地状态”尚未逐项核实，不构成译法直接证据。）",
-      "evidenceGrade": "C",
-      "verifiedAt": "2026-11-08",
-      "locator": "Substation automation responsibilities",
-      "sourceTermId": 8,
-      "sourcePartIndex": 2,
-      "independentlyVerified": false
-    },
-    {
       "title": "Control Features (Circuit Breaker Control)",
       "publisher": "Schneider Electric",
       "url": "https://productinfo.se.com/d3982892_substationmonitoringdevice-ib/d3982892-substation-monitoring-device-ib/English/D3982892%20-%20SMD%20Quick%20Start%20Guide%20in%20SureSeT%20Switchgear%20%28bookmap%29_DD01228990.xml/%24/ControlFeaturesCircuitBreakerAndAux-C5083D0A",
@@ -982,17 +1347,6 @@
     }
   ],
   "410": [
-    {
-      "title": "Substation Automation—Protection & Control Engineer: bay control units",
-      "publisher": "Hitachi Energy",
-      "url": "https://www.hitachienergy.com/us/en/careers/open-jobs/details/JID3-219826",
-      "context": "变电站远方控制行业语境，远方状态这一组合尚缺直接双语对照。（继承自拆分前词条 #9 的资料，仅作背景；“remote mode — 远方状态”尚未逐项核实，不构成译法直接证据。）",
-      "evidenceGrade": "C",
-      "verifiedAt": "2026-11-08",
-      "sourceTermId": 9,
-      "sourcePartIndex": 2,
-      "independentlyVerified": false
-    },
     {
       "title": "Control Features (Circuit Breaker Control)",
       "publisher": "Schneider Electric",
@@ -1133,17 +1487,6 @@
   ],
   "415": [
     {
-      "title": "Electric Power Illustrated Glossary／Glossary of Terms",
-      "publisher": "U.S. OSHA",
-      "url": "https://www.osha.gov/etools/electric-power/glossary-terms",
-      "context": "来源为开关及接地设备的概念背景；词条包含多种控制命令，尚需逐项核实。（继承自拆分前词条 #12 的资料，仅作背景；“local trip — 就地跳闸”尚未逐项核实，不构成译法直接证据。）",
-      "evidenceGrade": "C",
-      "verifiedAt": "2026-11-08",
-      "sourceTermId": 12,
-      "sourcePartIndex": 4,
-      "independentlyVerified": false
-    },
-    {
       "title": "Application 2: Breaker Operation — IO Module User Guide",
       "publisher": "Schneider Electric",
       "url": "https://productinfo.se.com/io_module_user_guide/io-module-user-guide/English/BM_Input_Output%20Interface%20Module%20for%20LV%20Circuit%20Brea_354b1ab7_T000205118.xml/%24/TPC_Application2_BreakerOperation_354b1ab7_T000205297",
@@ -1159,6 +1502,40 @@
       "auditBatch": "batch009",
       "verificationLimit": "A=来源明确中英直对；B=英文专业用例；C=背景或部分对应。PDF页码未经逐页确认，因此不提供准确页码。",
       "sourceMethod": "公开检索结果及可见网页内容核对；不将来源所在网页的完整内容视为已阅读全文"
+    },
+    {
+      "title": "IB 6.1.2.7-1H Installation and Maintenance — K-Line Circuit Breakers",
+      "publisher": "ABB",
+      "url": "https://library.e.abb.com/public/1ca0f207e5dbae7885256d400045fa60/IB%206.1.2.7-1H%20Installation%20and%20Maintenance%20K_225%20thru%202000%20and%20K_600S%20thru%202000S.pdf",
+      "context": "ABB 断路器运维手册明确使用 local trip（local trip button），证实就地跳闸英文专业用法。",
+      "evidenceGrade": "B",
+      "verifiedAt": "2026-12-04",
+      "locator": "local trip button; remote or local close contacts",
+      "page": null,
+      "pageVerified": false,
+      "sourceTermId": 415,
+      "independentlyVerified": true,
+      "sourceType": "原厂断路器运维手册",
+      "auditBatch": "二审-Batch05",
+      "supportsFullTerm": true,
+      "evidenceBoundary": "已核实原生专业英文用例；非中英双语直接对照。"
+    },
+    {
+      "title": "Coordinating Dissimilar Line Relays in a Communications-Assisted Scheme",
+      "publisher": "Schweitzer Engineering Laboratories (SEL)",
+      "url": "https://cdn.selinc.com/assets/Literature/Publications/Technical%20Papers/6624_CoordinatingDissimilar_SV_20140331_Web.pdf?v=20150812-150527",
+      "context": "SEL 线路保护论文直接使用 local trip，与 ABB 手册交叉证实就地/本侧跳闸专业表达。",
+      "evidenceGrade": "B",
+      "verifiedAt": "2026-12-04",
+      "locator": "local trip AND gate; trip the local breaker",
+      "page": null,
+      "pageVerified": false,
+      "sourceTermId": 415,
+      "independentlyVerified": true,
+      "sourceType": "原厂继电保护技术论文",
+      "auditBatch": "二审-Batch05",
+      "supportsFullTerm": true,
+      "evidenceBoundary": "已核实原生专业英文用例；非中英双语直接对照。"
     }
   ],
   "416": [
@@ -1204,35 +1581,24 @@
       "independentlyVerified": false
     },
     {
-      "title": "Why Won’t an MCB Shunt Release Trip the Breaker During a Remote Test?",
-      "publisher": "ETEK Electric",
-      "url": "https://www.etek-china.com/residual-current-device/mcb-shunt-release-remote-trip-failure",
-      "context": "Explicit technical phrase remote trip command in product commissioning context。厂家文章直接使用 remote trip command，注意 remote open 不完全等于保护跳闸。",
+      "title": "Feeder Protection REF601 Application Manual (1MDU07204-YN)",
+      "publisher": "ABB",
+      "url": "https://search.abb.com/library/Download.aspx?DocumentID=1MDU07204-YN&LanguageCode=en&DocumentPartId=&Action=Launch",
+      "context": "ABB原厂保护装置应用手册第24页明确使用 remote trip command，替代原外贸低压断路器文章。",
       "evidenceGrade": "B",
-      "verifiedAt": "2026-11-17",
-      "locator": "Explicit technical phrase remote trip command in product commissioning context",
-      "page": null,
-      "pageVerified": false,
+      "verifiedAt": "2026-12-05",
+      "locator": "§4.6 Breaker control & Trip command operation: remote trip command",
+      "page": 24,
+      "pageVerified": true,
       "sourceTermId": 417,
       "independentlyVerified": true,
-      "matchedEnglish": "remote trip command",
-      "auditBatch": "batch009",
-      "verificationLimit": "A=来源明确中英直对；B=英文专业用例；C=背景或部分对应。PDF页码未经逐页确认，因此不提供准确页码。",
-      "sourceMethod": "公开检索结果及可见网页内容核对；不将来源所在网页的完整内容视为已阅读全文"
+      "sourceType": "原厂继电保护应用手册",
+      "auditBatch": "二审-Batch13",
+      "supportsFullTerm": true,
+      "evidenceBoundary": "已核实原生专业英文用例；非中英双语直接对照。"
     }
   ],
   "418": [
-    {
-      "title": "Electric Power Illustrated Glossary／Glossary of Terms",
-      "publisher": "U.S. OSHA",
-      "url": "https://www.osha.gov/etools/electric-power/glossary-terms",
-      "context": "来源为开关及接地设备的概念背景；词条包含多种控制命令，尚需逐项核实。（继承自拆分前词条 #12 的资料，仅作背景；“closing successful — 合闸成功”尚未逐项核实，不构成译法直接证据。）",
-      "evidenceGrade": "C",
-      "verifiedAt": "2026-11-08",
-      "sourceTermId": 12,
-      "sourcePartIndex": 7,
-      "independentlyVerified": false
-    },
     {
       "title": "Masterpact MTZ Troubleshooting",
       "publisher": "Schneider Electric",
@@ -1283,76 +1649,43 @@
   ],
   "420": [
     {
-      "title": "Electric Power Illustrated Glossary／Glossary of Terms",
-      "publisher": "U.S. OSHA",
-      "url": "https://www.osha.gov/etools/electric-power/glossary-terms",
-      "context": "来源为开关及接地设备的概念背景；词条包含多种控制命令，尚需逐项核实。（继承自拆分前词条 #12 的资料，仅作背景；“tripping successful — 跳闸成功”尚未逐项核实，不构成译法直接证据。）",
+      "title": "MasterPact MTZ Troubleshooting",
+      "publisher": "Schneider Electric",
+      "url": "https://productinfo.se.com/masterpact-mtz/5bec4e87347bdf0001da09c1/English/English/0614IB1701EN%20Masterpact%20MTZ2_MTZ3%20User%20Guide%20%28bookmap%29_0000154416.xml/%24/MasterpactMTZTroubleshooting-E1B15CD5",
+      "context": "施耐德官方手册替代原 ManualsLib 第三方转载页与泛化 OSHA 链接，提供断路器分合闸状态提示语境；维持C级。",
       "evidenceGrade": "C",
-      "verifiedAt": "2026-11-08",
-      "sourceTermId": 12,
-      "sourcePartIndex": 9,
-      "independentlyVerified": false
-    },
-    {
-      "title": "Trouble Shooting — ABB SPAA 341 C/E351",
-      "publisher": "ManualsLib (ABB equipment manual reproduction)",
-      "url": "https://www.manualslib.com/manual/1376995/Abb-Spaa-341-C-E351.html?page=127",
-      "context": "Equipment failure indications: CB opening failed, CB closing failed。设备资料列出开断失败，不支持完整 tripping successful 固定状态标签。",
-      "evidenceGrade": "C",
-      "verifiedAt": "2026-11-17",
-      "locator": "Equipment failure indications: CB opening failed, CB closing failed",
+      "verifiedAt": "2026-12-04",
+      "locator": "HMI operation status indications (Close/Open failure)",
       "page": null,
       "pageVerified": false,
       "sourceTermId": 420,
       "independentlyVerified": true,
-      "matchedEnglish": "CB opening failed / CB closing failed",
-      "auditBatch": "batch009",
-      "verificationLimit": "A=来源明确中英直对；B=英文专业用例；C=背景或部分对应。PDF页码未经逐页确认，因此不提供准确页码。",
-      "sourceMethod": "公开检索结果及可见网页内容核对；不将来源所在网页的完整内容视为已阅读全文"
+      "sourceType": "原厂断路器手册",
+      "auditBatch": "二审-Batch05",
+      "supportsFullTerm": false,
+      "evidenceBoundary": "需按具体监控/保护装置HMI英文字符串定稿"
     }
   ],
   "421": [
     {
-      "title": "Electric Power Illustrated Glossary／Glossary of Terms",
-      "publisher": "U.S. OSHA",
-      "url": "https://www.osha.gov/etools/electric-power/glossary-terms",
-      "context": "来源为开关及接地设备的概念背景；词条包含多种控制命令，尚需逐项核实。（继承自拆分前词条 #12 的资料，仅作背景；“tripping failed — 跳闸失败”尚未逐项核实，不构成译法直接证据。）",
+      "title": "MasterPact MTZ Troubleshooting",
+      "publisher": "Schneider Electric",
+      "url": "https://productinfo.se.com/masterpact-mtz/5bec4e87347bdf0001da09c1/English/English/0614IB1701EN%20Masterpact%20MTZ2_MTZ3%20User%20Guide%20%28bookmap%29_0000154416.xml/%24/MasterpactMTZTroubleshooting-E1B15CD5",
+      "context": "施耐德官方手册替代原 ManualsLib 第三方转载与泛化 OSHA 页；因具体 HMI 跳闸失败短句因厂家而异，与 ID 418/420 对称降为 C 级。",
       "evidenceGrade": "C",
-      "verifiedAt": "2026-11-08",
-      "sourceTermId": 12,
-      "sourcePartIndex": 10,
-      "independentlyVerified": false
-    },
-    {
-      "title": "Trouble Shooting — ABB SPAA 341 C/E351",
-      "publisher": "ManualsLib (ABB equipment manual reproduction)",
-      "url": "https://www.manualslib.com/manual/1376995/Abb-Spaa-341-C-E351.html?page=127",
-      "context": "Equipment failure indications: CB opening failed, CB closing failed。设备资料使用 CB opening failed；结合断路器跳闸状态，推荐 trip failed（作为人机界面状态，需按设备定义）。",
-      "evidenceGrade": "B",
-      "verifiedAt": "2026-11-17",
-      "locator": "Equipment failure indications: CB opening failed, CB closing failed",
+      "verifiedAt": "2026-12-04",
+      "locator": "HMI operation failure indications (Close/Open has failed)",
       "page": null,
       "pageVerified": false,
       "sourceTermId": 421,
       "independentlyVerified": true,
-      "matchedEnglish": "CB opening failed / CB closing failed",
-      "auditBatch": "batch009",
-      "verificationLimit": "A=来源明确中英直对；B=英文专业用例；C=背景或部分对应。PDF页码未经逐页确认，因此不提供准确页码。",
-      "sourceMethod": "公开检索结果及可见网页内容核对；不将来源所在网页的完整内容视为已阅读全文"
+      "sourceType": "原厂断路器手册",
+      "auditBatch": "二审-Batch07",
+      "supportsFullTerm": false,
+      "evidenceBoundary": "需按具体监控/保护装置HMI英文字符串定稿"
     }
   ],
   "422": [
-    {
-      "title": "Substation Automation—Protection & Control Engineer: bay control units",
-      "publisher": "Hitachi Energy",
-      "url": "https://www.hitachienergy.com/us/en/careers/open-jobs/details/JID3-219826",
-      "context": "来源含 switching objects，局部对应开关控制语境。（继承自拆分前词条 #13 的资料，仅作背景；“switching operation — 开关操作”尚未逐项核实，不构成译法直接证据。）",
-      "evidenceGrade": "C",
-      "verifiedAt": "2026-11-08",
-      "sourceTermId": 13,
-      "sourcePartIndex": 2,
-      "independentlyVerified": false
-    },
     {
       "title": "Control Features (Circuit Breaker Control)",
       "publisher": "Schneider Electric",
@@ -1373,17 +1706,6 @@
   ],
   "423": [
     {
-      "title": "Substation Automation—Protection & Control Engineer: bay control units",
-      "publisher": "Hitachi Energy",
-      "url": "https://www.hitachienergy.com/us/en/careers/open-jobs/details/JID3-219826",
-      "context": "来源含 switching objects，局部对应开关控制语境。（继承自拆分前词条 #13 的资料，仅作背景；“switch maintenance — 开关检修”尚未逐项核实，不构成译法直接证据。）",
-      "evidenceGrade": "C",
-      "verifiedAt": "2026-11-08",
-      "sourceTermId": 13,
-      "sourcePartIndex": 3,
-      "independentlyVerified": false
-    },
-    {
       "title": "SEL-787 Transformer Protection Relay",
       "publisher": "Schweitzer Engineering Laboratories",
       "url": "https://selinc.com/products/787/",
@@ -1402,17 +1724,6 @@
     }
   ],
   "424": [
-    {
-      "title": "Substation Automation—Protection & Control Engineer: bay control units",
-      "publisher": "Hitachi Energy",
-      "url": "https://www.hitachienergy.com/us/en/careers/open-jobs/details/JID3-219826",
-      "context": "来源含 switching objects，局部对应开关控制语境。（继承自拆分前词条 #13 的资料，仅作背景；“switch status signal — 开关信号”尚未逐项核实，不构成译法直接证据。）",
-      "evidenceGrade": "C",
-      "verifiedAt": "2026-11-08",
-      "sourceTermId": 13,
-      "sourcePartIndex": 4,
-      "independentlyVerified": false
-    },
     {
       "title": "Control Features (Circuit Breaker Control)",
       "publisher": "Schneider Electric",
@@ -1433,18 +1744,6 @@
   ],
   "425": [
     {
-      "title": "Substation Automation—Protection & Control Engineer: bay control units",
-      "publisher": "Hitachi Energy",
-      "url": "https://www.hitachienergy.com/us/en/careers/open-jobs/details/JID3-219826",
-      "context": "来源直接使用 Bay Control Unit；公用间隔/主变间隔等复合搭配仍需更直接出处。（继承自拆分前词条 #14 的资料，仅作背景；“common bay — 公用间隔”尚未逐项核实，不构成译法直接证据。）",
-      "evidenceGrade": "C",
-      "verifiedAt": "2026-11-08",
-      "locator": "Bay Control Unit",
-      "sourceTermId": 14,
-      "sourcePartIndex": 2,
-      "independentlyVerified": false
-    },
-    {
       "title": "T2 Grid Substation Technical Specifications — Common Bay Unit",
       "publisher": "Ceylon Electricity Board",
       "url": "https://www.ceb.lk/front_img/tender_pdf/200625100611Volume_05_of_08_GPDEEIIP_-_T2_-_P8_-_Lot_B_25_06_2020.pdf",
@@ -1463,18 +1762,6 @@
     }
   ],
   "426": [
-    {
-      "title": "Substation Automation—Protection & Control Engineer: bay control units",
-      "publisher": "Hitachi Energy",
-      "url": "https://www.hitachienergy.com/us/en/careers/open-jobs/details/JID3-219826",
-      "context": "来源直接使用 Bay Control Unit；公用间隔/主变间隔等复合搭配仍需更直接出处。（继承自拆分前词条 #14 的资料，仅作背景；“main transformer bay — 主变间隔”尚未逐项核实，不构成译法直接证据。）",
-      "evidenceGrade": "C",
-      "verifiedAt": "2026-11-08",
-      "locator": "Bay Control Unit",
-      "sourceTermId": 14,
-      "sourcePartIndex": 3,
-      "independentlyVerified": false
-    },
     {
       "title": "KS Modular Indoor Transformer Substation Brochure",
       "publisher": "ABB",
@@ -1495,18 +1782,6 @@
   ],
   "427": [
     {
-      "title": "Substation Automation—Protection & Control Engineer: bay control units",
-      "publisher": "Hitachi Energy",
-      "url": "https://www.hitachienergy.com/us/en/careers/open-jobs/details/JID3-219826",
-      "context": "来源直接使用 Bay Control Unit；公用间隔/主变间隔等复合搭配仍需更直接出处。（继承自拆分前词条 #14 的资料，仅作背景；“line bay — 线路间隔”尚未逐项核实，不构成译法直接证据。）",
-      "evidenceGrade": "C",
-      "verifiedAt": "2026-11-08",
-      "locator": "Bay Control Unit",
-      "sourceTermId": 14,
-      "sourcePartIndex": 4,
-      "independentlyVerified": false
-    },
-    {
       "title": "KS Modular Indoor Transformer Substation Brochure",
       "publisher": "ABB",
       "url": "https://library.e.abb.com/public/621fe34539c44a69ae9d9ff3249cd94b/KS%20modular%20system%20indoor.pdf",
@@ -1526,17 +1801,6 @@
   ],
   "428": [
     {
-      "title": "Substation Automation—Protection & Control Engineer: bay control units",
-      "publisher": "Hitachi Energy",
-      "url": "https://www.hitachienergy.com/us/en/careers/open-jobs/details/JID3-219826",
-      "context": "仅为变电站保护控制背景；enable/take out of service 未见对应术语定义。（继承自拆分前词条 #15 的资料，仅作背景；“disable / take out of service — 退出”尚未逐项核实，不构成译法直接证据。）",
-      "evidenceGrade": "C",
-      "verifiedAt": "2026-11-08",
-      "sourceTermId": 15,
-      "sourcePartIndex": 2,
-      "independentlyVerified": false
-    },
-    {
       "title": "MasterPact MTZ — Troubleshooting: Control operations",
       "publisher": "Schneider Electric",
       "url": "https://productinfo.se.com/masterpactmtz2-3userguide/doca0101-mtz2-3-user-guide/English/BM_MasterPact%20MTZ2_3_b5effd44_T001601218.xml/%24/TPC_ControlOperationsFromIOModule_354b1ab7_T000221844",
@@ -1552,6 +1816,40 @@
       "auditBatch": "batch009",
       "verificationLimit": "A=来源明确中英直对；B=英文专业用例；C=背景或部分对应。PDF页码未经逐页确认，因此不提供准确页码。",
       "sourceMethod": "公开检索结果及可见网页内容核对；不将来源所在网页的完整内容视为已阅读全文"
+    },
+    {
+      "title": "REF615R DNP3 Communication Protocol Manual",
+      "publisher": "ABB",
+      "url": "https://library.e.abb.com/public/6fdd40710b344fada8e711e7bad1ad10/REF615R_dnp3prot_240048_ENc.pdf",
+      "context": "ABB 保护手册明确使用 enabled/disabled 描述保护功能投退，与 Batch 02 ID 15（投入）对称核定。",
+      "evidenceGrade": "B",
+      "verifiedAt": "2026-12-04",
+      "locator": "The function can be enabled and disabled with the Operation setting",
+      "page": null,
+      "pageVerified": false,
+      "sourceTermId": 428,
+      "independentlyVerified": true,
+      "sourceType": "原厂通信规约手册",
+      "auditBatch": "二审-Batch05",
+      "supportsFullTerm": true,
+      "evidenceBoundary": "已核实原生专业英文用例；非中英双语直接对照。"
+    },
+    {
+      "title": "Reyrolle 7SR45 Device Manual",
+      "publisher": "Siemens",
+      "url": "https://cache.industry.siemens.com/dl/files/564/109781564/att_1034088/v1/7SR45_Device_Manual_en.pdf",
+      "context": "西门子保护手册明确使用 Out of Service Mode 描述装置退出运行状态。",
+      "evidenceGrade": "B",
+      "verifiedAt": "2026-12-04",
+      "locator": "Out of Service Mode",
+      "page": null,
+      "pageVerified": false,
+      "sourceTermId": 428,
+      "independentlyVerified": true,
+      "sourceType": "原厂保护装置手册",
+      "auditBatch": "二审-Batch05",
+      "supportsFullTerm": true,
+      "evidenceBoundary": "已核实原生专业英文用例；非中英双语直接对照。"
     }
   ],
   "429": [
@@ -1579,8 +1877,9 @@
       "sourcePartIndex": 2,
       "independentlyVerified": true,
       "sourceSupport": "partial_background",
-      "auditBatch": "batch010",
-      "sourceCode": "LINK"
+      "auditBatch": "二审-Batch05",
+      "sourceCode": "LINK",
+      "evidenceBoundary": "第三方摘录NB/T 12047，仅作硬/软压板类属参考"
     },
     {
       "title": "SEL-700BT Motor Bus Transfer Relay",
@@ -1611,7 +1910,8 @@
       "sourceTermId": 429,
       "supplementBatch": "v3.2-supplement040",
       "supportsFullTerm": false,
-      "evidenceBoundary": "证明备自投功能压板存在，但 automatic transfer enable link 仅描述性组合。"
+      "evidenceBoundary": "第三方转载中文说明书，仅证国内压板功能概念",
+      "auditBatch": "二审-Batch05"
     }
   ],
   "430": [
@@ -1639,8 +1939,9 @@
       "sourcePartIndex": 3,
       "independentlyVerified": true,
       "sourceSupport": "partial_background",
-      "auditBatch": "batch010",
-      "sourceCode": "LINK"
+      "auditBatch": "二审-Batch05",
+      "sourceCode": "LINK",
+      "evidenceBoundary": "第三方摘录NB/T 12047，仅作压板类属参考"
     },
     {
       "title": "ABB Distribution Protection Unit 2000R — Instruction Booklet",
@@ -1671,7 +1972,8 @@
       "sourceTermId": 430,
       "supplementBatch": "v3.2-supplement040",
       "supportsFullTerm": false,
-      "evidenceBoundary": "原厂中文列“检同期软压板”；英文 synchrocheck 仅功能证据。"
+      "evidenceBoundary": "第三方转载中文说明书，仅证国内检同期压板概念",
+      "auditBatch": "二审-Batch05"
     }
   ],
   "431": [
@@ -1699,8 +2001,9 @@
       "sourcePartIndex": 4,
       "independentlyVerified": true,
       "sourceSupport": "partial_background",
-      "auditBatch": "batch010",
-      "sourceCode": "LINK"
+      "auditBatch": "二审-Batch05",
+      "sourceCode": "LINK",
+      "evidenceBoundary": "第三方摘录NB/T 12047，仅作压板类属参考"
     },
     {
       "title": "ABB Distribution Protection Unit 2000R — Instruction Booklet",
@@ -1731,7 +2034,8 @@
       "sourceTermId": 431,
       "supplementBatch": "v3.2-supplement040",
       "supportsFullTerm": false,
-      "evidenceBoundary": "中文手册明确“检无压软压板”；dead-bus-check enable link 未直接出现。"
+      "evidenceBoundary": "第三方转载中文说明书，仅证国内检无压压板概念",
+      "auditBatch": "二审-Batch05"
     }
   ],
   "432": [
@@ -1759,8 +2063,9 @@
       "sourcePartIndex": 5,
       "independentlyVerified": true,
       "sourceSupport": "partial_background",
-      "auditBatch": "batch010",
-      "sourceCode": "LINK"
+      "auditBatch": "二审-Batch05",
+      "sourceCode": "LINK",
+      "evidenceBoundary": "第三方摘录NB/T 12047，仅作压板类属参考"
     },
     {
       "title": "PCS-9611A-GZK线路保护装置技术使用说明书",
@@ -1775,7 +2080,8 @@
       "sourceTermId": 432,
       "supplementBatch": "v3.2-supplement040",
       "supportsFullTerm": false,
-      "evidenceBoundary": "控制逻辑投入与软硬压板投退属于同一装置类别，但非完整英文直证。"
+      "evidenceBoundary": "第三方转载中文说明书，仅证压板概念",
+      "auditBatch": "二审-Batch05"
     }
   ],
   "433": [
@@ -1788,7 +2094,8 @@
       "verifiedAt": "2026-11-08",
       "sourceTermId": 16,
       "sourcePartIndex": 6,
-      "independentlyVerified": false
+      "independentlyVerified": false,
+      "auditBatch": "二审-Batch01"
     },
     {
       "title": "PCS-9611A-GZK线路保护装置技术使用说明书",
@@ -1803,7 +2110,8 @@
       "sourceTermId": 433,
       "supplementBatch": "v3.2-supplement040",
       "supportsFullTerm": false,
-      "evidenceBoundary": "“普通压板”无确切器件类别；一般 protection link 也不能验证 general-purpose link。"
+      "evidenceBoundary": "“普通压板”无确切器件类别；一般 protection link 也不能验证 general-purpose link。",
+      "auditBatch": "二审-Batch01"
     }
   ],
   "434": [
@@ -1850,8 +2158,9 @@
       "sourcePartIndex": 7,
       "independentlyVerified": true,
       "sourceSupport": "partial_background",
-      "auditBatch": "batch010",
-      "sourceCode": "LINK"
+      "auditBatch": "二审-Batch05",
+      "sourceCode": "LINK",
+      "evidenceBoundary": "第三方摘录NB/T 12047，仅作压板类属参考"
     },
     {
       "title": "PCS-9611A-GZK线路保护装置技术使用说明书",
@@ -1866,7 +2175,8 @@
       "sourceTermId": 434,
       "supplementBatch": "v3.2-supplement040",
       "supportsFullTerm": false,
-      "evidenceBoundary": "同期功能压板语境可证，但 enable link 英语组合没有原厂证据。"
+      "evidenceBoundary": "第三方转载中文说明书，仅证压板概念",
+      "auditBatch": "二审-Batch05"
     }
   ],
   "435": [
@@ -1879,7 +2189,8 @@
       "verifiedAt": "2026-11-08",
       "sourceTermId": 16,
       "sourcePartIndex": 8,
-      "independentlyVerified": false
+      "independentlyVerified": false,
+      "auditBatch": "二审-Batch01"
     },
     {
       "title": "PCS-9611A-GZK线路保护装置技术使用说明书",
@@ -1894,7 +2205,8 @@
       "sourceTermId": 435,
       "supplementBatch": "v3.2-supplement040",
       "supportsFullTerm": false,
-      "evidenceBoundary": "数字12/13/14的方式编码含义未知；背景资料不能核定完整术语。"
+      "evidenceBoundary": "数字12/13/14的方式编码含义未知；背景资料不能核定完整术语。",
+      "auditBatch": "二审-Batch01"
     }
   ],
   "436": [
@@ -1907,7 +2219,8 @@
       "verifiedAt": "2026-11-08",
       "sourceTermId": 16,
       "sourcePartIndex": 9,
-      "independentlyVerified": false
+      "independentlyVerified": false,
+      "auditBatch": "二审-Batch01"
     },
     {
       "title": "PCS-9611A-GZK线路保护装置技术使用说明书",
@@ -1922,7 +2235,8 @@
       "sourceTermId": 436,
       "supplementBatch": "v3.2-supplement040",
       "supportsFullTerm": false,
-      "evidenceBoundary": "“固定方式”涉及接点逻辑未知；无合格的完整英文名。"
+      "evidenceBoundary": "“固定方式”涉及接点逻辑未知；无合格的完整英文名。",
+      "auditBatch": "二审-Batch01"
     }
   ],
   "437": [
@@ -1969,8 +2283,9 @@
       "sourcePartIndex": 10,
       "independentlyVerified": true,
       "sourceSupport": "partial_background",
-      "auditBatch": "batch010",
-      "sourceCode": "LINK"
+      "auditBatch": "二审-Batch05",
+      "sourceCode": "LINK",
+      "evidenceBoundary": "第三方摘录NB/T 12047，仅作压板类属参考"
     },
     {
       "title": "PCS-9611A-GZK线路保护装置技术使用说明书",
@@ -1985,21 +2300,11 @@
       "sourceTermId": 437,
       "supplementBatch": "v3.2-supplement040",
       "supportsFullTerm": false,
-      "evidenceBoundary": "准同期是一类同期操作，实际名称可能是 synchronizing enable / check enable；目前只保留暂译。"
+      "evidenceBoundary": "第三方转载中文说明书，仅证压板概念",
+      "auditBatch": "二审-Batch05"
     }
   ],
   "438": [
-    {
-      "title": "Substation Automation—Protection & Control Engineer: bay control units",
-      "publisher": "Hitachi Energy",
-      "url": "https://www.hitachienergy.com/us/en/careers/open-jobs/details/JID3-219826",
-      "context": "变电站控制与自动化语境；滑差、相差、频差的逐项英译待更专业资料。（继承自拆分前词条 #17 的资料，仅作背景；“slip frequency — 同期滑差”尚未逐项核实，不构成译法直接证据。）",
-      "evidenceGrade": "C",
-      "verifiedAt": "2026-11-08",
-      "sourceTermId": 17,
-      "sourcePartIndex": 2,
-      "independentlyVerified": false
-    },
     {
       "title": "Synchronism-Check Breaker Failure (25BF) Protection",
       "publisher": "Schweitzer Engineering Laboratories",
@@ -2038,17 +2343,6 @@
   ],
   "439": [
     {
-      "title": "Substation Automation—Protection & Control Engineer: bay control units",
-      "publisher": "Hitachi Energy",
-      "url": "https://www.hitachienergy.com/us/en/careers/open-jobs/details/JID3-219826",
-      "context": "变电站控制与自动化语境；滑差、相差、频差的逐项英译待更专业资料。（继承自拆分前词条 #17 的资料，仅作背景；“frequency difference — 同期频差”尚未逐项核实，不构成译法直接证据。）",
-      "evidenceGrade": "C",
-      "verifiedAt": "2026-11-08",
-      "sourceTermId": 17,
-      "sourcePartIndex": 3,
-      "independentlyVerified": false
-    },
-    {
       "title": "SYNCHROTACT Datasheet — SYNCHROTACT 6",
       "publisher": "ABB Switzerland Ltd.",
       "url": "https://library.e.abb.com/public/6c374fb83850448797e391fdaf177eb5/3BHS901067E01%20F.pdf",
@@ -2069,17 +2363,6 @@
     }
   ],
   "440": [
-    {
-      "title": "Substation Automation—Protection & Control Engineer: bay control units",
-      "publisher": "Hitachi Energy",
-      "url": "https://www.hitachienergy.com/us/en/careers/open-jobs/details/JID3-219826",
-      "context": "变电站控制与自动化语境；滑差、相差、频差的逐项英译待更专业资料。（继承自拆分前词条 #17 的资料，仅作背景；“phase-angle difference — 同期相差”尚未逐项核实，不构成译法直接证据。）",
-      "evidenceGrade": "C",
-      "verifiedAt": "2026-11-08",
-      "sourceTermId": 17,
-      "sourcePartIndex": 4,
-      "independentlyVerified": false
-    },
     {
       "title": "SYNCHROTACT Datasheet — SYNCHROTACT 6",
       "publisher": "ABB Switzerland Ltd.",
@@ -2102,17 +2385,6 @@
   ],
   "441": [
     {
-      "title": "Substation Automation—Protection & Control Engineer: bay control units",
-      "publisher": "Hitachi Energy",
-      "url": "https://www.hitachienergy.com/us/en/careers/open-jobs/details/JID3-219826",
-      "context": "变电站控制与自动化语境；滑差、相差、频差的逐项英译待更专业资料。（继承自拆分前词条 #17 的资料，仅作背景；“voltage difference — 同期压差”尚未逐项核实，不构成译法直接证据。）",
-      "evidenceGrade": "C",
-      "verifiedAt": "2026-11-08",
-      "sourceTermId": 17,
-      "sourcePartIndex": 5,
-      "independentlyVerified": false
-    },
-    {
       "title": "SYNCHROTACT Datasheet — SYNCHROTACT 6",
       "publisher": "ABB Switzerland Ltd.",
       "url": "https://library.e.abb.com/public/6c374fb83850448797e391fdaf177eb5/3BHS901067E01%20F.pdf",
@@ -2134,17 +2406,6 @@
   ],
   "442": [
     {
-      "title": "Substation Automation—Protection & Control Engineer: bay control units",
-      "publisher": "Hitachi Energy",
-      "url": "https://www.hitachienergy.com/us/en/careers/open-jobs/details/JID3-219826",
-      "context": "变电站控制与自动化背景；准同期及各项条件未在来源逐词对应。（继承自拆分前词条 #18 的资料，仅作背景；“phase-angle criterion not met — 准同期角差条件不满足”尚未逐项核实，不构成译法直接证据。）",
-      "evidenceGrade": "C",
-      "verifiedAt": "2026-11-08",
-      "sourceTermId": 18,
-      "sourcePartIndex": 2,
-      "independentlyVerified": false
-    },
-    {
       "title": "SYNCHROTACT Datasheet — SYNCHROTACT 6",
       "publisher": "ABB Switzerland Ltd.",
       "url": "https://library.e.abb.com/public/6c374fb83850448797e391fdaf177eb5/3BHS901067E01%20F.pdf",
@@ -2162,35 +2423,9 @@
       "verifiedPrintedPage": "10",
       "pdfPageIndex": 9,
       "pageVerification": "screenshot verified"
-    },
-    {
-      "title": "Woodward SPM-D2-11 — Synchronization operating conditions",
-      "publisher": "Woodward（ManualsLib转录）",
-      "url": "https://www.manualslib.com/manual/2397854/Woodward-Spm-D2-11.html?page=25",
-      "context": "厂家手册描述频率、相角和电压等同期条件，未出现本库四条完整中文HMI提示所对应的英文原句。",
-      "evidenceGrade": "C",
-      "verifiedAt": "2026-11-22",
-      "locator": "Operating Conditions; Synchronization（网页第25页）",
-      "sourceType": "厂家手册的第三方HTML转载",
-      "independentlyVerified": true,
-      "sourceTermId": 442,
-      "supplementBatch": "v3.2-supplement040",
-      "supportsFullTerm": false,
-      "evidenceBoundary": "相角差确为同期条件；整句 phase-angle criterion not met 是拟拟的提示短句。"
     }
   ],
   "443": [
-    {
-      "title": "Substation Automation—Protection & Control Engineer: bay control units",
-      "publisher": "Hitachi Energy",
-      "url": "https://www.hitachienergy.com/us/en/careers/open-jobs/details/JID3-219826",
-      "context": "变电站控制与自动化背景；准同期及各项条件未在来源逐词对应。（继承自拆分前词条 #18 的资料，仅作背景；“frequency-difference criterion not met — 准同期频差条件不满足”尚未逐项核实，不构成译法直接证据。）",
-      "evidenceGrade": "C",
-      "verifiedAt": "2026-11-08",
-      "sourceTermId": 18,
-      "sourcePartIndex": 3,
-      "independentlyVerified": false
-    },
     {
       "title": "SYNCHROTACT Datasheet — SYNCHROTACT 6",
       "publisher": "ABB Switzerland Ltd.",
@@ -2209,35 +2444,9 @@
       "verifiedPrintedPage": "10",
       "pdfPageIndex": 9,
       "pageVerification": "screenshot verified"
-    },
-    {
-      "title": "Woodward SPM-D2-11 — Synchronization operating conditions",
-      "publisher": "Woodward（ManualsLib转录）",
-      "url": "https://www.manualslib.com/manual/2397854/Woodward-Spm-D2-11.html?page=25",
-      "context": "厂家手册描述频率、相角和电压等同期条件，未出现本库四条完整中文HMI提示所对应的英文原句。",
-      "evidenceGrade": "C",
-      "verifiedAt": "2026-11-22",
-      "locator": "Operating Conditions; Synchronization（网页第25页）",
-      "sourceType": "厂家手册的第三方HTML转载",
-      "independentlyVerified": true,
-      "sourceTermId": 443,
-      "supplementBatch": "v3.2-supplement040",
-      "supportsFullTerm": false,
-      "evidenceBoundary": "频差条件已由原厂同期说明支持，完整失败消息仍缺。"
     }
   ],
   "444": [
-    {
-      "title": "Substation Automation—Protection & Control Engineer: bay control units",
-      "publisher": "Hitachi Energy",
-      "url": "https://www.hitachienergy.com/us/en/careers/open-jobs/details/JID3-219826",
-      "context": "变电站控制与自动化背景；准同期及各项条件未在来源逐词对应。（继承自拆分前词条 #18 的资料，仅作背景；“other synchronizing criteria not met — 准同期其他条件不满足”尚未逐项核实，不构成译法直接证据。）",
-      "evidenceGrade": "C",
-      "verifiedAt": "2026-11-08",
-      "sourceTermId": 18,
-      "sourcePartIndex": 4,
-      "independentlyVerified": false
-    },
     {
       "title": "SYNCHROTACT Datasheet — SYNCHROTACT 6",
       "publisher": "ABB Switzerland Ltd.",
@@ -2256,35 +2465,9 @@
       "verifiedPrintedPage": "10",
       "pdfPageIndex": 9,
       "pageVerification": "screenshot verified"
-    },
-    {
-      "title": "Woodward SPM-D2-11 — Synchronization operating conditions",
-      "publisher": "Woodward（ManualsLib转录）",
-      "url": "https://www.manualslib.com/manual/2397854/Woodward-Spm-D2-11.html?page=25",
-      "context": "厂家手册描述频率、相角和电压等同期条件，未出现本库四条完整中文HMI提示所对应的英文原句。",
-      "evidenceGrade": "C",
-      "verifiedAt": "2026-11-22",
-      "locator": "Operating Conditions; Synchronization（网页第25页）",
-      "sourceType": "厂家手册的第三方HTML转载",
-      "independentlyVerified": true,
-      "sourceTermId": 444,
-      "supplementBatch": "v3.2-supplement040",
-      "supportsFullTerm": false,
-      "evidenceBoundary": "“其他条件”并未定义，不应理解为一项标准判据。"
     }
   ],
   "445": [
-    {
-      "title": "Substation Automation—Protection & Control Engineer: bay control units",
-      "publisher": "Hitachi Energy",
-      "url": "https://www.hitachienergy.com/us/en/careers/open-jobs/details/JID3-219826",
-      "context": "变电站控制与自动化背景；准同期及各项条件未在来源逐词对应。（继承自拆分前词条 #18 的资料，仅作背景；“voltage-difference criterion not met — 准同期压差条件不满足”尚未逐项核实，不构成译法直接证据。）",
-      "evidenceGrade": "C",
-      "verifiedAt": "2026-11-08",
-      "sourceTermId": 18,
-      "sourcePartIndex": 5,
-      "independentlyVerified": false
-    },
     {
       "title": "SYNCHROTACT Datasheet — SYNCHROTACT 6",
       "publisher": "ABB Switzerland Ltd.",
@@ -2303,36 +2486,9 @@
       "verifiedPrintedPage": "10",
       "pdfPageIndex": 9,
       "pageVerification": "screenshot verified"
-    },
-    {
-      "title": "Woodward SPM-D2-11 — Synchronization operating conditions",
-      "publisher": "Woodward（ManualsLib转录）",
-      "url": "https://www.manualslib.com/manual/2397854/Woodward-Spm-D2-11.html?page=25",
-      "context": "厂家手册描述频率、相角和电压等同期条件，未出现本库四条完整中文HMI提示所对应的英文原句。",
-      "evidenceGrade": "C",
-      "verifiedAt": "2026-11-22",
-      "locator": "Operating Conditions; Synchronization（网页第25页）",
-      "sourceType": "厂家手册的第三方HTML转载",
-      "independentlyVerified": true,
-      "sourceTermId": 445,
-      "supplementBatch": "v3.2-supplement040",
-      "supportsFullTerm": false,
-      "evidenceBoundary": "电压差为同期必要判据；未见整句电压差条件不满足消息。"
     }
   ],
   "447": [
-    {
-      "title": "Substation Automation—Protection & Control Engineer: bay control units",
-      "publisher": "Hitachi Energy",
-      "url": "https://www.hitachienergy.com/us/en/careers/open-jobs/details/JID3-219826",
-      "context": "厂商现场描述包含 bay interlocking，支持 interlocking；blocking 需要按保护功能分义。（继承自拆分前词条 #20 的资料，仅作背景；“blocking function — 闭锁功能”尚未逐项核实，不构成译法直接证据。）",
-      "evidenceGrade": "C",
-      "verifiedAt": "2026-11-08",
-      "locator": "bay interlocking",
-      "sourceTermId": 20,
-      "sourcePartIndex": 2,
-      "independentlyVerified": false
-    },
     {
       "title": "TAPCON 250 Operating Instructions",
       "publisher": "Maschinenfabrik Reinhausen",
@@ -2382,18 +2538,6 @@
   ],
   "449": [
     {
-      "title": "Electric Power Illustrated Glossary／Glossary of Terms",
-      "publisher": "U.S. OSHA",
-      "url": "https://www.osha.gov/etools/electric-power/glossary-terms",
-      "context": "设备词汇直接使用 substation；“站长、正值、值长”等人员职务尚未逐项验证。（继承自拆分前词条 #21 的资料，仅作背景；“duty operator — 正值”尚未逐项核实，不构成译法直接证据。）",
-      "evidenceGrade": "C",
-      "verifiedAt": "2026-11-08",
-      "locator": "Substations",
-      "sourceTermId": 21,
-      "sourcePartIndex": 3,
-      "independentlyVerified": false
-    },
-    {
       "title": "Entergy Transmission Function Job Titles and Descriptions",
       "publisher": "Entergy",
       "url": "https://www.oasis.oati.com/woa/docs/EES/EESdocs/Entergy_Transmission_Function_Job_Titles_and_Descriptions_20210211.htm",
@@ -2440,17 +2584,6 @@
     }
   ],
   "451": [
-    {
-      "title": "Substation Automation—Protection & Control Engineer: bay control units",
-      "publisher": "Hitachi Energy",
-      "url": "https://www.hitachienergy.com/us/en/careers/open-jobs/details/JID3-219826",
-      "context": "变电站远程测量语境，telemetry value 具体用语未直接核对。（继承自拆分前词条 #24 的资料，仅作背景；“general telemetry — 通用遥测”尚未逐项核实，不构成译法直接证据。）",
-      "evidenceGrade": "C",
-      "verifiedAt": "2026-11-08",
-      "sourceTermId": 24,
-      "sourcePartIndex": 2,
-      "independentlyVerified": false
-    },
     {
       "title": "SEL-TMU TiDL Merging Unit",
       "publisher": "Schweitzer Engineering Laboratories",
@@ -2500,17 +2633,6 @@
   ],
   "452": [
     {
-      "title": "Substation Automation—Protection & Control Engineer: bay control units",
-      "publisher": "Hitachi Energy",
-      "url": "https://www.hitachienergy.com/us/en/careers/open-jobs/details/JID3-219826",
-      "context": "变电站控制语境，telecontrol point 具体用语未直接核对。（继承自拆分前词条 #25 的资料，仅作背景；“general telecontrol — 通用遥控”尚未逐项核实，不构成译法直接证据。）",
-      "evidenceGrade": "C",
-      "verifiedAt": "2026-11-08",
-      "sourceTermId": 25,
-      "sourcePartIndex": 2,
-      "independentlyVerified": false
-    },
-    {
       "title": "SEL-700BT Motor Bus Transfer Relay",
       "publisher": "Schweitzer Engineering Laboratories",
       "url": "https://selinc.com/products/700bt",
@@ -2544,36 +2666,40 @@
   ],
   "26": [
     {
-      "title": "IEC 104 电力规约与遥脉说明",
-      "publisher": "华为云云市场产品知识库（非标准机构）",
-      "url": "https://www.huaweicloud.com/zhishi/marketplace_product_7886def6-7a74-401e-91c0-8631f719f005.html",
-      "context": "中文技术说明直接解释遥脉；未见来源证实 telemetered pulse count 为固定英文对应。",
-      "evidenceGrade": "C",
-      "verifiedAt": "2026-11-08",
-      "locator": "专业术语解释：遥脉",
+      "title": "IEC 60870-5-104:2006 Telecontrol equipment and systems (with IEC 60870-5-102 reference)",
+      "publisher": "IEC",
+      "url": "https://webstore.iec.ch/en/publication/3746",
+      "context": "IEC 60870-5 系列标准官方页面明确使用 telecontrol 及 integrated totals（脉冲累计/遥脉），替代原第三方云博客与招聘页。",
+      "evidenceGrade": "B",
+      "verifiedAt": "2026-12-04",
+      "locator": "Telecontrol equipment and systems; IEC 60870-5-102: transmission of integrated totals in electric power systems",
       "page": null,
+      "pageVerified": false,
       "sourceTermId": 26,
       "independentlyVerified": true,
-      "matchedEnglish": "遥脉为远程脉冲累计量",
-      "auditBatch": "batch002",
-      "verificationLimit": "只有背景/邻近术语；未直接证实完整译法。"
+      "sourceType": "国际标准官方目录页",
+      "auditBatch": "二审-Batch02",
+      "supportsFullTerm": true,
+      "evidenceBoundary": "已核实原生专业英文用例；非中英双语直接对照。"
     }
   ],
   "27": [
     {
-      "title": "变电站综合自动化——远动装置",
-      "publisher": "腾讯云开发者社区（技术文章）",
-      "url": "https://cloud.tencent.com/developer/news/2063946",
-      "context": "中文文章将遥信标为 Tele-indication；原词 remote indication 仅为语义接近项，建议增列更专门的备选。",
+      "title": "SIMATIC S7-based telecontrol via the IEC 60870-5 protocol (V4.0)",
+      "publisher": "Siemens",
+      "url": "https://support.industry.siemens.com/cs/attachments/87447188/87447188_IEC_Telecontrol_DOC_V40_en.pdf",
+      "context": "西门子远动手册以 Binary Messages (Single-point information) 对应遥信数据点；remote indication / telesignalling 尚缺直接双语标准核实，维持C级。",
       "evidenceGrade": "C",
-      "verifiedAt": "2026-11-08",
-      "locator": "四遥术语：Tele-indication",
-      "page": null,
+      "verifiedAt": "2026-12-04",
+      "locator": "Section 2.1 (p.5): Binary Messages (Single-point information)",
+      "page": "5",
+      "pageVerified": true,
       "sourceTermId": 27,
       "independentlyVerified": true,
-      "matchedEnglish": "Tele-indication",
-      "auditBatch": "batch002",
-      "verificationLimit": "只有背景/邻近术语；未直接证实完整译法。"
+      "sourceType": "原厂远动应用手册",
+      "auditBatch": "二审-Batch02",
+      "supportsFullTerm": false,
+      "evidenceBoundary": "如需A/B级依据，可补查IEC 60050-371或DL/T 634双语标准"
     }
   ],
   "28": [
@@ -2595,19 +2721,21 @@
   ],
   "29": [
     {
-      "title": "SICAM P38/P39 User Manual — Limit Violation Alarm",
-      "publisher": "Siemens（经第三方说明书镜像站 Manualzz 提供）",
-      "url": "https://manualzz.com/doc/41229532/siemens-sicam-p38--p39-3-phase-power-meter-user-manual",
-      "context": "西门子电力仪表说明书镜像明确使用 limit violation alarm；镜像发布者非厂家，应以原厂手册复核。",
+      "title": "SIMATIC HMI WinCC Unified V19 — Basics of alarm logging",
+      "publisher": "Siemens",
+      "url": "https://support.industry.siemens.com/cs/mdm/109828368?c=163289498379&dl=da&lc=en-AZ",
+      "context": "西门子官方监控文档替代原 Manualzz 镜像站，明确使用 limit violation 表示越限。",
       "evidenceGrade": "B",
-      "verifiedAt": "2026-11-08",
-      "locator": "3.8 Limit violation Alarm",
+      "verifiedAt": "2026-12-04",
+      "locator": "If an error or limit violation occurs, an alarm is output in Runtime",
       "page": null,
+      "pageVerified": false,
       "sourceTermId": 29,
       "independentlyVerified": true,
-      "matchedEnglish": "Limit violation Alarm",
-      "auditBatch": "batch002",
-      "verificationLimit": "直接证据仅证明列出的英文行业用法，不涵盖可能的全部语义和备选译法。"
+      "sourceType": "原厂工业监控文档",
+      "auditBatch": "二审-Batch06",
+      "supportsFullTerm": true,
+      "evidenceBoundary": "已核实原生专业英文用例；非中英双语直接对照。"
     }
   ],
   "30": [
@@ -2763,19 +2891,21 @@
   ],
   "39": [
     {
-      "title": "Sound and light alarm for transformer station（专利中英文展示）",
-      "publisher": "中国实用新型专利，经 Google Patents 展示；英译为机器生成，慎用",
-      "url": "https://patents.google.com/patent/CN2095448U/en",
-      "context": "变电站声光报警专利的自动英译含 electric bell，能证明应用场景，但不能作为可靠的专业中英权威对照。",
+      "title": "Spectra Series® Switchboards",
+      "publisher": "ABB",
+      "url": "https://search.abb.com/library/Download.aspx?DocumentID=9AKK108467A9254&LanguageCode=en&DocumentPartId&Action=Launch",
+      "context": "ABB 开关柜手册明确使用 bell alarm（断路器事故跳闸电铃告警触点），替代原专利机翻；与独立声响电铃设备仍有语境差异，暂定 C 级。",
       "evidenceGrade": "C",
-      "verifiedAt": "2026-11-08",
-      "locator": "Description: electric bell / transformer station",
-      "page": null,
+      "verifiedAt": "2026-12-04",
+      "locator": "Section 5.3: bell alarm; bell alarm reset buttons",
+      "page": "39",
+      "pageVerified": true,
       "sourceTermId": 39,
       "independentlyVerified": true,
-      "matchedEnglish": "electric bell",
-      "auditBatch": "batch002",
-      "verificationLimit": "只有背景/邻近术语；未直接证实完整译法。"
+      "sourceType": "原厂开关柜产品手册",
+      "auditBatch": "二审-Batch02",
+      "supportsFullTerm": false,
+      "evidenceBoundary": "如需B级依据，需补查变电站声光信号器/电铃英文原厂规格书"
     }
   ],
   "40": [
@@ -2827,6 +2957,23 @@
       "matchedEnglish": "digital input transitions",
       "auditBatch": "batch002",
       "verificationLimit": "只有背景/邻近术语；未直接证实完整译法。"
+    },
+    {
+      "title": "REF615R DNP3 Communication Protocol Manual",
+      "publisher": "ABB",
+      "url": "https://library.e.abb.com/public/6fdd40710b344fada8e711e7bad1ad10/REF615R_dnp3prot_240048_ENc.pdf",
+      "context": "ABB 保护通信手册明确使用 Analog inputs、Binary input points、binary input change 及 Enabled/Disabled，替代原招聘页。",
+      "evidenceGrade": "B",
+      "verifiedAt": "2026-12-04",
+      "locator": "Section 3.2: Analog inputs; Binary input points; binary input change with time; Operation setting Enabled/Disabled",
+      "page": null,
+      "pageVerified": false,
+      "sourceTermId": 42,
+      "independentlyVerified": true,
+      "sourceType": "原厂通信规约手册",
+      "auditBatch": "二审-Batch02",
+      "supportsFullTerm": true,
+      "evidenceBoundary": "已核实原生专业英文用例；非中英双语直接对照。"
     }
   ],
   "44": [
@@ -3010,6 +3157,40 @@
       "matchedEnglish": "binary inputs / trip logic",
       "auditBatch": "batch002",
       "verificationLimit": "只有背景/邻近术语；未直接证实完整译法。"
+    },
+    {
+      "title": "Instrument Transformers - Technical Information and Application Guide",
+      "publisher": "ABB",
+      "url": "https://library.e.abb.com/public/e2462bd7f816437ac1256f9a007629cf/ITTechInfoAppGuide.pdf",
+      "context": "ABB 互感器应用指南明确使用 secondary circuit of the current transformer is accidentally opened，直接印证二次回路与 CT 二次回路断线。",
+      "evidenceGrade": "B",
+      "verifiedAt": "2026-12-04",
+      "locator": "If the secondary circuit of the current transformer is accidentally opened",
+      "page": null,
+      "pageVerified": false,
+      "sourceTermId": 52,
+      "independentlyVerified": true,
+      "sourceType": "原厂技术应用指南",
+      "auditBatch": "二审-Batch02",
+      "supportsFullTerm": true,
+      "evidenceBoundary": "已核实原生专业英文用例；非中英双语直接对照。"
+    },
+    {
+      "title": "Reyrolle 7SR23: High impedance protection relay",
+      "publisher": "Siemens",
+      "url": "https://www.siemens.com/en-us/products/reyrolle/7sr23/",
+      "context": "西门子保护继电器页面明确使用 CT Supervision (CT50) 与 faults in the CT secondary circuit，证实 CT 二次回路及断线监视专业表达。",
+      "evidenceGrade": "B",
+      "verifiedAt": "2026-12-04",
+      "locator": "CT Supervision (CT50) monitors CT secondary wiring and connections / faults in the CT secondary circuit",
+      "page": null,
+      "pageVerified": false,
+      "sourceTermId": 52,
+      "independentlyVerified": true,
+      "sourceType": "原厂产品技术说明",
+      "auditBatch": "二审-Batch02",
+      "supportsFullTerm": true,
+      "evidenceBoundary": "已核实原生专业英文用例；非中英双语直接对照。"
     }
   ],
   "53": [
@@ -3295,6 +3476,23 @@
       "matchedEnglish": "Substation Step-Down Transformer",
       "auditBatch": "batch002",
       "verificationLimit": "只有背景/邻近术语；未直接证实完整译法。"
+    },
+    {
+      "title": "Power Transformers and Reactors Brochure",
+      "publisher": "GE Vernova",
+      "url": "https://www.gevernova.com/grid-solutions/sites/default/files/2025-06/POWER%20TRANSFORMERS%20AND%20REACTORS-Brochure-EN-33273-Hybrid-202502-R002.pdf",
+      "context": "GE Vernova 高压变压器手册直接使用 main transformer，证实变电站主变英文专业用法。",
+      "evidenceGrade": "B",
+      "verifiedAt": "2026-12-04",
+      "locator": "connected between the main transformer and the reactor",
+      "page": null,
+      "pageVerified": false,
+      "sourceTermId": 71,
+      "independentlyVerified": true,
+      "sourceType": "原厂变压器产品手册",
+      "auditBatch": "二审-Batch02",
+      "supportsFullTerm": true,
+      "evidenceBoundary": "已核实原生专业英文用例；非中英双语直接对照。"
     }
   ],
   "72": [
@@ -3412,6 +3610,40 @@
       "matchedEnglish": "Protective Relays",
       "auditBatch": "batch002",
       "verificationLimit": "只有背景/邻近术语；未直接证实完整译法。"
+    },
+    {
+      "title": "Power System Protective Relays: Principles & Practices",
+      "publisher": "IEEE Canada",
+      "url": "http://r7.ieee.org/sas-pesias/wp-content/uploads/sites/47/2016/12/PowerSystemProtectiveRelays_PrinciplesAndPractices.pdf",
+      "context": "IEEE 继电保护专题资料明确以 Protective Relaying 与 Power System Protection 作为学科/专业体系标准表达。",
+      "evidenceGrade": "B",
+      "verifiedAt": "2026-12-04",
+      "locator": "Page 3: Protective Relaying Principles and Applications; Power System Protection",
+      "page": "3",
+      "pageVerified": true,
+      "sourceTermId": 77,
+      "independentlyVerified": true,
+      "sourceType": "国际权威行业学会技术讲义",
+      "auditBatch": "二审-Batch02",
+      "supportsFullTerm": true,
+      "evidenceBoundary": "已核实原生专业英文用例；非中英双语直接对照。"
+    },
+    {
+      "title": "PROT 301: Protecting Power Systems for Technicians",
+      "publisher": "Schweitzer Engineering Laboratories (SEL)",
+      "url": "https://selinc.com/selu/courses/prot/301/",
+      "context": "SEL 官方培训页面直接使用 power system protection，交叉印证英语电力行业标准学科译名。",
+      "evidenceGrade": "B",
+      "verifiedAt": "2026-12-04",
+      "locator": "Course description: field of power system protection; Relaying Fundamentals",
+      "page": null,
+      "pageVerified": false,
+      "sourceTermId": 77,
+      "independentlyVerified": true,
+      "sourceType": "原厂专业培训课程说明",
+      "auditBatch": "二审-Batch02",
+      "supportsFullTerm": true,
+      "evidenceBoundary": "已核实原生专业英文用例；非中英双语直接对照。"
     }
   ],
   "78": [
@@ -3606,6 +3838,23 @@
       "matchedEnglish": "work permit / work authorization permit",
       "auditBatch": "batch003",
       "verificationLimit": "B仅证实专业英文用法；C仅提供背景，不能证明固定中英对应。"
+    },
+    {
+      "title": "Permit to work systems",
+      "publisher": "UK Health and Safety Executive (HSE)",
+      "url": "https://www.hse.gov.uk/humanfactors/topics/ptw.htm",
+      "context": "英国 HSE 明确以 permit to work 描述电气隔离与检修许可制度；未直接对应中国“检修工作票”与“操作票”区分，定为 C 级。",
+      "evidenceGrade": "C",
+      "verifiedAt": "2026-12-04",
+      "locator": "permit to work procedure; work that requires electrical or mechanical isolation; maintenance staff",
+      "page": null,
+      "pageVerified": false,
+      "sourceTermId": 84,
+      "independentlyVerified": true,
+      "sourceType": "政府监管机构安全指南",
+      "auditBatch": "二审-Batch02",
+      "supportsFullTerm": false,
+      "evidenceBoundary": "具体票种英文名称需按业主安规或双语SOP核定"
     }
   ],
   "85": [
@@ -3614,15 +3863,16 @@
       "publisher": "安全管理网（转载类中文资料，来源待核）",
       "url": "https://www.safehoo.com/Manage/System/Electric/201512/422942.shtml",
       "context": "中文制度说明可见，system of monitoring operation terminals...英文组合未经证实，须以单位原始制度确定。",
-      "evidenceGrade": "C",
+      "evidenceGrade": "D",
       "verifiedAt": "2026-11-08",
       "locator": "CN_POL: §6 监盘定位制度",
       "page": null,
       "sourceTermId": 85,
       "independentlyVerified": true,
       "matchedEnglish": "监盘定位制度",
-      "auditBatch": "batch003",
-      "verificationLimit": "B仅证实专业英文用法；C仅提供背景，不能证明固定中英对应。"
+      "auditBatch": "二审-Batch02",
+      "verificationLimit": "B仅证实专业英文用法；C仅提供背景，不能证明固定中英对应。",
+      "evidenceBoundary": "第三方安全管理网转载中文制度，无英文对应且出处未追溯至原发布单位"
     }
   ],
   "86": [
@@ -3802,6 +4052,23 @@
       "matchedEnglish": "generator output voltage",
       "auditBatch": "batch003",
       "verificationLimit": "B仅证实专业英文用法；C仅提供背景，不能证明固定中英对应。"
+    },
+    {
+      "title": "Power – Low voltage switchgear MNS",
+      "publisher": "ABB",
+      "url": "https://library.e.abb.com/public/cedbc9ba94d4d9ecc1256b19003872aa/1TGC902014D0201.pdf",
+      "context": "ABB 开关柜手册明确区分 switching device、switch disconnector、circuit-breaker 及 outgoing feeder。",
+      "evidenceGrade": "C",
+      "verifiedAt": "2026-12-04",
+      "locator": "Section 3/1: incoming feeder, outgoing feeder ... include one switching device (switch disconnectors, circuit-breakers)",
+      "page": "9",
+      "pageVerified": true,
+      "sourceTermId": 92,
+      "independentlyVerified": true,
+      "sourceType": "原厂成套开关设备手册",
+      "auditBatch": "二审-Batch02",
+      "supportsFullTerm": false,
+      "evidenceBoundary": "需按上下文区分变电站出线（outgoing feeder/line）与电源输出（output）"
     }
   ],
   "93": [
@@ -3819,6 +4086,23 @@
       "matchedEnglish": "neutral point [in neutral point system]",
       "auditBatch": "batch003",
       "verificationLimit": "B仅证实专业英文用法；C仅提供背景，不能证明固定中英对应。"
+    },
+    {
+      "title": "SIPROTEC 5 Point-on-Wave Switching Manual",
+      "publisher": "Siemens",
+      "url": "https://cache.industry.siemens.com/dl/files/210/109772210/att_1103884/v1/SIP5_PoW_V09.20_Manual_C082-3_en.pdf",
+      "context": "西门子原厂手册补充印证中性点标准英文术语 neutral point，增强原高校镜像链接的长期可访问性。",
+      "evidenceGrade": "B",
+      "verifiedAt": "2026-12-04",
+      "locator": "Figure 1-2: System with a Grounded Neutral Point",
+      "page": null,
+      "pageVerified": false,
+      "sourceTermId": 93,
+      "independentlyVerified": true,
+      "sourceType": "原厂保护控制手册",
+      "auditBatch": "二审-Batch08",
+      "supportsFullTerm": true,
+      "evidenceBoundary": "已核实原生专业英文用例；非中英双语直接对照。"
     }
   ],
   "94": [
@@ -4388,6 +4672,23 @@
       "matchedEnglish": "bushing-type insulators; support insulation",
       "auditBatch": "batch003",
       "verificationLimit": "B仅证实专业英文用法；C仅提供背景，不能证明固定中英对应。"
+    },
+    {
+      "title": "Porcelain Station Post Insulator | PSP2103001 | Hubbell Power Systems",
+      "publisher": "Hubbell Power Systems",
+      "url": "https://www.hubbell.com/hubbellpowersystems/en/products/porcelain-station-post-insulator/p/1461202",
+      "context": "Hubbell 原厂绝缘子产品明确使用 Station Post Insulator 命名变电站支柱/支持绝缘子。",
+      "evidenceGrade": "B",
+      "verifiedAt": "2026-12-04",
+      "locator": "Porcelain Station Post Insulator",
+      "page": null,
+      "pageVerified": false,
+      "sourceTermId": 118,
+      "independentlyVerified": true,
+      "sourceType": "原厂绝缘子产品规格",
+      "auditBatch": "二审-Batch03",
+      "supportsFullTerm": true,
+      "evidenceBoundary": "已核实原生专业英文用例；非中英双语直接对照。"
     }
   ],
   "119": [
@@ -5202,6 +5503,23 @@
       "sourcePartIndex": null,
       "independentlyVerified": true,
       "matchedEnglish": "field breaker; field suppression"
+    },
+    {
+      "title": "Limitamp Medium Voltage Motor Control Center Application Guide (9AKK108468A2388)",
+      "publisher": "ABB",
+      "url": "https://search.abb.com/library/Download.aspx?DocumentID=9AKK108468A2388&LanguageCode=en&DocumentPartId&Action=Launch",
+      "context": "ABB官方应用指南明确使用 IEEE 41 号器件名 Field circuit breaker 及 field discharge resistor，印证灭磁开关常用规范译法。",
+      "evidenceGrade": "B",
+      "verifiedAt": "2026-12-04",
+      "locator": "Device 41: Field circuit breaker; field discharge resistor",
+      "page": null,
+      "pageVerified": false,
+      "sourceTermId": 158,
+      "independentlyVerified": true,
+      "sourceType": "原厂应用指南",
+      "auditBatch": "二审-Batch09",
+      "supportsFullTerm": true,
+      "evidenceBoundary": "已核实原生专业英文用例；非中英双语直接对照。"
     }
   ],
   "160": [
@@ -5452,18 +5770,21 @@
   ],
   "172": [
     {
-      "title": "Parallel Correlative Study of the Heat Balance Test Process for Turbo-Generators",
-      "publisher": "Electrical Power Engineering journal (SCIRP)",
-      "url": "https://www.scirp.net/journal/paperinformation?paperid=65008",
-      "context": "发电机效率热平衡研究表格中直接给 bearing oil outlet temperature。",
+      "title": "Rules and Regulations for the Classification of Naval Ships — Vol 2, Pt 2, Ch 3, Section 7 Control and Monitoring",
+      "publisher": "Lloyd's Register (IMO Rules)",
+      "url": "https://www.imorules.com/NSR_V2_PT2_CH3_7.html",
+      "context": "劳氏船级社汽轮机监控报警规范表 3.7.1 明确使用 bearing oil outlet temperature，替代原低公信力开放获取期刊链接。",
       "evidenceGrade": "B",
-      "verifiedAt": "2026-11-08",
-      "locator": "Table 1 / 3 — Bearing oil",
+      "verifiedAt": "2026-12-04",
+      "locator": "Table 3.7.1 Steam turbine machinery: Alarms and safeguards — Bearing oil outlet temperature",
       "page": null,
+      "pageVerified": false,
       "sourceTermId": 172,
-      "sourcePartIndex": null,
       "independentlyVerified": true,
-      "matchedEnglish": "bearing oil outlet temperature"
+      "sourceType": "船级社/汽轮机权威技术规范",
+      "auditBatch": "二审-Batch09",
+      "supportsFullTerm": true,
+      "evidenceBoundary": "已核实原生专业英文用例；非中英双语直接对照。"
     }
   ],
   "173": [
@@ -5734,88 +6055,110 @@
   ],
   "185": [
     {
-      "title": "1500kVA 22/0.4kV Transformer Tank Is Manufacturing",
-      "publisher": "Jiangshan Scotech Electrical",
-      "url": "https://www.scotech-electrical.com/news/1500kva-22-0-4kv-transformer-tank-is-manufactu-51858362.html",
-      "context": "变压器箱体基础固定语境实际使用 anchor bolts；虽为通用机械件，但在该设备中有明确应用。",
+      "title": "12/24 kV Medium Voltage Switchgear Type AX1 — Installation, Commissioning, Operations and Maintenance Manual",
+      "publisher": "ABB",
+      "url": "https://library.e.abb.com/public/0766d134e5eed7db85256b1300776bce/manual.pdf",
+      "context": "ABB原厂中压开关设备安装手册第37页明确使用 anchor bolts（混凝土基础固定地脚螺栓），替代原外贸站新闻稿。",
       "evidenceGrade": "B",
-      "verifiedAt": "2026-11-08",
-      "locator": "Transformer Tank — anchor bolts",
-      "page": null,
-      "pageVerified": false,
+      "verifiedAt": "2026-12-04",
+      "locator": "Section 3: Fit the anchor bolts (expansion bolts) in the concrete floor",
+      "page": 37,
+      "pageVerified": true,
       "sourceTermId": 185,
-      "sourcePartIndex": null,
       "independentlyVerified": true,
-      "matchedEnglish": "anchor bolts",
-      "sourceMethod": "公开网页或网页文本检索；无纸本页码；英/中术语是否直对请以证据等级为准"
+      "sourceType": "原厂安装运维手册",
+      "auditBatch": "二审-Batch09",
+      "supportsFullTerm": true,
+      "evidenceBoundary": "已核实原生专业英文用例；非中英双语直接对照。"
+    },
+    {
+      "title": "Medium-Voltage Switchgear 8BT2 — Installation and Operating Instructions (Rev. 04)",
+      "publisher": "Siemens",
+      "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:bee8a73c-35c5-45ff-888a-577950121853/8bt2-installation-and-operating-instructions.pdf",
+      "context": "西门子原厂安装手册第33页明确使用 anchor bolts 固定设备基础，与ABB手册形成双重原厂佐证。",
+      "evidenceGrade": "B",
+      "verifiedAt": "2026-12-04",
+      "locator": "Section 4.3.2 Foundation fixing: using anchor bolts and shim plates",
+      "page": 33,
+      "pageVerified": true,
+      "sourceTermId": 185,
+      "independentlyVerified": true,
+      "sourceType": "原厂安装操作手册",
+      "auditBatch": "二审-Batch09",
+      "supportsFullTerm": true,
+      "evidenceBoundary": "已核实原生专业英文用例；非中英双语直接对照。"
     }
   ],
   "186": [
     {
-      "title": "Transformer Valves",
-      "publisher": "Zeeyielec",
-      "url": "https://zeeyielec.com/transformer-accessories/transformer-valves/",
-      "context": "油样活门按油浸变压器取样阀用 oil sampling valve；有些设备将取样口集成于放油阀。",
+      "title": "Substation Transformer Manual — Section 7.8 Drain Valve and Sampling Device & Section 9 Figures",
+      "publisher": "Maddox Industrial Transformer",
+      "url": "https://www.maddox.com/resources/manuals/substation",
+      "context": "北美专业变压器厂变电站手册明确区分并使用 oil sampling valve 与 oil drain valve，替代原中小外贸配件站链接。",
       "evidenceGrade": "B",
-      "verifiedAt": "2026-11-08",
-      "locator": "Drain & Sampling Valves / transformer oil tank valves",
+      "verifiedAt": "2026-12-04",
+      "locator": "Section 7.8 & Section 9: oil sampling valve / oil drain valve",
       "page": null,
       "pageVerified": false,
       "sourceTermId": 186,
-      "sourcePartIndex": null,
       "independentlyVerified": true,
-      "matchedEnglish": "oil sampling valve",
-      "sourceMethod": "公开网页或网页文本检索；无纸本页码；英/中术语是否直对请以证据等级为准"
+      "sourceType": "专业变压器制造商运维手册",
+      "auditBatch": "二审-Batch09",
+      "supportsFullTerm": true,
+      "evidenceBoundary": "已核实原生专业英文用例；非中英双语直接对照。"
     },
     {
-      "title": "1500kVA 22/0.4kV Transformer Tank Is Manufacturing",
-      "publisher": "Jiangshan Scotech Electrical",
-      "url": "https://www.scotech-electrical.com/news/1500kva-22-0-4kv-transformer-tank-is-manufactu-51858362.html",
-      "context": "油样活门按油浸变压器取样阀用 oil sampling valve；有些设备将取样口集成于放油阀。",
+      "title": "Hanford Electrical Utilities Distribution Guide — Construction Standard: Three-Phase Pad-Mounted Transformer Specification",
+      "publisher": "U.S. Department of Energy (Hanford Site)",
+      "url": "https://hmis.hanford.gov/files.cfm/spec_three_pad_mount.pdf",
+      "context": "美国能源部汉福德电力配电建设标准第5页明确规定变压器配置 oil drain valve 及附设 liquid sampling valve，提供高权威标准佐证。",
       "evidenceGrade": "B",
-      "verifiedAt": "2026-11-08",
-      "locator": "Drain & Sampling Valves / transformer oil tank valves",
-      "page": null,
-      "pageVerified": false,
+      "verifiedAt": "2026-12-04",
+      "locator": "Accessories (a): oil drain valve & liquid sampling valve",
+      "page": 5,
+      "pageVerified": true,
       "sourceTermId": 186,
-      "sourcePartIndex": null,
       "independentlyVerified": true,
-      "matchedEnglish": "oil sampling valve",
-      "sourceMethod": "公开网页或网页文本检索；无纸本页码；英/中术语是否直对请以证据等级为准"
+      "sourceType": "政府/公用事业工程建设标准",
+      "auditBatch": "二审-Batch09",
+      "supportsFullTerm": true,
+      "evidenceBoundary": "已核实原生专业英文用例；非中英双语直接对照。"
     }
   ],
   "187": [
     {
-      "title": "Transformer Valves",
-      "publisher": "Zeeyielec",
-      "url": "https://zeeyielec.com/transformer-accessories/transformer-valves/",
-      "context": "放油阀门用 oil drain valve；须区别取样阀门。",
+      "title": "Substation Transformer Manual — Section 7.8 Drain Valve and Sampling Device & Section 9 Figures",
+      "publisher": "Maddox Industrial Transformer",
+      "url": "https://www.maddox.com/resources/manuals/substation",
+      "context": "北美专业变压器厂变电站手册明确区分并使用 oil sampling valve 与 oil drain valve，替代原中小外贸配件站链接。",
       "evidenceGrade": "B",
-      "verifiedAt": "2026-11-08",
-      "locator": "Drain & Sampling Valves",
+      "verifiedAt": "2026-12-04",
+      "locator": "Section 7.8 & Section 9: oil sampling valve / oil drain valve",
       "page": null,
       "pageVerified": false,
       "sourceTermId": 187,
-      "sourcePartIndex": null,
       "independentlyVerified": true,
-      "matchedEnglish": "oil drain valve",
-      "sourceMethod": "公开网页或网页文本检索；无纸本页码；英/中术语是否直对请以证据等级为准"
+      "sourceType": "专业变压器制造商运维手册",
+      "auditBatch": "二审-Batch09",
+      "supportsFullTerm": true,
+      "evidenceBoundary": "已核实原生专业英文用例；非中英双语直接对照。"
     },
     {
-      "title": "1500kVA 22/0.4kV Transformer Tank Is Manufacturing",
-      "publisher": "Jiangshan Scotech Electrical",
-      "url": "https://www.scotech-electrical.com/news/1500kva-22-0-4kv-transformer-tank-is-manufactu-51858362.html",
-      "context": "放油阀门用 oil drain valve；须区别取样阀门。",
+      "title": "Hanford Electrical Utilities Distribution Guide — Construction Standard: Three-Phase Pad-Mounted Transformer Specification",
+      "publisher": "U.S. Department of Energy (Hanford Site)",
+      "url": "https://hmis.hanford.gov/files.cfm/spec_three_pad_mount.pdf",
+      "context": "美国能源部汉福德电力配电建设标准第5页明确规定变压器配置 oil drain valve 及附设 liquid sampling valve，提供高权威标准佐证。",
       "evidenceGrade": "B",
-      "verifiedAt": "2026-11-08",
-      "locator": "Drain & Sampling Valves",
-      "page": null,
-      "pageVerified": false,
+      "verifiedAt": "2026-12-04",
+      "locator": "Accessories (a): oil drain valve & liquid sampling valve",
+      "page": 5,
+      "pageVerified": true,
       "sourceTermId": 187,
-      "sourcePartIndex": null,
       "independentlyVerified": true,
-      "matchedEnglish": "oil drain valve",
-      "sourceMethod": "公开网页或网页文本检索；无纸本页码；英/中术语是否直对请以证据等级为准"
+      "sourceType": "政府/公用事业工程建设标准",
+      "auditBatch": "二审-Batch09",
+      "supportsFullTerm": true,
+      "evidenceBoundary": "已核实原生专业英文用例；非中英双语直接对照。"
     }
   ],
   "188": [
@@ -5954,6 +6297,40 @@
       "independentlyVerified": false,
       "matchedEnglish": "Buchholz relay",
       "sourceMethod": "公开网页或网页文本检索；无纸本页码；英/中术语是否直对请以证据等级为准"
+    },
+    {
+      "title": "Transformer protection fundamentals",
+      "publisher": "ABB",
+      "url": "https://library.e.abb.com/public/870998cf98bfae3385257bf0004e67dc/Transformer%20protection%20fudamentals.pdf",
+      "context": "ABB 变压器保护基础资料明确使用 Buchholz relay / Buchholz gas alarm 描述变压器内部故障瓦斯保护。",
+      "evidenceGrade": "B",
+      "verifiedAt": "2026-12-04",
+      "locator": "Slides 24–25: Buchholz relay; Buchholz gas alarm; Buchholz alarm",
+      "page": "24",
+      "pageVerified": true,
+      "sourceTermId": 192,
+      "independentlyVerified": true,
+      "sourceType": "原厂继电保护技术资料",
+      "auditBatch": "二审-Batch03",
+      "supportsFullTerm": true,
+      "evidenceBoundary": "已核实原生专业英文用例；非中英双语直接对照。"
+    },
+    {
+      "title": "Protection System for Phase-Shifting Transformers Improves Simplicity, Dependability, and Security",
+      "publisher": "Schweitzer Engineering Laboratories (SEL)",
+      "url": "https://selinc.com/api/download/blt393787694380010b/?lang=en-us",
+      "context": "SEL 变压器保护论文交叉证实油浸式变压器匝间/内部故障采用 Buchholz relay 保护。",
+      "evidenceGrade": "B",
+      "verifiedAt": "2026-12-04",
+      "locator": "63 sudden pressure relay (63SPR) or Buchholz relay for turn-to-turn fault protection",
+      "page": null,
+      "pageVerified": false,
+      "sourceTermId": 192,
+      "independentlyVerified": true,
+      "sourceType": "原厂技术论文",
+      "auditBatch": "二审-Batch03",
+      "supportsFullTerm": true,
+      "evidenceBoundary": "已核实原生专业英文用例；非中英双语直接对照。"
     }
   ],
   "193": [
@@ -6288,22 +6665,6 @@
   ],
   "206": [
     {
-      "title": "TAPCON 230 basic Operating Instructions (HTML transcription)",
-      "publisher": "Maschinenfabrik Reinhausen / Manualzz",
-      "url": "https://manualzz.com/doc/63857200/mr-tapcon-230-basic-operating-instructions-manual",
-      "context": "证明远方方式与电动分接开关存在，但没有原短语 remote motor-driven regulation 的逐词证据；推荐注明语境为远方电动调挡。",
-      "evidenceGrade": "C",
-      "verifiedAt": "2026-11-08",
-      "locator": "Overview of operating modes / motor-drive mechanisms",
-      "page": null,
-      "pageVerified": false,
-      "sourceTermId": 206,
-      "sourcePartIndex": null,
-      "independentlyVerified": false,
-      "matchedEnglish": "remote mode; motor-drive mechanism",
-      "sourceMethod": "公开网页或网页文本检索；无纸本页码；英/中术语是否直对请以证据等级为准"
-    },
-    {
       "title": "Motor-drive Mechanisms Type BUL2",
       "publisher": "Hitachi Energy",
       "url": "https://www.hitachienergy.com/products-and-solutions/insulation-and-components/transformer-insulation-components/tap-changers/motor-drive-mechanisms/motor-drive-mechanisms-type-bul2",
@@ -6318,24 +6679,42 @@
       "independentlyVerified": false,
       "matchedEnglish": "remote mode; motor-drive mechanism",
       "sourceMethod": "公开网页或网页文本检索；无纸本页码；英/中术语是否直对请以证据等级为准"
+    },
+    {
+      "title": "Motor Drive Unit TAPMOTION® ED — Technical Data",
+      "publisher": "Maschinenfabrik Reinhausen (MR)",
+      "url": "https://www.reinhausen.com/fileadmin/downloadcenter/products/drives/tapmotion_ed/technical_data/td_ed_en.pdf",
+      "context": "MR 官方技术手册替代原 manualzz 第三方转载页，证实有载调压电动机构与远方调挡控制语境。",
+      "evidenceGrade": "C",
+      "verifiedAt": "2026-12-04",
+      "locator": "Section 1.3: motor drive unit ... adjusting the operating position of on-load tap-changers (through TAPCON)",
+      "page": null,
+      "pageVerified": false,
+      "sourceTermId": 206,
+      "independentlyVerified": true,
+      "sourceType": "原厂有载分接开关电动机构手册",
+      "auditBatch": "二审-Batch03",
+      "supportsFullTerm": false,
+      "evidenceBoundary": "确认是否专指变压器有载分接开关远方电动调挡"
     }
   ],
   "207": [
     {
-      "title": "TAPCON 230 basic Operating Instructions (HTML transcription)",
-      "publisher": "Maschinenfabrik Reinhausen / Manualzz",
-      "url": "https://manualzz.com/doc/63857200/mr-tapcon-230-basic-operating-instructions-manual",
-      "context": "手动调整在分接开关语境可写 manual tap-change operation；不是泛指任意手工操作。",
-      "evidenceGrade": "B",
-      "verifiedAt": "2026-11-08",
-      "locator": "Manual mode / overview of operating modes",
+      "title": "TAPCON® 250 Expert — Operating Instructions (8595028/07 EN)",
+      "publisher": "Maschinenfabrik Reinhausen GmbH",
+      "url": "https://www.reinhausen.com/fileadmin/downloadcenter/products/voltage_regulators/tapcon_250/ba/expert/8595028_en.pdf",
+      "context": "MR 官方原厂手册替代原 Manualzz 第三方转载页，证实有载调压手动调挡语境；但孤立中文“手动调整”缺乏“分接开关”限定，降为C级。",
+      "evidenceGrade": "C",
+      "verifiedAt": "2026-12-04",
+      "locator": "Manual / Remote operating modes for on-load tap-changer adjustment",
       "page": null,
       "pageVerified": false,
       "sourceTermId": 207,
-      "sourcePartIndex": null,
       "independentlyVerified": true,
-      "matchedEnglish": "manual operation; tap-change operation",
-      "sourceMethod": "公开网页或网页文本检索；无纸本页码；英/中术语是否直对请以证据等级为准"
+      "sourceType": "原厂电压调节器手册",
+      "auditBatch": "二审-Batch06",
+      "supportsFullTerm": false,
+      "evidenceBoundary": "需核实原表上下文是否专指变压器分接开关手动调挡"
     }
   ],
   "208": [
@@ -6370,25 +6749,43 @@
       "independentlyVerified": false,
       "matchedEnglish": "settings",
       "sourceMethod": "公开网页或网页文本检索；无纸本页码；英/中术语是否直对请以证据等级为准"
+    },
+    {
+      "title": "Distribution Automation Handbook — Section 8.2 Relay Coordination",
+      "publisher": "ABB",
+      "url": "https://library.e.abb.com/public/eccfd9ab4d23ca1dc125795f0042c8db/DAHandbook_Section_08p02_Relay_Coordination_757285_ENa.pdf",
+      "context": "ABB 继保配合手册直接使用 setting value（current setting value），证实继电保护整定值英文专业表达。",
+      "evidenceGrade": "B",
+      "verifiedAt": "2026-12-04",
+      "locator": "current setting value; overcurrent stage; time delay",
+      "page": null,
+      "pageVerified": false,
+      "sourceTermId": 208,
+      "independentlyVerified": true,
+      "sourceType": "原厂配电自动化手册",
+      "auditBatch": "二审-Batch03",
+      "supportsFullTerm": true,
+      "evidenceBoundary": "已核实原生专业英文用例；非中英双语直接对照。"
+    },
+    {
+      "title": "Transmission Line Setting Calculations – Beyond the Cookbook Part II",
+      "publisher": "Schweitzer Engineering Laboratories (SEL)",
+      "url": "https://selinc.com/api/download/135493",
+      "context": "SEL 线路定值计算论文交叉证实 relay settings / pickup setting 专业用法。",
+      "evidenceGrade": "B",
+      "verifiedAt": "2026-12-04",
+      "locator": "relay settings; settings file; pickup thresholds",
+      "page": null,
+      "pageVerified": false,
+      "sourceTermId": 208,
+      "independentlyVerified": true,
+      "sourceType": "原厂技术论文",
+      "auditBatch": "二审-Batch03",
+      "supportsFullTerm": true,
+      "evidenceBoundary": "已核实原生专业英文用例；非中英双语直接对照。"
     }
   ],
   "209": [
-    {
-      "title": "SEL Events and Webinars: Digital Fault Recording",
-      "publisher": "Schweitzer Engineering Laboratories (SEL)",
-      "url": "https://selinc.com/events/",
-      "context": "SEL 英文资料直接使用 digital fault recording、disturbance recording；旧译 oscilloscope 不适用。",
-      "evidenceGrade": "B",
-      "verifiedAt": "2026-11-08",
-      "locator": "Digital Fault Recording / station PDC",
-      "page": null,
-      "pageVerified": false,
-      "sourceTermId": 209,
-      "sourcePartIndex": null,
-      "independentlyVerified": true,
-      "matchedEnglish": "digital fault recording; disturbance recording",
-      "sourceMethod": "公开网页或网页文本检索；无纸本页码；英/中术语是否直对请以证据等级为准"
-    },
     {
       "title": "SEL Products",
       "publisher": "Schweitzer Engineering Laboratories (SEL)",
@@ -6404,6 +6801,40 @@
       "independentlyVerified": true,
       "matchedEnglish": "digital fault recording; disturbance recording",
       "sourceMethod": "公开网页或网页文本检索；无纸本页码；英/中术语是否直对请以证据等级为准"
+    },
+    {
+      "title": "SEL-2240 Axion Documentation — Digital Fault Recording (DFR) System",
+      "publisher": "Schweitzer Engineering Laboratories (SEL)",
+      "url": "https://selinc.com/products/2240/docs/",
+      "context": "SEL永久产品文档页明确使用 Digital Fault Recording (DFR)，替代原动态活动日程页 /events/。",
+      "evidenceGrade": "B",
+      "verifiedAt": "2026-12-04",
+      "locator": "Application Notes: Capture Vital Substation Data Using the SEL Digital Fault Recording (DFR) System",
+      "page": null,
+      "pageVerified": false,
+      "sourceTermId": 209,
+      "independentlyVerified": true,
+      "sourceType": "原厂产品技术文档库",
+      "auditBatch": "二审-Batch10",
+      "supportsFullTerm": true,
+      "evidenceBoundary": "已核实原生专业英文用例；非中英双语直接对照。"
+    },
+    {
+      "title": "Generator Protection Features — Disturbance Recording",
+      "publisher": "Schweitzer Engineering Laboratories (SEL)",
+      "url": "https://selinc.com/products/comparisons/generator-protection/",
+      "context": "SEL官方保护功能对比页明确列出 Disturbance Recording，印证故障/扰动录波原生专业表达。",
+      "evidenceGrade": "B",
+      "verifiedAt": "2026-12-04",
+      "locator": "Metering and Reporting: Disturbance Recording (up to 300 seconds)",
+      "page": null,
+      "pageVerified": false,
+      "sourceTermId": 209,
+      "independentlyVerified": true,
+      "sourceType": "原厂继电保护功能规格页",
+      "auditBatch": "二审-Batch10",
+      "supportsFullTerm": true,
+      "evidenceBoundary": "已核实原生专业英文用例；非中英双语直接对照。"
     }
   ],
   "210": [
@@ -6474,6 +6905,23 @@
       "independentlyVerified": false,
       "matchedEnglish": "跳闸压板; trip circuit",
       "sourceMethod": "公开网页或网页文本检索；无纸本页码；英/中术语是否直对请以证据等级为准"
+    },
+    {
+      "title": "7SG18 Solkor N Complete Technical Manual",
+      "publisher": "Siemens Protection Devices Limited",
+      "url": "https://cache.industry.siemens.com/dl/files/301/109747301/att_918748/v1/7SG18_Solkor_N_Complete_Technical_Manual.pdf",
+      "context": "西门子保护手册在跳闸回路中直接使用 Trip Link，明确印证跳闸压板/跳闸连接片专业术语。",
+      "evidenceGrade": "B",
+      "verifiedAt": "2026-12-04",
+      "locator": "Chapter 5, Figure 5: Trip Link (between tripping contacts and circuit breaker)",
+      "page": "100",
+      "pageVerified": true,
+      "sourceTermId": 213,
+      "independentlyVerified": true,
+      "sourceType": "原厂继电保护技术手册",
+      "auditBatch": "二审-Batch03",
+      "supportsFullTerm": true,
+      "evidenceBoundary": "已核实原生专业英文用例；非中英双语直接对照。"
     }
   ],
   "214": [
@@ -6544,6 +6992,40 @@
       "independentlyVerified": false,
       "matchedEnglish": "voltage supervision; PT/CT",
       "sourceMethod": "公开网页或网页文本检索；无纸本页码；英/中术语是否直对请以证据等级为准"
+    },
+    {
+      "title": "Loss-of-Potential Detection for Generator Relays",
+      "publisher": "Schweitzer Engineering Laboratories (SEL)",
+      "url": "https://selinc.com/api/download/138743/",
+      "context": "SEL 保护论文明确定义电压二次回路断线（secondary wiring open circuit / LOP）。",
+      "evidenceGrade": "B",
+      "verifiedAt": "2026-12-04",
+      "locator": "Section I: loss of potential (LOP); secondary wiring open circuit",
+      "page": null,
+      "pageVerified": false,
+      "sourceTermId": 217,
+      "independentlyVerified": true,
+      "sourceType": "原厂技术论文",
+      "auditBatch": "二审-Batch03",
+      "supportsFullTerm": true,
+      "evidenceBoundary": "已核实原生专业英文用例；非中英双语直接对照。"
+    },
+    {
+      "title": "Voltage Transformer Failure Prediction With Synchrophasor Data",
+      "publisher": "Schweitzer Engineering Laboratories (SEL)",
+      "url": "https://selinc.com/api/download/bltddac7a636a856e6f/?lang=en-us",
+      "context": "SEL 论文直接出现 VT circuit failure / VT fuse failure，交叉证实电压回路断线故障行业译名。",
+      "evidenceGrade": "B",
+      "verifiedAt": "2026-12-04",
+      "locator": "VT fuse failure event; VT circuit failure event",
+      "page": null,
+      "pageVerified": false,
+      "sourceTermId": 217,
+      "independentlyVerified": true,
+      "sourceType": "原厂技术论文",
+      "auditBatch": "二审-Batch03",
+      "supportsFullTerm": true,
+      "evidenceBoundary": "已核实原生专业英文用例；非中英双语直接对照。"
     }
   ],
   "219": [
@@ -6904,6 +7386,23 @@
       "independentlyVerified": false,
       "matchedEnglish": "HMI; station control technology",
       "sourceMethod": "公开页面或网页检索；按证据等级区分英语用例与概念背景；不视为中文-英文直接对应"
+    },
+    {
+      "title": "Unit substation solutions with type SIMOSEC primary switches quick reference guide",
+      "publisher": "Siemens",
+      "url": "https://support.industry.siemens.com/cs/attachments/109814458/ANSI_MV_GIS_SIMOSEC_Substation_Reference_Guide_EN.pdf/1000",
+      "context": "西门子变电站指南使用 control panel（盘/屏），佐证电力“屏”宜译 panel/cubicle 而非 screen；但缺“集中控制屏”整词核对，维持C级。",
+      "evidenceGrade": "C",
+      "verifiedAt": "2026-12-04",
+      "locator": "control panel (substation assembly)",
+      "page": "7",
+      "pageVerified": true,
+      "sourceTermId": 231,
+      "independentlyVerified": true,
+      "sourceType": "原厂变电站参考指南",
+      "auditBatch": "二审-Batch03",
+      "supportsFullTerm": false,
+      "evidenceBoundary": "需按现场盘柜配置确认指传统控制屏（panel）还是监控大屏/HMI"
     }
   ],
   "232": [
@@ -6942,22 +7441,6 @@
   ],
   "233": [
     {
-      "title": "Responding to SCADA Alarms",
-      "publisher": "SCADA User’s Guide (public documentation)",
-      "url": "https://nathaniellindsey.gitbooks.io/scada-user-s-guide/content/scada_procedures/responding_to_scada_alarms.html",
-      "context": "支持越限报警及事件记录，未直接确证 limit-violation record 这一完整名称；也可视产品界面作 limit violation event/log。",
-      "evidenceGrade": "C",
-      "verifiedAt": "2026-11-08",
-      "locator": "Analog limit violation alarms",
-      "page": null,
-      "pageVerified": false,
-      "sourceTermId": 233,
-      "sourcePartIndex": null,
-      "independentlyVerified": false,
-      "matchedEnglish": "analog limit violation alarms; event recording",
-      "sourceMethod": "公开页面或网页检索；按证据等级区分英语用例与概念背景；不视为中文-英文直接对应"
-    },
-    {
       "title": "Retrofit Concept AEW Daettwil Substation",
       "publisher": "Hitachi Energy",
       "url": "https://www.hitachienergy.com/news-and-events/customer-stories/retrofit-concept-aew-daettwil-substation",
@@ -6972,6 +7455,23 @@
       "independentlyVerified": false,
       "matchedEnglish": "analog limit violation alarms; event recording",
       "sourceMethod": "公开页面或网页检索；按证据等级区分英语用例与概念背景；不视为中文-英文直接对应"
+    },
+    {
+      "title": "SIMATIC HMI WinCC Unified V19 — Basics of alarm logging",
+      "publisher": "Siemens",
+      "url": "https://support.industry.siemens.com/cs/mdm/109828368?c=163289498379&dl=da&lc=en-AZ",
+      "context": "西门子 HMI/SCADA 官方文档明确使用 limit violation 与 alarm log，替代原个人 GitBook，证实越限记录专业表达。",
+      "evidenceGrade": "B",
+      "verifiedAt": "2026-12-04",
+      "locator": "If an error or limit violation occurs ... Each alarm event is logged (alarm log)",
+      "page": null,
+      "pageVerified": false,
+      "sourceTermId": 233,
+      "independentlyVerified": true,
+      "sourceType": "原厂工业监控文档",
+      "auditBatch": "二审-Batch03",
+      "supportsFullTerm": true,
+      "evidenceBoundary": "已核实原生专业英文用例；非中英双语直接对照。"
     }
   ],
   "234": [
@@ -7040,6 +7540,23 @@
       "independentlyVerified": false,
       "matchedEnglish": "time synchronization / SNTP",
       "sourceMethod": "公开页面或网页检索；按证据等级区分英语用例与概念背景；不视为中文-英文直接对应"
+    },
+    {
+      "title": "Time Synchronisation Using ABB Relays (AN-96A-04)",
+      "publisher": "ABB",
+      "url": "https://library.e.abb.com/public/fea3f8ef47036f4385256eca0068148c/AN-96A-04.pdf",
+      "context": "ABB 继电保护应用笔记证实装置 internal time clock 与时钟同步功能；但“时钟功能”未界定是实时时钟还是对时功能，维持C级。",
+      "evidenceGrade": "C",
+      "verifiedAt": "2026-12-04",
+      "locator": "internal time clock; synchronize the clock (DNP 3.0 / SNTP)",
+      "page": null,
+      "pageVerified": false,
+      "sourceTermId": 235,
+      "independentlyVerified": true,
+      "sourceType": "原厂应用笔记",
+      "auditBatch": "二审-Batch03",
+      "supportsFullTerm": false,
+      "evidenceBoundary": "需结合设备界面确认指实时时钟还是对时同步功能"
     }
   ],
   "236": [
@@ -7057,7 +7574,9 @@
       "sourcePartIndex": null,
       "independentlyVerified": false,
       "matchedEnglish": "interlocks / five prescribed misoperation-prevention requirements",
-      "sourceMethod": "公开页面或网页检索；按证据等级区分英语用例与概念背景；不视为中文-英文直接对应"
+      "sourceMethod": "公开页面或网页检索；按证据等级区分英语用例与概念背景；不视为中文-英文直接对应",
+      "evidenceBoundary": "第三方转载《防止电气误操作装置管理规定》，仅作中文五防含义参考",
+      "auditBatch": "二审-Batch03"
     },
     {
       "title": "Components and Accessories — SureSeT MV Switchgear",
@@ -7074,24 +7593,42 @@
       "independentlyVerified": false,
       "matchedEnglish": "interlocks / five prescribed misoperation-prevention requirements",
       "sourceMethod": "公开页面或网页检索；按证据等级区分英语用例与概念背景；不视为中文-英文直接对应"
+    },
+    {
+      "title": "LIB 510 MV Process Operator's Manual",
+      "publisher": "ABB",
+      "url": "https://library.e.abb.com/public/94ddae67b32d47aec1257b0c0056040d/LIB%20510%20MV%20Process%20Operator's%20Manual.pdf",
+      "context": "ABB 间隔操作手册证实变电站联锁（bay interlocking）功能；中国五项防误“五防”仍缺国际标准双语直对，维持C级。",
+      "evidenceGrade": "C",
+      "verifiedAt": "2026-12-04",
+      "locator": "Section 3.1/3.3: Bay interlocking",
+      "page": "20",
+      "pageVerified": true,
+      "sourceTermId": 236,
+      "independentlyVerified": true,
+      "sourceType": "原厂运行操作手册",
+      "auditBatch": "二审-Batch03",
+      "supportsFullTerm": false,
+      "evidenceBoundary": "如需A/B级依据，需补查国家电网/南网官方双语五防规范"
     }
   ],
   "237": [
     {
-      "title": "Identification; Function Block; Functionality; Operation Principle — ABB REC615 Technical Manual",
-      "publisher": "ABB manual reproduced by ManualsLib",
-      "url": "https://www.manualslib.com/manual/3120773/Abb-Relion-Rec615.html?page=643",
-      "context": "保护装置在条件不符时禁止合闸，但 non-synchronous lockout 未找到直接用例；按装置功能可考虑 out-of-synchronism closing block。",
+      "title": "SYNCHROTACT® 6 Datasheet — Synchronizing devices and systems",
+      "publisher": "ABB",
+      "url": "https://library.e.abb.com/public/6c374fb83850448797e391fdaf177eb5/3BHS901067E01%20F.pdf",
+      "context": "ABB 官方同期装置手册替代原 ManualsLib 第三方转载页，明确说明禁止在非同期条件下合闸；因未直接出现固定词组，维持C级。",
       "evidenceGrade": "C",
-      "verifiedAt": "2026-11-08",
-      "locator": "Synchronism and energizing check SECRSYN",
-      "page": null,
-      "pageVerified": false,
+      "verifiedAt": "2026-12-04",
+      "locator": "Page 11: under no circumstances to close the circuit-breaker under non-synchronous conditions",
+      "page": "11",
+      "pageVerified": true,
       "sourceTermId": 237,
-      "sourcePartIndex": null,
-      "independentlyVerified": false,
-      "matchedEnglish": "blocking functionality / asynchronous operation mode",
-      "sourceMethod": "公开页面或网页检索；按证据等级区分英语用例与概念背景；不视为中文-英文直接对应"
+      "independentlyVerified": true,
+      "sourceType": "原厂产品技术手册",
+      "auditBatch": "二审-Batch04",
+      "supportsFullTerm": false,
+      "evidenceBoundary": "如需B级依据，需核对具体保护装置（如REC615/7SJ）官方PDF的synchrocheck闭锁词条"
     }
   ],
   "238": [
@@ -7112,20 +7649,38 @@
       "sourceMethod": "公开页面或网页检索；按证据等级区分英语用例与概念背景；不视为中文-英文直接对应"
     },
     {
-      "title": "Station Level Solutions",
-      "publisher": "Hitachi Energy",
-      "url": "https://www.hitachienergy.com/us/en/products-and-solutions/substation-automation-protection-and-control/substation-automation-systems/station-level-solutions",
-      "context": "“自投”一般指备用电源自动投入，不能将其不加限定地等同 generic automatic transfer device；应按 BATS/备用电源自动投入装置复核。",
-      "evidenceGrade": "C",
-      "verifiedAt": "2026-11-08",
-      "locator": "Remote control and monitoring functions / HMI",
+      "title": "High-speed busbar transfer HBT (1MRB520156-Aen)",
+      "publisher": "ABB",
+      "url": "https://library.e.abb.com/public/a7e30091115caf53c1256e390030ba0a/HBTCA.pdf",
+      "context": "ABB 原厂手册明确使用 automatic transfer / high-speed busbar transfer 描述主电源失电后自动切换至备用电源的自投/快切装置。",
+      "evidenceGrade": "B",
+      "verifiedAt": "2026-12-04",
+      "locator": "Pages 1–2: High-speed busbar transfer system (HBT); Automatic transfer to intact backup supply",
+      "page": "2",
+      "pageVerified": true,
+      "sourceTermId": 238,
+      "independentlyVerified": true,
+      "sourceType": "原厂备自投/快切技术手册",
+      "auditBatch": "二审-Batch04",
+      "supportsFullTerm": true,
+      "evidenceBoundary": "已核实原生专业英文用例；非中英双语直接对照。"
+    },
+    {
+      "title": "Implementation of a Microprocessor-Based Motor Bus Transfer Scheme",
+      "publisher": "Schweitzer Engineering Laboratories (SEL)",
+      "url": "https://cms-cdn.selinc.com/assets/Literature/Publications/Technical%20Papers/6686_ImplementationMicroprocessor_RJ_20160121_Web2.pdf?v=20200728-181729",
+      "context": "SEL 保护技术论文交叉证实电力母线自动切换/自投（automatic transfer / bus transfer）专业表达。",
+      "evidenceGrade": "B",
+      "verifiedAt": "2026-12-04",
+      "locator": "An automatic transfer can be externally initiated ... fast transfer / in-phase transfer / residual transfer",
       "page": null,
       "pageVerified": false,
       "sourceTermId": 238,
-      "sourcePartIndex": null,
-      "independentlyVerified": false,
-      "matchedEnglish": "high-speed bus transfer / restoration",
-      "sourceMethod": "公开页面或网页检索；按证据等级区分英语用例与概念背景；不视为中文-英文直接对应"
+      "independentlyVerified": true,
+      "sourceType": "原厂技术论文",
+      "auditBatch": "二审-Batch04",
+      "supportsFullTerm": true,
+      "evidenceBoundary": "已核实原生专业英文用例；非中英双语直接对照。"
     }
   ],
   "239": [
@@ -7727,7 +8282,9 @@
       "sourcePartIndex": null,
       "independentlyVerified": false,
       "matchedEnglish": "interlock; earthing switch",
-      "sourceMethod": "公开页面或网页检索；按证据等级区分英语用例与概念背景；不视为中文-英文直接对应"
+      "sourceMethod": "公开页面或网页检索；按证据等级区分英语用例与概念背景；不视为中文-英文直接对应",
+      "evidenceBoundary": "第三方转载《防止电气误操作装置管理规定》，仅作中文五防背景参考",
+      "auditBatch": "二审-Batch04"
     }
   ],
   "265": [
@@ -7745,7 +8302,9 @@
       "sourcePartIndex": null,
       "independentlyVerified": false,
       "matchedEnglish": "防误装置 / interlocking",
-      "sourceMethod": "公开页面或网页检索；按证据等级区分英语用例与概念背景；不视为中文-英文直接对应"
+      "sourceMethod": "公开页面或网页检索；按证据等级区分英语用例与概念背景；不视为中文-英文直接对应",
+      "evidenceBoundary": "第三方转载《防止电气误操作装置管理规定》，仅作中文防误背景参考",
+      "auditBatch": "二审-Batch04"
     },
     {
       "title": "Components and Accessories — SureSeT MV Switchgear",
@@ -7848,6 +8407,23 @@
       "independentlyVerified": false,
       "matchedEnglish": "insulator / insulating",
       "sourceMethod": "公开页面或网页检索；按证据等级区分英语用例与概念背景；不视为中文-英文直接对应"
+    },
+    {
+      "title": "Type R, 15 kV, 600/1200 Amp Instructions for Vacuum Circuit Breaker (IB 38-921-18)",
+      "publisher": "ABB",
+      "url": "https://library.e.abb.com/public/973880453742564d85256b44005b4ddb/IB%2038-921-18.pdf",
+      "context": "ABB 真空断路器说明书明确使用 insulated operating rods 与 pull rods，直接证实断路器内部绝缘拉杆英文专业表达。",
+      "evidenceGrade": "B",
+      "verifiedAt": "2026-12-04",
+      "locator": "Page 5: Insulated operating rods transmit energy from the operating mechanism ... porcelain pull rods",
+      "page": "5",
+      "pageVerified": true,
+      "sourceTermId": 269,
+      "independentlyVerified": true,
+      "sourceType": "原厂真空断路器说明书",
+      "auditBatch": "二审-Batch04",
+      "supportsFullTerm": true,
+      "evidenceBoundary": "已核实原生专业英文用例；非中英双语直接对照。"
     }
   ],
   "270": [
@@ -8163,6 +8739,23 @@
       "auditBatch": "batch007",
       "verificationLimit": "C级仅有部分术语或概念背景；不支持完整复合词的定稿",
       "sourceMethod": "检索英文资料、核对可见页面和节标题；未验证的文献页码记null"
+    },
+    {
+      "title": "Switchgear Type 8DJH for Secondary Distribution Systems up to 24 kV — Catalog",
+      "publisher": "Siemens",
+      "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:60f3dbd7588876438a66d3503921eedeadc95ad2/8djhcompact-en-cataloge.pdf",
+      "context": "西门子中压开关柜目录明确使用 secondary devices 指代保护测控等二次设备，交叉印证 secondary equipment/device。",
+      "evidenceGrade": "B",
+      "verifiedAt": "2026-12-04",
+      "locator": "Page 7: In combination with secondary devices such as SICAM FCM, 7SJ81",
+      "page": "7",
+      "pageVerified": true,
+      "sourceTermId": 287,
+      "independentlyVerified": true,
+      "sourceType": "原厂中压开关柜目录",
+      "auditBatch": "二审-Batch04",
+      "supportsFullTerm": true,
+      "evidenceBoundary": "已核实原生专业英文用例；非中英双语直接对照。"
     }
   ],
   "288": [
@@ -8296,6 +8889,23 @@
       "auditBatch": "batch007",
       "verificationLimit": "C级仅有部分术语或概念背景；不支持完整复合词的定稿",
       "sourceMethod": "检索英文资料、核对可见页面和节标题；未验证的文献页码记null"
+    },
+    {
+      "title": "SIPROTEC 5 Point-on-Wave Switching Manual",
+      "publisher": "Siemens",
+      "url": "https://cache.industry.siemens.com/dl/files/210/109772210/att_1103884/v1/SIP5_PoW_V09.20_Manual_C082-3_en.pdf",
+      "context": "西门子选相合闸手册证实合闸冲击电流/涌流称 inrush current；因中文“冲击电流”尚涵盖 impulse current 与 peak short-circuit current，维持C级。",
+      "evidenceGrade": "C",
+      "verifiedAt": "2026-12-04",
+      "locator": "Overvoltage, inrush current (closing capacitive and inductive loads)",
+      "page": null,
+      "pageVerified": false,
+      "sourceTermId": 295,
+      "independentlyVerified": true,
+      "sourceType": "原厂保护控制手册",
+      "auditBatch": "二审-Batch04",
+      "supportsFullTerm": false,
+      "evidenceBoundary": "需按上下文明确指雷电冲击、合闸涌流还是短路冲击电流"
     }
   ],
   "296": [
@@ -8712,25 +9322,6 @@
       "sourceMethod": "检索英文资料、核对可见页面和节标题；未验证的文献页码记null"
     }
   ],
-  "316": [
-    {
-      "title": "Coil insertion device and stator manufacturing method",
-      "publisher": "Google Patents, JP2025030755A; auto-translated English",
-      "url": "https://patents.google.com/patent/JP2025030755A/en",
-      "context": "只能证实槽内嵌线及径向方向，未核实完整“径向嵌线槽”的专有英文名称；自动翻译专利不作直接标准译名。",
-      "evidenceGrade": "C",
-      "verifiedAt": "2026-11-09",
-      "locator": "Figure 1; machine translation—low confidence for composite term",
-      "page": null,
-      "pageVerified": false,
-      "sourceTermId": 316,
-      "independentlyVerified": true,
-      "matchedEnglish": "coil insertion; radial direction; slots",
-      "auditBatch": "batch007",
-      "verificationLimit": "C级仅有部分术语或概念背景；不支持完整复合词的定稿",
-      "sourceMethod": "检索英文资料、核对可见页面和节标题；未验证的文献页码记null"
-    }
-  ],
   "318": [
     {
       "title": "Effects of Flexible Operation on Turbines and Generators (1008351)",
@@ -8923,21 +9514,21 @@
   ],
   "330": [
     {
-      "title": "Contact Protection Circuit for Relay and Transistor Outputs",
-      "publisher": "Schneider Electric",
-      "url": "https://download.se.com/files?p_Doc_Ref=35011387K01000&p_File_Name=35011387_K01_000_05.pdf&p_enDocType=User+guide",
-      "context": "文献中是继电器输出端的保护电路，不能直接证明继电保护二次“保护回路”的完整概念。",
+      "title": "Reyrolle 7SR23: High impedance protection relay",
+      "publisher": "Siemens",
+      "url": "https://www.siemens.com/en-us/products/reyrolle/7sr23/",
+      "context": "西门子保护资料替代原施耐德接触器RC吸收电路文档，证实继电保护二次回路（relay circuit / CT secondary circuit）语境，维持C级。",
       "evidenceGrade": "C",
-      "verifiedAt": "2026-11-09",
-      "locator": "Contact Protection Circuit; different function from relay-protection secondary circuits",
+      "verifiedAt": "2026-12-04",
+      "locator": "relay circuit; CT secondary circuit; differential protection schemes",
       "page": null,
       "pageVerified": false,
       "sourceTermId": 330,
-      "independentlyVerified": false,
-      "matchedEnglish": null,
-      "auditBatch": "batch008",
-      "verificationLimit": "只证明背景或部分用语，不足以支持完整译法",
-      "sourceMethod": "通过公开来源的可见检索文本、术语定义或产品页面核查；PDF未逐页目视确认，页码不填写"
+      "independentlyVerified": true,
+      "sourceType": "原厂继电保护说明",
+      "auditBatch": "二审-Batch04",
+      "supportsFullTerm": false,
+      "evidenceBoundary": "如需B级可补查IEC 60050-448保护回路定义"
     }
   ],
   "331": [
@@ -9052,6 +9643,23 @@
       "auditBatch": "batch008",
       "verificationLimit": "只证明背景或部分用语，不足以支持完整译法",
       "sourceMethod": "通过公开来源的可见检索文本、术语定义或产品页面核查；PDF未逐页目视确认，页码不填写"
+    },
+    {
+      "title": "Application Guidelines for Ground Fault Protection",
+      "publisher": "Schweitzer Engineering Laboratories (SEL)",
+      "url": "https://cdn.selinc.com/assets/Literature/Publications/Technical%20Papers/6065_ApplicationGuidelines_Web.pdf",
+      "context": "SEL 接地故障保护指南结合原 ABB 接地保护资料，分别证实 IEEE（single-phase ground-fault protection）与 IEC（earth-fault protection）规范译法。",
+      "evidenceGrade": "B",
+      "verifiedAt": "2026-12-04",
+      "locator": "Figure 1–2: Single-Phase-to-Ground Fault; Ground Fault Protection",
+      "page": null,
+      "pageVerified": false,
+      "sourceTermId": 336,
+      "independentlyVerified": true,
+      "sourceType": "原厂继电保护应用指南",
+      "auditBatch": "二审-Batch04",
+      "supportsFullTerm": true,
+      "evidenceBoundary": "已核实原生专业英文用例；非中英双语直接对照。"
     }
   ],
   "337": [
@@ -9432,6 +10040,23 @@
       "auditBatch": "batch008",
       "verificationLimit": "只证明背景或部分用语，不足以支持完整译法",
       "sourceMethod": "通过公开来源的可见检索文本、术语定义或产品页面核查；PDF未逐页目视确认，页码不填写"
+    },
+    {
+      "title": "IEEE C37.23-2015 — IEEE Standard for Metal-Enclosed Bus",
+      "publisher": "IEEE Standards Association",
+      "url": "https://standards.ieee.org/ieee/C37.23/5577/",
+      "context": "IEEE C37.23 标准明确采用 Metal-Enclosed Bus 作为封闭母线总称，并区分共箱/分相/离相封闭母线。",
+      "evidenceGrade": "B",
+      "verifiedAt": "2026-12-04",
+      "locator": "Metal-enclosed (ME) bus: nonsegregated-phase bus, cable bus, segregated-phase bus, isolated-phase bus",
+      "page": null,
+      "pageVerified": false,
+      "sourceTermId": 360,
+      "independentlyVerified": true,
+      "sourceType": "国际权威标准官方页",
+      "auditBatch": "二审-Batch05",
+      "supportsFullTerm": true,
+      "evidenceBoundary": "已核实原生专业英文用例；非中英双语直接对照。"
     }
   ],
   "361": [
@@ -9816,21 +10441,21 @@
   ],
   "383": [
     {
-      "title": "Station Level Solutions",
-      "publisher": "Hitachi Energy",
-      "url": "https://www.hitachienergy.com/us/en/products-and-solutions/substation-automation-protection-and-control/substation-automation-systems/station-level-solutions",
-      "context": "Typical customer requirements: Single busbar or double busbar configuration。国网典设属行业缩写；typical design 有文献用例，但 State Grid typical design 不是核实的官方书名。",
+      "title": "State Grid Shanghai Electric Power Company Document (Action Plan on Power Supply Service)",
+      "publisher": "State Grid Shanghai Electric Power Company (via Shanghai Municipal Gov)",
+      "url": "https://app.sheitc.sh.gov.cn/res_base/sheitc_gov_cn_www/upload/article/file/2019_2/4_9/cwsoju9apsmt.pdf",
+      "context": "国网体系官方英文文件直接使用 typical design 表达“典型设计”；因“国网典设”为中文简称，定为 C 级。",
       "evidenceGrade": "C",
-      "verifiedAt": "2026-11-17",
-      "locator": "Typical customer requirements: Single busbar or double busbar configuration",
+      "verifiedAt": "2026-12-04",
+      "locator": "typical design / 10KV power engineering typical design",
       "page": null,
       "pageVerified": false,
       "sourceTermId": 383,
       "independentlyVerified": true,
-      "matchedEnglish": "single busbar",
-      "auditBatch": "batch009",
-      "verificationLimit": "A=来源明确中英直对；B=英文专业用例；C=背景或部分对应。PDF页码未经逐页确认，因此不提供准确页码。",
-      "sourceMethod": "公开检索结果及可见网页内容核对；不将来源所在网页的完整内容视为已阅读全文"
+      "sourceType": "电网企业官方英文文件",
+      "auditBatch": "二审-Batch01",
+      "supportsFullTerm": false,
+      "evidenceBoundary": "中文为“国家电网公司输变电工程典型设计”行业简称，若涉正式书名须核对出版译名"
     }
   ],
   "395": [
@@ -9850,42 +10475,42 @@
       "auditBatch": "batch009",
       "verificationLimit": "A=来源明确中英直对；B=英文专业用例；C=背景或部分对应。PDF页码未经逐页确认，因此不提供准确页码。",
       "sourceMethod": "公开检索结果及可见网页内容核对；不将来源所在网页的完整内容视为已阅读全文"
+    },
+    {
+      "title": "多元信息集成巡检系统在电网设备故障处理时的辅助应用（《内蒙古电力技术》2019）",
+      "publisher": "内蒙古电力技术编辑部",
+      "url": "https://html.rhhz.net/nmgdljs/20190306.htm",
+      "context": "证实该单位隶属内蒙古电力(集团)有限责任公司（蒙西电网），旧称“巴彦淖尔电业局”多译为 Bayannur Electric Power Bureau；现更名后官方英文名仍未核实。",
+      "evidenceGrade": "D",
+      "verifiedAt": "2026-12-04",
+      "locator": "Author affiliation: Bayannur Electric Power Bureau / Inner Mongolia Power (Group) Co., Ltd.",
+      "page": null,
+      "pageVerified": false,
+      "sourceTermId": 395,
+      "independentlyVerified": true,
+      "sourceType": "中文核心期刊官方双语页面",
+      "auditBatch": "二审-Batch01",
+      "supportsFullTerm": false,
+      "evidenceBoundary": "需内蒙古电力(集团)有限责任公司官方英文机构名录核定现名"
     }
   ],
   "401": [
     {
-      "title": "IEC TR 61328:2017 — Stringing equipment and accessory items",
-      "publisher": "IEC standard catalogue preview",
-      "url": "https://standards.theiteh.com/catalog/standards/iec/fa84aaf5-6318-4f6c-9b9f-42b7f114520b/iec-tr-61328-2017",
-      "context": "§5.4.4 reel winders 与 §5.4.10 stringing rollers 分列，反证 wire rollers 不是收线整套装置。IEC 把 reel winders 与 stringing rollers 分列；原 wire rollers 不等于整套收线装置。暂采用描述译法，须按现场设备确认。",
+      "title": "IEC TR 61328:2024 — Live working - Guidelines for the selection of conductor stringing, earthing and bonding equipment",
+      "publisher": "IEC",
+      "url": "https://webstore.iec.ch/en/publication/84413",
+      "context": "IEC 官方最新 2024 版标准目录页确认架空线展放/收线设备分类；清除原中国专利机翻网页及 wire rollers 误译，因未区分大型卷车与小型收线器定为 C 级。",
       "evidenceGrade": "C",
-      "verifiedAt": "2026-11-17",
-      "locator": "§5.4.4 reel winders 与 §5.4.10 stringing rollers 分列，反证 wire rollers 不是收线整套装置",
+      "verifiedAt": "2026-12-04",
+      "locator": "Conductor stringing equipment (reel winder vs stringing rollers)",
       "page": null,
       "pageVerified": false,
       "sourceTermId": 401,
       "independentlyVerified": true,
-      "matchedEnglish": "reel winders / stringing rollers",
-      "auditBatch": "batch009",
-      "verificationLimit": "A=来源明确中英直对；B=英文专业用例；C=背景或部分对应。PDF页码未经逐页确认，因此不提供准确页码。",
-      "sourceMethod": "公开检索结果及可见网页内容核对；不将来源所在网页的完整内容视为已阅读全文"
-    },
-    {
-      "title": "Take-up machine convenient to installation cable conductor — CN213356559U",
-      "publisher": "Google Patents (published patent; English machine translation)",
-      "url": "https://patents.google.com/patent/CN213356559U/en",
-      "context": "英文机译专利描述 take-up machine 用于缆线收线；不同设备型号仍需核实。IEC 把 reel winders 与 stringing rollers 分列；原 wire rollers 不等于整套收线装置。暂采用描述译法，须按现场设备确认。",
-      "evidenceGrade": "C",
-      "verifiedAt": "2026-11-17",
-      "locator": "英文机译专利描述 take-up machine 用于缆线收线；不同设备型号仍需核实",
-      "page": null,
-      "pageVerified": false,
-      "sourceTermId": 401,
-      "independentlyVerified": true,
-      "matchedEnglish": "take-up machine",
-      "auditBatch": "batch009",
-      "verificationLimit": "A=来源明确中英直对；B=英文专业用例；C=背景或部分对应。PDF页码未经逐页确认，因此不提供准确页码。",
-      "sourceMethod": "公开检索结果及可见网页内容核对；不将来源所在网页的完整内容视为已阅读全文"
+      "sourceType": "国际标准官方目录页",
+      "auditBatch": "二审-Batch01",
+      "supportsFullTerm": false,
+      "evidenceBoundary": "需结合现场设备型号确认是大型卷车（reel winder）还是便携收线机构"
     }
   ],
   "446": [
@@ -10642,21 +11267,6 @@
       "verifiedPrintedPage": "34",
       "pdfPageIndex": 33,
       "pageVerification": "screenshot verified"
-    },
-    {
-      "title": "RTMU Control & Monitor Relay — User Manual",
-      "publisher": "Fundamentals（Manualzz转录）",
-      "url": "https://manualzz.com/doc/4157436/fundamentals-rtmu-1m--2m-control-and-monitor-relay-user-manual",
-      "context": "定义 tap changer runaway 和原因；不直接确定“滑档时间”究竟是检测时间、动作时间还是延迟设定。",
-      "evidenceGrade": "C",
-      "verifiedAt": "2026-11-22",
-      "locator": "§1.4.4 Runaway Prevention",
-      "sourceType": "厂家手册第三方HTML转载",
-      "independentlyVerified": true,
-      "sourceTermId": 477,
-      "supplementBatch": "v3.2-supplement040",
-      "supportsFullTerm": false,
-      "evidenceBoundary": "tap-changer runaway 及时间延迟有依据，但“滑档时间”确切参数未定义。"
     }
   ],
   "478": [
@@ -10693,21 +11303,6 @@
       "supplementBatch": "v3.2-supplement040",
       "supportsFullTerm": false,
       "evidenceBoundary": "厂家说明有调压控制指令和停止动作，但不同系统中“调压停止”可能是命令或状态。"
-    },
-    {
-      "title": "Wireless Remote Controlling Device Suitable for On-Load Voltage Regulating Switch of Main Transformer",
-      "publisher": "Google Patents（中文专利机器英译）",
-      "url": "https://patents.google.com/patent/CN104157128A/en",
-      "context": "专利涉及远方调压命令及升、降、停按键；英语由机器翻译，不视为官方中英词汇直对。",
-      "evidenceGrade": "C",
-      "verifiedAt": "2026-11-22",
-      "locator": "Abstract；step-up / step-down / stop buttons",
-      "sourceType": "中国专利的机器翻译网页",
-      "independentlyVerified": true,
-      "sourceTermId": 478,
-      "supplementBatch": "v3.2-supplement040",
-      "supportsFullTerm": false,
-      "evidenceBoundary": "厂家说明有调压控制指令和停止动作，但不同系统中“调压停止”可能是命令或状态。"
     }
   ],
   "479": [
@@ -10726,22 +11321,6 @@
       "sourceSupport": "professional_english_usage",
       "auditBatch": "batch011",
       "sourceCode": "AESO"
-    },
-    {
-      "title": "IEEE Std C57.153-2015 — IEEE Guide for Paralleling Regulating Transformers",
-      "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
-      "url": "https://www.normsplash.com/FreeDownload/171232816/IEEE-C57.153-2015-en.pdf",
-      "context": "变压器有载分接开关/AVR控制语境中的目标电压设定值；AESO技术要求使用 transformer voltage regulation setpoint，IEEE C57.153亦使用 voltage setpoint。与 tap position（分接位置）区分。 来源局限：IEEE standard terminology for the voltage setpoint in tap-changer control; document accessed through a third-party standards mirror.",
-      "evidenceGrade": "B",
-      "verifiedAt": "2026-11-17",
-      "locator": "Figure 5 note: “V=Voltage Setpoint of tap changer control”; page not entered as a verified page because screenshot-level page verification was not completed.",
-      "matchedEnglish": "Voltage Setpoint of tap changer control",
-      "sourceTermId": 479,
-      "sourcePartIndex": 2,
-      "independentlyVerified": true,
-      "sourceSupport": "professional_english_usage",
-      "auditBatch": "batch011",
-      "sourceCode": "IEEE_C57_153"
     }
   ],
   "480": [
@@ -10770,21 +11349,6 @@
       "verifiedAt": "2026-11-22",
       "locator": "Automatic mode; Voltage regulation; Switching command",
       "sourceType": "制造商官方知识页面",
-      "independentlyVerified": true,
-      "sourceTermId": 480,
-      "supplementBatch": "v3.2-supplement040",
-      "supportsFullTerm": false,
-      "evidenceBoundary": "存在远方升降档等命令，remote voltage regulation command 为概括性表达。"
-    },
-    {
-      "title": "Wireless Remote Controlling Device Suitable for On-Load Voltage Regulating Switch of Main Transformer",
-      "publisher": "Google Patents（中文专利机器英译）",
-      "url": "https://patents.google.com/patent/CN104157128A/en",
-      "context": "专利涉及远方调压命令及升、降、停按键；英语由机器翻译，不视为官方中英词汇直对。",
-      "evidenceGrade": "C",
-      "verifiedAt": "2026-11-22",
-      "locator": "Abstract；step-up / step-down / stop buttons",
-      "sourceType": "中国专利的机器翻译网页",
       "independentlyVerified": true,
       "sourceTermId": 480,
       "supplementBatch": "v3.2-supplement040",
@@ -10902,7 +11466,7 @@
       "publisher": "NR Electric Co., Ltd.",
       "url": "https://www.scribd.com/document/695438368/RCS-9798AB-Instruction-Manual-EN-General-X-R1-02-EN-TXZZ0104-0086-0003",
       "context": "继电保护信息管理、定值维护及站内继保设备交互所用工程师工作站。NR Electric RCS-9798A/B手册明确使用 relay protection engineering workstation。 来源局限：Manufacturer manual text, hosted on Scribd rather than the manufacturer's own domain.",
-      "evidenceGrade": "B",
+      "evidenceGrade": "C",
       "verifiedAt": "2026-11-17",
       "locator": "§1.1 “Application”; the manual explicitly names “relay protection engineering workstation” and describes its station-level role. Page number omitted pending screenshot verification.",
       "matchedEnglish": "relay protection engineering workstation",
@@ -10910,8 +11474,9 @@
       "sourcePartIndex": 1,
       "independentlyVerified": true,
       "sourceSupport": "professional_english_usage",
-      "auditBatch": "batch011",
-      "sourceCode": "NR_RCS9798"
+      "auditBatch": "二审-Batch07",
+      "sourceCode": "NR_RCS9798",
+      "evidenceBoundary": "Scribd为第三方文档托管平台，且relay protection engineering workstation偏国内厂家译法"
     }
   ],
   "486": [
@@ -11048,22 +11613,6 @@
   ],
   "489": [
     {
-      "title": "400 kV GIS Substation — Engineering Design Document, Technical Specification, Volume 5.1",
-      "publisher": "Thermal Power Plant Holding Company (TPPH); Ghods Niroo Engineering Company (GNEC)",
-      "url": "https://www.scribd.com/document/797995731/Vol-5-1-400-KV-GIS-SUBSTATION-Technical-Specification",
-      "context": "电力监控语境中的“事故”需按具体事件性质处理：电气设备/系统故障可用 fault；更广义的运行事件可用 incident。当前并列写法仅作检索入口，不代表两者在所有场景可互换。 来源局限：Project technical specification hosted on Scribd; use as professional project-document evidence, not as an international standard.",
-      "evidenceGrade": "C",
-      "verifiedAt": "2026-11-17",
-      "locator": "§15.4.19 “Annunciators”, “General alarm points”; §20.3.4.12 “Fault Incident Records”. Page numbers not entered as verified pages.",
-      "matchedEnglish": "General alarm points; fault incident records",
-      "sourceTermId": 489,
-      "sourcePartIndex": 1,
-      "independentlyVerified": true,
-      "sourceSupport": "background_partial",
-      "auditBatch": "batch011",
-      "sourceCode": "TPPH_GIS"
-    },
-    {
       "title": "电网故障信息自动采集与发布装置（CN105871645A）",
       "publisher": "中国专利公开文本（Google Patents）",
       "url": "https://patents.google.com/patent/CN105871645A/zh",
@@ -11081,20 +11630,21 @@
   ],
   "490": [
     {
-      "title": "400 kV GIS Substation — Engineering Design Document, Technical Specification, Volume 5.1",
-      "publisher": "Thermal Power Plant Holding Company (TPPH); Ghods Niroo Engineering Company (GNEC)",
-      "url": "https://www.scribd.com/document/797995731/Vol-5-1-400-KV-GIS-SUBSTATION-Technical-Specification",
-      "context": "站内汇总告警/公共告警信号；变电站技术规格中使用 general alarm points。若指多点汇总的公共告警，也可依设备界面采用 common alarm。 来源局限：Project technical specification hosted on Scribd; use as professional project-document evidence, not as an international standard.",
+      "title": "Reyrolle 7SR45 Device Manual",
+      "publisher": "Siemens",
+      "url": "https://cache.industry.siemens.com/dl/files/564/109781564/att_1034088/v1/7SR45_Device_Manual_en.pdf",
+      "context": "西门子保护装置官方手册替代原 Scribd 第三方上传文档，直接使用 General Alarm，核定 B 级。",
       "evidenceGrade": "B",
-      "verifiedAt": "2026-11-17",
-      "locator": "§15.4.19 “Annunciators”, “General alarm points”; §20.3.4.12 “Fault Incident Records”. Page numbers not entered as verified pages.",
-      "matchedEnglish": "General alarm points; fault incident records",
+      "verifiedAt": "2026-12-04",
+      "locator": "User-Programmable LEDs: General Alarm-1 / General Alarm-2 / General Alarm-3",
+      "page": null,
+      "pageVerified": false,
       "sourceTermId": 490,
-      "sourcePartIndex": 1,
       "independentlyVerified": true,
-      "sourceSupport": "professional_english_usage",
-      "auditBatch": "batch011",
-      "sourceCode": "TPPH_GIS"
+      "sourceType": "原厂保护装置手册",
+      "auditBatch": "二审-Batch07",
+      "supportsFullTerm": true,
+      "evidenceBoundary": "已核实原生专业英文用例；非中英双语直接对照。"
     }
   ],
   "492": [
@@ -11138,15 +11688,441 @@
       "publisher": "饶威（原刊2014年第5期；第三方网页转载）",
       "url": "https://www.safehoo.com/Essay/Electric/202106/5643493.shtml",
       "context": "原中文题名中的“事故总信号”与英文题名中的 general fault signal 明确对应；转载页面需复核原刊版式。",
-      "evidenceGrade": "A",
-      "verifiedAt": "2026-11-22",
+      "evidenceGrade": "C",
+      "verifiedAt": "2026-12-05",
       "locator": "中英论文标题、英文摘要及“事故总”中文说明；原刊页码待对照",
       "sourceType": "中英论文第三方全文转载",
       "independentlyVerified": true,
       "sourceTermId": 491,
       "supplementBatch": "v3.2-supplement040",
       "supportsFullTerm": true,
-      "evidenceBoundary": "2014年双语论文标题直接对应“事故总信号”与 general fault signal；原先 general fault alarm 未得直证。"
+      "evidenceBoundary": "第三方转载网站且为作者自译英文标题，不构成A级直接中英对应或原生英文用例。",
+      "auditBatch": "二审-Batch13"
+    }
+  ],
+  "38": [
+    {
+      "title": "Eaton Generator Paralleling Switchgear Design Guide",
+      "publisher": "Eaton",
+      "url": "https://www.eaton.com/content/dam/eaton/services/eess/eess-documents/eaton-paralleling-switchgear-design-guide-letter-january-en-us.pdf",
+      "context": "原厂开关柜设计指南明确使用 Alarm Horn 表示控制盘未确认告警音响装置；未直接对应中文“电笛”及 electric siren，须按现场实物区分。",
+      "evidenceGrade": "C",
+      "verifiedAt": "2026-12-04",
+      "locator": "Alarm Horn definition",
+      "page": null,
+      "pageVerified": false,
+      "sourceTermId": 38,
+      "independentlyVerified": true,
+      "sourceType": "设备原厂技术设计指南",
+      "auditBatch": "二审-Batch01",
+      "supportsFullTerm": false,
+      "evidenceBoundary": "需核实现场设备清单以区分 alarm horn 与 electric siren"
+    }
+  ],
+  "61": [
+    {
+      "title": "SPM-D10 Synchronizing Unit Manual (37215_E)",
+      "publisher": "Woodward",
+      "url": "https://www.woodward.com/products/wp-content/uploads/sites/3/2024/08/37215_E.pdf",
+      "context": "Woodward 同期装置手册明确使用 lead-time 表示断路器合闸导前时间；因原词条未明确限定为同期模块，仅作 C 级语境证据。",
+      "evidenceGrade": "C",
+      "verifiedAt": "2026-12-04",
+      "locator": "Breaker closure lead-time / Parameter 55",
+      "page": null,
+      "pageVerified": false,
+      "sourceTermId": 61,
+      "independentlyVerified": true,
+      "sourceType": "设备原厂技术手册",
+      "auditBatch": "二审-Batch01",
+      "supportsFullTerm": false,
+      "evidenceBoundary": "确认原词条是否特指同期并列断路器合闸导前时间"
+    }
+  ],
+  "62": [
+    {
+      "title": "Introduction to IEC 61850 (Automation Builder Online Help)",
+      "publisher": "ABB",
+      "url": "https://help.plc.abb.com/AB281_en/95e33abfe3ce937cb59204c4bc03691a_4_en_us.html",
+      "context": "ABB 官方文档说明 IEC 61850-7-3 双位置（DPC）及中间态/异常态机制；未直接给出特定保护装置“1组双位置时差”定值原名。",
+      "evidenceGrade": "C",
+      "verifiedAt": "2026-12-04",
+      "locator": "IEC 61850-7-3 DPC (Double Point Controllable) / intermediate-state",
+      "page": null,
+      "pageVerified": false,
+      "sourceTermId": 62,
+      "independentlyVerified": true,
+      "sourceType": "设备原厂官方在线手册",
+      "auditBatch": "二审-Batch01",
+      "supportsFullTerm": false,
+      "evidenceBoundary": "需原厂保护/测控装置英文定值单核对精确参数名"
+    }
+  ],
+  "109": [
+    {
+      "title": "29 CFR 1910.269 - Electric power generation, transmission, and distribution",
+      "publisher": "U.S. OSHA",
+      "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.269",
+      "context": "OSHA 法规明确电力作业双人监护要求及常规倒闸单人作业例外情形；英文法规未将“单人操作”固定为单一专有名词，作 C 级语境证据。",
+      "evidenceGrade": "C",
+      "verifiedAt": "2026-12-04",
+      "locator": "1910.269(l)(2)(i)-(ii) At least two employees / Routine circuit switching",
+      "page": null,
+      "pageVerified": false,
+      "sourceTermId": 109,
+      "independentlyVerified": true,
+      "sourceType": "政府监管法规标准",
+      "auditBatch": "二审-Batch01",
+      "supportsFullTerm": false,
+      "evidenceBoundary": "若需对应中国《电力安全工作规程》特定条款，可补充国网/中电联双语标准"
+    }
+  ],
+  "124": [
+    {
+      "title": "Rotating Machines Nancy Brochure (GEA33576 B)",
+      "publisher": "GE Vernova",
+      "url": "https://www.gevernova.com/power-conversion/sites/default/files/2025-06/GEA33576%20B_BCH_Rotating-Machines-Nancy_EN_20250528_Rev1.pdf",
+      "context": "GE Vernova 旋转电机手册明确使用 directly coupled 描述无齿轮箱机械直联；不含中文直对。",
+      "evidenceGrade": "B",
+      "verifiedAt": "2026-12-04",
+      "locator": "directly coupled to a compressor without gearbox",
+      "page": null,
+      "pageVerified": false,
+      "sourceTermId": 124,
+      "independentlyVerified": true,
+      "sourceType": "设备原厂产品技术资料",
+      "auditBatch": "二审-Batch01",
+      "supportsFullTerm": true,
+      "evidenceBoundary": "已核实原生专业英文用例；非中英双语直接对照。"
+    },
+    {
+      "title": "IEC 61967-4:2021 (Standard Preview) — 1 Ω/150 Ω direct coupling method",
+      "publisher": "IEC (via standards.iteh.ai)",
+      "url": "https://cdn.standards.iteh.ai/samples/102687/0cf89bc9fd5c4fa2a8bd6714ec371ee3/IEC-61967-4-2021.pdf",
+      "context": "IEC 标准明确使用无连字符名词短语 direct coupling；结合电机与电路两类语境均成立。",
+      "evidenceGrade": "B",
+      "verifiedAt": "2026-12-04",
+      "locator": "Title & Annex F (direct coupling)",
+      "page": null,
+      "pageVerified": false,
+      "sourceTermId": 124,
+      "independentlyVerified": true,
+      "sourceType": "国际标准预览文本",
+      "auditBatch": "二审-Batch01",
+      "supportsFullTerm": true,
+      "evidenceBoundary": "已核实原生专业英文用例；非中英双语直接对照。"
+    }
+  ],
+  "125": [
+    {
+      "title": "Brown Boveri Review (1973-05) — Synchronous Machine Closed-Circuit Air-Cooling System",
+      "publisher": "ABB / Brown Boveri",
+      "url": "https://library.e.abb.com/public/5ba863f105c84e9cb1ccc362bd0353e0/bbc-mitteilungen_1973_e_05.pdf?x-sign=Vv6gW3fE%2F1BmaPVBCJGaQSJpoOEllq9nDu2gewwCDdQUARCMhpnxGJWIMEwwHDTb",
+      "context": "ABB/BBC 同步发电机原厂技术文献直接使用 closed-circuit air-cooling system；未含中文对照，属 B 级原生用例。",
+      "evidenceGrade": "B",
+      "verifiedAt": "2026-12-04",
+      "locator": "closed-circuit air-cooling system",
+      "page": "5",
+      "pageVerified": true,
+      "sourceTermId": 125,
+      "independentlyVerified": true,
+      "sourceType": "设备原厂技术期刊",
+      "auditBatch": "二审-Batch01",
+      "supportsFullTerm": true,
+      "evidenceBoundary": "已核实原生专业英文用例；非中英双语直接对照。"
+    },
+    {
+      "title": "IEC 60034-6:1991 — Rotating electrical machines - Part 6: Methods of cooling (IC Code)",
+      "publisher": "IEC",
+      "url": "https://webstore.iec.ch/en/publication/143",
+      "context": "IEC 60034-6 定义旋转电机开路/闭路冷却循环分类体系；配合具体设备 IC 代码可区分 CACA 与 CACW。",
+      "evidenceGrade": "B",
+      "verifiedAt": "2026-12-04",
+      "locator": "IC Code cooling circuit arrangements",
+      "page": null,
+      "pageVerified": false,
+      "sourceTermId": 125,
+      "independentlyVerified": true,
+      "sourceType": "国际标准官方目录页",
+      "auditBatch": "二审-Batch01",
+      "supportsFullTerm": true,
+      "evidenceBoundary": "已核实原生专业英文用例；非中英双语直接对照。"
+    }
+  ],
+  "132": [
+    {
+      "title": "Generator 101 (National Electric Coil Training Slides)",
+      "publisher": "Combined Cycle Journal / National Electric Coil",
+      "url": "https://www.ccj-online.com/wp-content/uploads/2022/02/Generators-101-Slides.pdf",
+      "context": "证实大型发电机定子铁芯端部压紧结构使用 pressure/clamping 类术语而非 pressed；未直接出现“铝压圈”完整构件名。",
+      "evidenceGrade": "C",
+      "verifiedAt": "2026-12-04",
+      "locator": "Slide 14: Finger Plate / Pressure Plate",
+      "page": "14",
+      "pageVerified": true,
+      "sourceTermId": 132,
+      "independentlyVerified": true,
+      "sourceType": "行业专业技术资料",
+      "auditBatch": "二审-Batch01",
+      "supportsFullTerm": false,
+      "evidenceBoundary": "需对应发电机定子装配图确认采用 clamping ring 还是 pressure ring"
+    }
+  ],
+  "133": [
+    {
+      "title": "Generator 101 (National Electric Coil Training Slides)",
+      "publisher": "Combined Cycle Journal / National Electric Coil",
+      "url": "https://www.ccj-online.com/wp-content/uploads/2022/02/Generators-101-Slides.pdf",
+      "context": "明确大型发电机定子铁芯端部齿压板在英语行业中称 Finger Plate；未涵盖“不锈钢分块”完整修饰语。",
+      "evidenceGrade": "B",
+      "verifiedAt": "2026-12-04",
+      "locator": "Slide 14: Finger Plate",
+      "page": "14",
+      "pageVerified": true,
+      "sourceTermId": 133,
+      "independentlyVerified": true,
+      "sourceType": "行业专业技术资料",
+      "auditBatch": "二审-Batch01",
+      "supportsFullTerm": true,
+      "evidenceBoundary": "需原厂发电机定子装配图核实完整件号英文名"
+    },
+    {
+      "title": "Vent, Finger & Pressure Plate Assembly",
+      "publisher": "Laser Technologies Inc.",
+      "url": "https://www.lasertechnologiesinc.com/vent-finger-pressure-plate-assembly",
+      "context": "证实电机/发电机铁芯压紧端板 Finger Plate 及其不锈钢材质制造工艺。",
+      "evidenceGrade": "C",
+      "verifiedAt": "2026-12-04",
+      "locator": "Finger Plate Assembly",
+      "page": null,
+      "pageVerified": false,
+      "sourceTermId": 133,
+      "independentlyVerified": true,
+      "sourceType": "电机零部件制造商技术页面",
+      "auditBatch": "二审-Batch01",
+      "supportsFullTerm": false,
+      "evidenceBoundary": "需原厂发电机定子装配图核实完整件号英文名"
+    }
+  ],
+  "161": [
+    {
+      "title": "Generating and processing the control deviation (SIMATIC STEP 7, ID: 109755202)",
+      "publisher": "Siemens Industry Online Support",
+      "url": "https://support.industry.siemens.com/cs/mdm/109755202?c=52480275979&dl=en",
+      "context": "Siemens 官方控制文档按 IEC 60050-351 规范使用 control deviation 表示设定值与过程实际值之差；不涵盖静态误差 steady-state error 细分。",
+      "evidenceGrade": "B",
+      "verifiedAt": "2026-12-04",
+      "locator": "Establishing and limiting the control deviation",
+      "page": null,
+      "pageVerified": false,
+      "sourceTermId": 161,
+      "independentlyVerified": true,
+      "sourceType": "设备原厂官方技术文档",
+      "auditBatch": "二审-Batch01",
+      "supportsFullTerm": true,
+      "evidenceBoundary": "已核实原生专业英文用例；非中英双语直接对照。"
+    }
+  ],
+  "212": [
+    {
+      "title": "Complete Protective Relay Technician Career Guide",
+      "publisher": "Himalayas (Industry Career Guide)",
+      "url": "https://himalayas.app/career-guides/protective-relay-technician",
+      "context": "佐证英语电力行业岗位称谓使用 Protective Relay Technician 与 Relay Engineer，而非 operator；非官方双语标准，作 C 级岗位证据。",
+      "evidenceGrade": "C",
+      "verifiedAt": "2026-12-04",
+      "locator": "Protective Relay Technician / Relay Engineer roles",
+      "page": null,
+      "pageVerified": false,
+      "sourceTermId": 212,
+      "independentlyVerified": true,
+      "sourceType": "电力行业岗位说明资料",
+      "auditBatch": "二审-Batch01",
+      "supportsFullTerm": false,
+      "evidenceBoundary": "具体企业组织架构中需按工程师或检修技工细分"
+    }
+  ],
+  "216": [
+    {
+      "title": "Lamp test solution (1SFC151015L0201)",
+      "publisher": "ABB",
+      "url": "https://library.e.abb.com/public/da46151b50474a76bddc243425488cde/Lamp+test+solution_1SFC151015L0201.pdf?x-sign=9CVod1dQyqVGf4iTutCzJ7GxEOuOORq29%2BcA6YlovuuUmOLErBRUXN4Q6d2yNaXl",
+      "context": "ABB 原厂说明明确控制盘指示灯校验功能称 lamp test；因本词条邻近“万用表”，亦可能指便携查线工具 test lamp，故仅作 C 级限定证据。",
+      "evidenceGrade": "C",
+      "verifiedAt": "2026-12-04",
+      "locator": "Lamp test function",
+      "page": "1",
+      "pageVerified": true,
+      "sourceTermId": 216,
+      "independentlyVerified": true,
+      "sourceType": "设备原厂技术说明",
+      "auditBatch": "二审-Batch01",
+      "supportsFullTerm": false,
+      "evidenceBoundary": "需确认原表“校灯”指便携式查线试灯（test lamp）还是面板灯检功能（lamp test）"
+    },
+    {
+      "title": "7SR105 Rho User Manual (EMDG-T10067-00-76GB)",
+      "publisher": "Siemens Protection Devices",
+      "url": "https://support.industry.siemens.com/cs/attachments/109747292/EMDG-T10067-00-76GB_en_7SR105Rho_User-Manual.pdf",
+      "context": "Siemens 保护装置手册明确面板灯检键为 lamp test button；需核对原表“校灯”指实体试灯还是灯检功能。",
+      "evidenceGrade": "C",
+      "verifiedAt": "2026-12-04",
+      "locator": "Chapter 2: lamp test button",
+      "page": "66",
+      "pageVerified": true,
+      "sourceTermId": 216,
+      "independentlyVerified": true,
+      "sourceType": "设备原厂用户手册",
+      "auditBatch": "二审-Batch01",
+      "supportsFullTerm": false,
+      "evidenceBoundary": "需确认原表“校灯”指便携式查线试灯（test lamp）还是面板灯检功能（lamp test）"
+    }
+  ],
+  "218": [
+    {
+      "title": "Motor Protection and Control REM611 Product Guide (757469 ENg)",
+      "publisher": "ABB",
+      "url": "https://library.e.abb.com/public/9c05d85dcb004adcabc283f3cf3ba960/REM611_pg_757469_ENg.pdf?x-sign=O1f%2BOjASr9NJAZcGyPurBDwvwr72cXvSm1m5pxmRawKjD9uc5Rah9abOt9SpQtXv",
+      "context": "ABB 保护装置手册明确 94/86 Master Trip / Lockout relay 用语；但中文“总闭锁动作”须按实际告警点表区分 86 闭锁继电器与逻辑总闭锁。",
+      "evidenceGrade": "C",
+      "verifiedAt": "2026-12-04",
+      "locator": "Lockout relay 94/86 / Master Trip (94/86)",
+      "page": null,
+      "pageVerified": false,
+      "sourceTermId": 218,
+      "independentlyVerified": true,
+      "sourceType": "设备原厂产品指南",
+      "auditBatch": "二审-Batch01",
+      "supportsFullTerm": false,
+      "evidenceBoundary": "需具体保护装置英文告警点表区分 86 lockout 与 general blocking"
+    },
+    {
+      "title": "SEL-352 Data Sheet",
+      "publisher": "Schweitzer Engineering Laboratories (SEL)",
+      "url": "https://selinc.com/api/download/3056/",
+      "context": "SEL 保护手册证实 lockout relay (86) 用法；不直接证实特定中文装置的 HMI 告警字符串。",
+      "evidenceGrade": "C",
+      "verifiedAt": "2026-12-04",
+      "locator": "86BF Trip and Reset / Lockout relay",
+      "page": null,
+      "pageVerified": false,
+      "sourceTermId": 218,
+      "independentlyVerified": true,
+      "sourceType": "设备原厂技术数据表",
+      "auditBatch": "二审-Batch01",
+      "supportsFullTerm": false,
+      "evidenceBoundary": "需具体保护装置英文告警点表区分 86 lockout 与 general blocking"
+    }
+  ],
+  "271": [
+    {
+      "title": "Combustion Turbine Lube Oil System (Training Manual Sample)",
+      "publisher": "HPC Technical Services",
+      "url": "https://turbinegeneratortraining.com/wp-content/uploads/2019/12/HPC_Power-Doc_CTLubeOilSystem_Sample.pdf",
+      "context": "证实机组润滑油压低跳闸时 Emergency DC Oil Pump 自动联启使用 auto start / start automatically；属第三方培训样章，定为 C 级。",
+      "evidenceGrade": "C",
+      "verifiedAt": "2026-12-04",
+      "locator": "Emergency DC Oil Pump / auto start",
+      "page": null,
+      "pageVerified": false,
+      "sourceTermId": 271,
+      "independentlyVerified": true,
+      "sourceType": "专业电力培训技术资料",
+      "auditBatch": "二审-Batch01",
+      "supportsFullTerm": false,
+      "evidenceBoundary": "需原厂汽轮机/发电机润滑油系统控制逻辑图或 DCS 英文点表核实"
+    }
+  ],
+  "283": [
+    {
+      "title": "2014 Generator Protection Fundamentals (IEEE PSRC Tutorial)",
+      "publisher": "ABB / IEEE PSRC",
+      "url": "https://library.e.abb.com/public/c78380eb88e2a2ccc1257d39005270d8/2014%20Generator%20Protection%20Fundamentals_JC.pdf",
+      "context": "ABB/IEEE 教程明确同步发电机失步保护（ANSI 78）与 asynchronous running 对应关系；提示中文“非同期”与“异步”存在并列/失步语境差异。",
+      "evidenceGrade": "B",
+      "verifiedAt": "2026-12-04",
+      "locator": "Slide 7: Pole slip / out of step protection (78) — Asynchronous running",
+      "page": "7",
+      "pageVerified": true,
+      "sourceTermId": 283,
+      "independentlyVerified": true,
+      "sourceType": "行业学会教程及原厂技术讲义",
+      "auditBatch": "二审-Batch01",
+      "supportsFullTerm": true,
+      "evidenceBoundary": "建议后续按语境拆分为“非同期（并列/失步）”与“异步（运行）”两个独立词条"
+    },
+    {
+      "title": "Out-of-Step Protection Fundamentals and Advancements",
+      "publisher": "Schweitzer Engineering Laboratories (SEL)",
+      "url": "https://www.selinc.com/WorkArea/DownloadAsset.aspx?id=2811=0pt",
+      "context": "SEL 保护论文明确使用 loss of synchronism、out-of-step 与 operating asynchronously。",
+      "evidenceGrade": "B",
+      "verifiedAt": "2026-12-04",
+      "locator": "loss of synchronism / operating asynchronously / out-of-step",
+      "page": null,
+      "pageVerified": false,
+      "sourceTermId": 283,
+      "independentlyVerified": true,
+      "sourceType": "设备原厂技术论文",
+      "auditBatch": "二审-Batch01",
+      "supportsFullTerm": true,
+      "evidenceBoundary": "建议后续按语境拆分为“非同期（并列/失步）”与“异步（运行）”两个独立词条"
+    }
+  ],
+  "324": [
+    {
+      "title": "ASME Boiler and Pressure Vessel Code (BPVC) Section VIII Brochure",
+      "publisher": "ASME",
+      "url": "https://www.asme.org/getmedia/c041390f-6d23-4bf9-a953-646127cfbd51/asme-bpvc-brochure-webview.pdf",
+      "context": "ASME BPVC 官方资料确证工程结构受压规范称 external pressure；因原表缺具体电力部件图纸对象，定为 C 级。",
+      "evidenceGrade": "C",
+      "verifiedAt": "2026-12-04",
+      "locator": "Section VIII Division 1: internal or external pressures",
+      "page": null,
+      "pageVerified": false,
+      "sourceTermId": 324,
+      "independentlyVerified": true,
+      "sourceType": "国际工程标准机构官方说明",
+      "auditBatch": "二审-Batch01",
+      "supportsFullTerm": false,
+      "evidenceBoundary": "需原设计图确认“外压”所指的具体机壳/容器部件"
+    }
+  ],
+  "325": [
+    {
+      "title": "ASME Boiler and Pressure Vessel Code (BPVC) Section VIII Brochure",
+      "publisher": "ASME",
+      "url": "https://www.asme.org/getmedia/c041390f-6d23-4bf9-a953-646127cfbd51/asme-bpvc-brochure-webview.pdf",
+      "context": "ASME BPVC 官方资料确证工程结构受压规范称 internal pressure；因原表缺具体电力部件图纸对象，定为 C 级。",
+      "evidenceGrade": "C",
+      "verifiedAt": "2026-12-04",
+      "locator": "Section VIII Division 1: internal or external pressures",
+      "page": null,
+      "pageVerified": false,
+      "sourceTermId": 325,
+      "independentlyVerified": true,
+      "sourceType": "国际工程标准机构官方说明",
+      "auditBatch": "二审-Batch01",
+      "supportsFullTerm": false,
+      "evidenceBoundary": "需原设计图确认“内压”所指的具体机壳/容器部件"
+    }
+  ],
+  "388": [
+    {
+      "title": "IEC 60372:2020 — Locking devices for ball and socket couplings of string insulator units",
+      "publisher": "IEC (via standards.iteh.ai)",
+      "url": "https://cdn.standards.iteh.ai/samples/100857/f193149c0e464dc9a127c208ecc28dc4/IEC-60372-2020.pdf",
+      "context": "IEC 60372:2020 仅标准化 split-pin（开尾销/R型）与 W-clip（W型），未见 M 型；仅作标准比对背景，不证明 M-type spring pin。",
+      "evidenceGrade": "D",
+      "verifiedAt": "2026-12-04",
+      "locator": "Clause 4.1–4.2: split-pin and W-clip",
+      "page": "7",
+      "pageVerified": true,
+      "sourceTermId": 388,
+      "independentlyVerified": true,
+      "sourceType": "国际标准预览文本",
+      "auditBatch": "二审-Batch01",
+      "supportsFullTerm": false,
+      "evidenceBoundary": "需核查原始图纸确认是否为企业非标 M 型或 W 型误录"
     }
   ]
 }
