@@ -4,7 +4,7 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
-<meta content="维基熊 BearWiki：中英双语专业术语与知识库，提供通用英汉查词、财经、电力术语检索、参考文献与独立游戏体验。" name="description"/>
+<meta content="维基熊 BearWiki：中英双语专业术语与知识库，提供通用英汉查词、财经、电力、WHO 中医药术语检索、知识专题与独立游戏体验。" name="description"/>
 <meta content="#12645e" name="theme-color"/>
 <link href="./assets/bearwiki-mark.svg" rel="icon" type="image/svg+xml"/>
 <title>维基熊 BearWiki｜双语术语与知识空间</title>
@@ -30,23 +30,36 @@
 @media(max-width:370px){.site-links{gap:5px;font-size:10px}.brand img{width:31px;height:31px}.brand strong{font-size:13px}}
 
 /* Navigation update V1.2 */ .bw-editor-note{margin:20px 0 0;color:#64766b;font-size:12px;line-height:1.9;padding:14px 17px;background:#f1f5f1;border:1px solid #dce7dd;border-radius:12px}.site-links{flex-wrap:nowrap}.nav-dropdown>div{z-index:80} @media(max-width:720px){.navigation{gap:9px}.site-links{gap:10px}.site-links>a,.nav-dropdown summary{font-size:12px}.brand small{display:none}.nav-dropdown>div{right:-10px;min-width:218px}}</style>
+<link rel="stylesheet" href="./assets/site-common.css?v=1.2">
 </head>
 <body>
 <header class="site-head"><div class="container navigation">
 <a aria-label="维基熊 BearWiki 首页" class="brand" href="./"><img alt="" src="./assets/bearwiki-mark.svg"/><span><strong>维基熊</strong><small>BEARWIKI</small></span></a>
 <nav aria-label="主导航" class="site-links">
-<a href="./dictionary/" rel="noopener noreferrer" target="_blank">通用词典</a>
+<a href="./" rel="noopener noreferrer" target="_blank">首页</a>
+<details class="nav-dropdown"><summary>通用词典</summary><div>
+<a href="./dictionary/" rel="noopener noreferrer" target="_blank">全部词典<small>词条检索与来源说明</small></a>
+<a href="./dictionary/?direction=zh-en" rel="noopener noreferrer" target="_blank">汉英检索</a>
+<a href="./dictionary/?direction=en-zh" rel="noopener noreferrer" target="_blank">英汉检索</a>
+<a href="./dictionary/?direction=en-en" rel="noopener noreferrer" target="_blank">英英释义</a>
+</div></details>
 <details class="nav-dropdown"><summary>英中术语</summary><div>
 <a href="./glossaries/" rel="noopener noreferrer" target="_blank">全部领域<small>分类、词条数量与编录说明</small></a>
 <a href="./financial-glossary/" rel="noopener noreferrer" target="_blank">财经术语<small>Finance · EN → ZH</small></a>
 <a href="./power-glossary/" rel="noopener noreferrer" target="_blank">电力术语<small>Power · EN → ZH</small></a>
+<a href="./tcm-glossary/" rel="noopener noreferrer" target="_blank">WHO 中医药术语<small>Traditional Chinese Medicine · ZH ↔ EN</small></a>
 </div></details>
-<a href="./knowledge/" rel="noopener noreferrer" target="_blank">知识专题</a>
-<details class="nav-dropdown"><summary>娱乐</summary><div><a href="./entertainment/horizon-riders/" rel="noopener noreferrer" target="_blank">极境飞驰 Horizon Riders<small>3D 摩托竞速 · V1.0</small></a></div></details>
+<details class="nav-dropdown"><summary>知识专题</summary><div>
+<a href="./knowledge/" rel="noopener noreferrer" target="_blank">全部专题<small>游戏、神话与人名词源</small></a>
+<a href="./knowledge/game-english/index.html" rel="noopener noreferrer" target="_blank">游戏英语 · 原神英语趣谈</a>
+<a href="./knowledge/greek-mythology/index.html" rel="noopener noreferrer" target="_blank">希腊神话</a>
+<a href="./knowledge/biblical-names/index.html" rel="noopener noreferrer" target="_blank">圣经人名与世界人名词源</a>
+</div></details>
+<a href="./entertainment/horizon-riders/" rel="noopener noreferrer" target="_blank">娱乐</a>
 </nav>
 </div></header>
 <main>
-<section class="container hero"><div><span class="kicker">BILINGUAL KNOWLEDGE SPACE</span><h1>词有所据，<br/><em>译有所依。</em></h1><p class="hero-lead">维基熊 BearWiki 是持续建设中的双语专业术语与知识平台，目前开放通用英汉词典、财经与电力术语库及独立游戏。我们希望让术语更容易检索，让解释能够追溯出处，也让知识探索多一点乐趣。</p><div class="hero-tags"><span>双语检索</span><span>专业释义</span><span>文献溯源</span><span>持续校订</span></div></div><aside class="hero-note"><small>BEARWIKI / 我们的坚持</small><div class="line"></div><div class="note-mark">认真核对每一个词，<br/>也保留一点好奇心。</div><p>区别资料事实与翻译判断，标明可核对的参考来源，并不断改进。</p></aside></section>
+<section class="container hero"><div><span class="kicker">BILINGUAL KNOWLEDGE SPACE</span><h1>词有所据，<br/><em>译有所依。</em></h1><p class="hero-lead">维基熊 BearWiki 是持续建设中的双语专业术语与知识平台，目前开放通用英汉词典、财经、电力与 WHO 中医药术语库、知识专题及独立游戏。我们希望让术语更容易检索，让解释能够追溯出处，也让知识探索多一点乐趣。</p><div class="hero-tags"><span>双语检索</span><span>专业释义</span><span>文献溯源</span><span>持续校订</span></div></div><aside class="hero-note"><small>BEARWIKI / 我们的坚持</small><div class="line"></div><div class="note-mark">认真核对每一个词，<br/>也保留一点好奇心。</div><p>区别资料事实与翻译判断，标明可核对的参考来源，并不断改进。</p></aside></section>
 <section aria-labelledby="dictionary-title" class="container dictionary-highlight">
 <div class="dict-intro"><span class="kicker">GENERAL ENGLISH–CHINESE DICTIONARY</span>
 <h2 id="dictionary-title">通用英汉词典 <span>· V1.0</span></h2>
@@ -57,9 +70,9 @@
 <small>中文解释为第三方自动参考译文，未经人工审校。</small></form>
 </section>
 <section class="container" id="library"><div class="section-head"><div><span class="kicker">KNOWLEDGE COLLECTIONS</span><h2>专业知识库</h2></div><p>以独立分库组织内容，持续扩充。</p></div>
-<div class="modules"><article class="module"><span class="pill">现已开放 · 2 个领域</span><small style="margin-top:16px">ENGLISH → CHINESE TERMINOLOGY</small><h3>英中术语</h3><p>财经与电力两个独立领域，按词头与中英文关键词检索；各库保留自己的数据与来源记录。</p><a class="link" href="./glossaries/" rel="noopener noreferrer" target="_blank">浏览术语领域目录 ↗</a></article>
+<div class="modules"><article class="module"><span class="pill">现已开放 · 3 个领域</span><small style="margin-top:16px">BILINGUAL PROFESSIONAL TERMINOLOGY</small><h3>英中术语</h3><p>财经、电力与 WHO 中医药三个独立领域，按各库既有方式检索；各库保留自己的数据、释义与来源记录。</p><div class="bw-domain-pills"><a href="./financial-glossary/" target="_blank" rel="noopener noreferrer">财经术语</a><a href="./power-glossary/" target="_blank" rel="noopener noreferrer">电力术语</a><a href="./tcm-glossary/" target="_blank" rel="noopener noreferrer">WHO 中医药术语</a></div><a class="link" href="./glossaries/" rel="noopener noreferrer" target="_blank">浏览术语领域目录 ↗</a></article>
 
-<article class="module"><span class="pill">新专题 · 现已开放</span><small style="margin-top:16px">LANGUAGE &amp; CULTURE</small><h3>知识专题</h3><p>以游戏、语言与文化为切入点，探索词源、英语表达及典故。首期《原神英语趣谈》收录 67 条内容，涵盖角色、组织、地名与秘境。</p><a class="link" href="./knowledge/" rel="noopener noreferrer" target="_blank">探索知识专题 ↗</a></article>
+<article class="module"><span class="pill">新专题 · 现已开放</span><small style="margin-top:16px">LANGUAGE &amp; CULTURE</small><h3>知识专题</h3><p>以游戏、神话与人名为切入点，探索英语表达、译名、词源及文化典故。现已开放《原神英语趣谈》、希腊神话、圣经人名与世界人名词源三个专题。</p><a class="link" href="./knowledge/" rel="noopener noreferrer" target="_blank">探索知识专题 ↗</a></article>
 
 <article class="module coming"><span class="pill">筹备中</span><small style="margin-top:16px">HISTORICAL TERMINOLOGY</small><h3>历史知识库</h3><p>规划收录中国古代行政区划、官职、历史民族及历史地理词条，强调不同时期义项、译法比较和文献溯源。</p><span class="link" style="color:#87998a;font-weight:600">正在编录，敬请关注</span></article></div><p class="bw-editor-note">编录说明：术语拼写整理、去重、来源线索检索与格式检查部分采用 AI 辅助。资料仍在持续校订；AI 结果和外部链接不等于译法已获权威认证，请结合上下文及原始资料自行核查。</p></section>
 <section class="container entertainment" id="entertainment"><div class="section-head"><div><span class="kicker">ENTERTAINMENT &amp; CREATIONS</span><h2>娱乐 · 个人创作</h2></div><p>不只有词典，偶尔也来一场竞速。</p></div>
@@ -68,4 +81,5 @@
 </div><div aria-label="抽象赛道插画，象征极境飞驰的山路竞速" class="game-poster" role="img"><div class="poster-hill"></div><div class="poster-hill two"></div><div class="poster-title">HORIZON RIDERS</div><div class="poster-version">V1.0 · ORIGINAL SOUNDTRACK</div><div class="poster-badge">六条赛道 · 一键开玩</div></div></div></section>
 </main>
 <footer class="container site-footer"><span><strong>维基熊 BearWiki</strong> · 可溯源的双语术语与知识库</span><span>内容持续补充与校订 · <a href="https://github.com/BearBrother93/bilingual-terminology-Bearwiki/issues" rel="noopener noreferrer" target="_blank">反馈与建议</a></span></footer>
+<script src="./assets/site-nav.js?v=1.2" defer></script>
 </body></html>
