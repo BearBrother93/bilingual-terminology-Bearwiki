@@ -5,3 +5,23 @@
 .dictionary-layout{display:grid;grid-template-columns: minmax(280px,340px) minmax(0,1fr);gap:24px;align-items:start;margin:16px 0 36px}.dictionary-layout aside{display:block}.word-panel{border:1px solid var(--line);background:#fff;border-radius:13px;overflow:hidden}.word-panel-head{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:17px 18px;border-bottom:1px solid var(--line)}.word-panel-head h2{font-size:19px;margin:0}.word-panel-head p{margin:3px 0 0}.word-panel-head button{white-space:nowrap}.filters{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 12px;align-items:center;padding:12px 16px;border-bottom:1px solid var(--line)}.filters label{font-size:12px;color:var(--muted)}.filters select{width:100%;min-width:0;font-size:13px}.word-list{max-height:540px;overflow-y:auto;overscroll-behavior:contain;padding:5px 9px}.word-item{width:100%;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 8px;text-align:left;background:white;border:0;border-bottom:1px solid #edf2ee;padding:10px 9px;color:var(--ink);border-radius:6px}.word-item:hover,.word-item[aria-pressed=true]{background:#eaf4ed}.word-item[aria-pressed=true]{box-shadow:inset 3px 0 var(--teal)}.word-name{font-weight:650;font-size:15px;overflow-wrap:anywhere}.word-translation{grid-column:1/-1;color:var(--muted);font-size:12px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.tier{display:inline-flex;align-items:center;align-self:start;white-space:nowrap;font-size:11px;padding:2px 7px;border-radius:5px;background:#edf2f5;color:#456171;line-height:1.6}.tier.fine{background:#e3f1e8;color:#12645e;font-weight:650}.pager{display:flex;align-items:center;justify-content:space-between;padding:12px 14px;gap:6px;border-top:1px solid var(--line)}.pager button{font-size:12px;padding:6px 10px}.pager button:disabled{cursor:default}.detail-pane{min-width:0}.detail-pane .welcome{background:#fff;border:1px solid var(--line);border-radius:13px;margin:0;padding:50px 25px;max-width:none}.review-row{display:flex;gap:8px;align-items:center;margin:4px 0 8px}.sense-en{font-size:16px;color:var(--ink)}.source-list{padding-left:20px;font-size:13px;overflow-wrap:anywhere}.source-list li{margin-bottom:6px}.search-row .reset{background:#f0f7f2;color:var(--teal);border:1px solid #c4d9cd;min-width:auto;padding:10px 16px}.detail-pane .external-links{grid-template-columns:repeat(3,minmax(0,1fr))}.edition p{font-size:14px}.entry-head h3{overflow-wrap:anywhere}.word-list>.muted{padding:8px}.notice{margin-top:16px}
 @media(max-width:860px){.dictionary-layout{grid-template-columns:minmax(230px,290px) minmax(0,1fr);gap:15px}.detail-pane .external-links{grid-template-columns:1fr}.edition{display:block;min-width:210px;padding:13px 16px}}
 @media(max-width:760px){.dictionary-layout{grid-template-columns:minmax(0,1fr)}.hero{flex-wrap:wrap;gap:12px}.edition{width:100%;min-width:0;padding:10px 14px}.edition strong{font-size:16px}.edition p{margin:3px 0}.word-list{max-height:280px}.filters{grid-template-columns:auto minmax(0,1fr)}.detail-pane .welcome{padding:24px 15px}.search-row .reset{padding:9px 10px}.search-row button{min-width:60px;padding:10px}.word-panel-head{padding:12px 15px}.result-header{scroll-margin-top:12px}}
+/* Dynamic page jump & mobile lookup enhancements */
+.pager{display:flex;flex-direction:column;gap:8px;padding:12px 14px;border-top:1px solid var(--line)}
+.pager-nav{display:flex;align-items:center;justify-content:space-between;gap:6px;width:100%}
+.pager-nav button{font-size:12px;padding:6px 10px;white-space:nowrap;flex-shrink:0}
+.page-select{flex:1;min-width:0;font-size:13px;padding:6px 26px 6px 8px;text-align:center;background-position:right 8px center}
+.pager-jump{display:flex;align-items:center;justify-content:center;gap:6px;width:100%;font-size:12px}
+.pager-jump input{width:62px;padding:5px 6px;border:1px solid var(--line);border-radius:7px;background:#f8fbf9;color:var(--ink);font-size:13px;text-align:center}
+.pager-jump button{font-size:12px;padding:5px 10px;white-space:nowrap}
+.pager select:disabled,.pager input:disabled{opacity:.6;cursor:default}
+.mobile-back{display:none;margin-left:auto;font-size:13px;padding:6px 10px;white-space:nowrap}
+@media(max-width:760px){
+  .word-list{max-height:min(46vh,340px)}
+  .word-item{padding:11px 10px}
+  .pager{padding:12px;gap:10px}
+  .pager-nav button,.page-select,.pager-jump button,.pager-jump input{min-height:38px}
+  .pager-nav button,.pager-jump button{font-size:14px;padding:6px 12px}
+  .page-select{font-size:15px}
+  .pager-jump input{width:70px;font-size:16px}
+  .mobile-back{display:inline-flex;align-items:center}
+}
