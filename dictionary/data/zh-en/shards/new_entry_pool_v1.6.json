@@ -1,0 +1,1826 @@
+{
+  "release_version": "BearWiki_新增词条累计池_公开发布版_v1.6.0",
+  "license": "CC BY-SA 4.0",
+  "total_new_entries": 77,
+  "new_entries": [
+    {
+      "w": "秀兒",
+      "zh_cn": "秀儿",
+      "zh_tw": "秀兒",
+      "pinyin": "xiu4 er5",
+      "t": "genius; legend; absolute pro; showstopper (Internet slang, humorous praise for someone's impressive or clever remark/feat)",
+      "senses": [
+        {
+          "pos": "n.",
+          "en": "genius; legend; absolute pro; showstopper (Internet slang, humorous praise)",
+          "zh_note": "网络流行语，源自“陈独秀/蒂花之秀”等谐音梗，用于戏谑或赞叹对方非常厉害、脑洞大或表现极为出色，常见于“秀儿，是你吗”。",
+          "examples": []
+        }
+      ],
+      "usage_note": "网络流行语，多用于口语和弹幕/评论区，戏谑赞叹对方“很牛逼”、操作精彩或发言机智。",
+      "review_tier": "已经过人工初审",
+      "source_trust": "人工已核（无外链）",
+      "sources": [],
+      "source_urls": [],
+      "source_note": "用户 2026-12-23 指定新增（网络用语）",
+      "shard_overlap": "纯新增词条（00–39分片均未收录）",
+      "examples": []
+    },
+    {
+      "w": "骨骼清奇",
+      "zh_cn": "骨骼清奇",
+      "zh_tw": "骨骼清奇",
+      "pinyin": "gu3 ge2 qing1 qi2",
+      "t": "gifted with extraordinary talent; one-of-a-kind; having a uniquely unconventional mind or physique (Internet slang, humorous)",
+      "senses": [
+        {
+          "pos": "idiom / adj.",
+          "en": "gifted with extraordinary talent; uniquely unconventional; quirky and remarkable (Internet slang, humorous)",
+          "zh_note": "网络流行词，源自武侠小说及影视台词（如周星驰电影《功夫》“万中无一的练武奇才，骨骼惊奇”），现多用于戏谑形容某人天赋异禀、脑回路清奇或举止异于常人。",
+          "examples": []
+        }
+      ],
+      "usage_note": "网络流行语，带有戏谑调侃或夸张赞叹色彩，可指天赋异禀，也常用来调侃人思路奇特、与众不同。",
+      "review_tier": "已经过人工初审",
+      "source_trust": "常规基础词（无需单列来源）",
+      "sources": [],
+      "source_urls": [],
+      "source_note": "用户 2026-12-23 指定新增（网络用词）",
+      "shard_overlap": "纯新增词条（00–39分片均未收录）",
+      "examples": []
+    },
+    {
+      "w": "內耗",
+      "zh_cn": "内耗",
+      "zh_tw": "內耗",
+      "pinyin": "nei4 hao4",
+      "t": "mental/emotional burnout; self-sabotaging overthinking; internal friction; infighting",
+      "senses": [
+        {
+          "pos": "n. / v.",
+          "en": "mental or emotional self-consumption; internal friction; overthinking oneself into exhaustion (psych./colloq.)",
+          "zh_note": "现代高频义（常称“精神内耗”）：指因反复纠结、自我怀疑或过度思虑导致的心理能量自我消耗与情绪疲惫。",
+          "examples": []
+        },
+        {
+          "pos": "n. / v.",
+          "en": "internal friction; infighting; needless consumption of internal resources",
+          "zh_note": "本义：指组织、团体内部因矛盾摩擦或低效运转造成的无谓消耗；物理学中亦指材料内部振动能量的耗散。",
+          "examples": []
+        }
+      ],
+      "usage_note": "兼具组织/物理“内部消耗”本义与当代高频“精神内耗”（心理自我消耗、反复纠结）引申义。",
+      "review_tier": "已经过人工初审",
+      "source_trust": "常规基础词（无需单列来源）",
+      "sources": [],
+      "source_urls": [],
+      "source_note": "用户 2026-12-23 指定新增",
+      "shard_overlap": "纯新增词条（00–39分片均未收录）",
+      "examples": []
+    },
+    {
+      "w": "內心戲很多",
+      "zh_cn": "内心戏很多",
+      "zh_tw": "內心戲很多",
+      "pinyin": "nei4 xin1 xi4 hen3 duo1",
+      "t": "to have an overly active inner monologue; to overthink and dramatize things in one's head; full of unspoken mental drama (colloq.)",
+      "senses": [
+        {
+          "pos": "phr.",
+          "en": "to have an overly active inner monologue; to read way too much into things; full of unspoken mental drama (colloq./Internet slang)",
+          "zh_note": "口语与网络常用语，形容某人表面不动声色，心里却脑补、联想或纠结出大量情绪与情节。",
+          "examples": []
+        }
+      ],
+      "usage_note": "口语/网络表达，常带轻松调侃意味，形容人心思细腻、爱脑补或暗自给自己加戏。",
+      "review_tier": "已经过人工初审",
+      "source_trust": "常规基础词（无需单列来源）",
+      "sources": [],
+      "source_urls": [],
+      "source_note": "用户 2026-12-23 指定新增",
+      "shard_overlap": "纯新增词条（00–39分片均未收录）",
+      "examples": []
+    },
+    {
+      "w": "戲精",
+      "zh_cn": "戏精",
+      "zh_tw": "戲精",
+      "pinyin": "xi4 jing1",
+      "t": "drama queen; attention-seeker; over-the-top performer; born actor (Internet slang)",
+      "senses": [
+        {
+          "pos": "n.",
+          "en": "drama queen; attention-seeker; someone who loves to overdramatize or put on an act (Internet slang)",
+          "zh_note": "网络流行语，原指演技精湛的演员，现多用于调侃或贬义指生活中爱表现、爱给自己加戏、情绪浮夸或善于伪装演戏的人。",
+          "examples": []
+        }
+      ],
+      "usage_note": "网络用语，语境可偏幽默调侃（爱演、脑洞大）或偏贬义（虚伪做作、博眼球）。",
+      "review_tier": "已经过人工初审",
+      "source_trust": "常规基础词（无需单列来源）",
+      "sources": [],
+      "source_urls": [],
+      "source_note": "用户 2026-12-23 指定新增",
+      "shard_overlap": "纯新增词条（00–39分片均未收录）",
+      "examples": []
+    },
+    {
+      "w": "襲警",
+      "zh_cn": "袭警",
+      "zh_tw": "襲警",
+      "pinyin": "xi2 jing3",
+      "t": "to assault a police officer; assaulting a police officer (law)",
+      "senses": [
+        {
+          "pos": "v. / n.",
+          "en": "to assault a police officer; assault on a law enforcement officer (law)",
+          "zh_note": "法律与新闻常用词，指暴力袭击正在依法执行职务的人民警察；《中华人民共和国刑法》设有“袭警罪”。",
+          "examples": []
+        }
+      ],
+      "usage_note": "法律与新闻正式用语，对应罪名“袭警罪”可译为 crime of assaulting a police officer。",
+      "review_tier": "已经过人工初审",
+      "source_trust": "常规基础词（无需单列来源）",
+      "sources": [],
+      "source_urls": [],
+      "source_note": "用户 2026-12-23 指定新增",
+      "shard_overlap": "纯新增词条（00–39分片均未收录）",
+      "examples": []
+    },
+    {
+      "w": "白毛風",
+      "zh_cn": "白毛风",
+      "zh_tw": "白毛風",
+      "pinyin": "bai2 mao2 feng1",
+      "t": "blizzard; blowing snowstorm; whiteout windstorm (northern China regional/meteorological term)",
+      "senses": [
+        {
+          "pos": "n.",
+          "en": "blizzard; fierce blowing snow; whiteout windstorm (northern China / Inner Mongolia / Xinjiang regional term)",
+          "zh_note": "中国北方（尤以东北、内蒙古、新疆等地常见）对强烈吹雪或暴风雪天气的俗称，大风卷起地面积雪与降雪混合，漫天皆白、能见度极低。",
+          "examples": []
+        }
+      ],
+      "usage_note": "气象与北方地区常用俗称，亦称“大烟泡”（东北方言常见），气象学上多对应强吹雪或暴风雪（blizzard / severe blowing snow）。",
+      "review_tier": "已经过人工初审",
+      "source_trust": "常规基础词（无需单列来源）",
+      "sources": [],
+      "source_urls": [],
+      "source_note": "用户 2026-12-23 指定新增",
+      "shard_overlap": "纯新增词条（00–39分片均未收录）",
+      "examples": []
+    },
+    {
+      "w": "生態文明",
+      "zh_cn": "生态文明",
+      "zh_tw": "生態文明",
+      "pinyin": "sheng1 tai4 wen2 ming2",
+      "t": "ecological improvement; ecological progress",
+      "senses": [
+        {
+          "pos": "n.",
+          "en": "ecological improvement; ecological progress (concept/philosophy of harmonious human–nature development)",
+          "zh_note": "指以人与自然和谐共生、绿色可持续发展为核心的价值观念、发展理念与社会进步形态。",
+          "examples": []
+        }
+      ],
+      "usage_note": "表示一种观念、理念与发展进程，对外译介宜译作 ecological improvement 或 ecological progress，避免生硬直译。",
+      "review_tier": "已完成人工精审",
+      "source_trust": "人工已核（无外链）",
+      "sources": [],
+      "source_urls": [],
+      "source_note": "用户 2026-12-23 明确锁定译法：ecological improvement / ecological progress（观念/理念）",
+      "shard_overlap": "纯新增词条（00–39分片均未收录）",
+      "examples": []
+    },
+    {
+      "w": "直男",
+      "zh_cn": "直男",
+      "zh_tw": "直男",
+      "pinyin": "zhi2 nan2",
+      "t": "straight man; heterosexual man | (Internet slang, humorous) blunt, clueless, or unimaginative guy",
+      "senses": [
+        {
+          "pos": "n.",
+          "en": "straight man; heterosexual man",
+          "zh_note": "基本义：指异性恋男性（对应英语 straight man）。",
+          "examples": []
+        },
+        {
+          "pos": "n.",
+          "en": "blunt, clueless, or unromantic guy (Internet slang, humorous/teasing)",
+          "zh_note": "网络常用引申义：戏谑形容说话过于耿直、不解风情、缺乏共情或审美单一的男性（常衍生态如“钢铁直男”）。",
+          "examples": []
+        }
+      ],
+      "usage_note": "兼具“异性恋男性”本义与网络语境中调侃男性耿直、不解风情的口语引申义。",
+      "review_tier": "已经过人工初审",
+      "source_trust": "常规基础词（无需单列来源）",
+      "sources": [],
+      "source_urls": [],
+      "source_note": "用户 2026-12-23 指定新增",
+      "shard_overlap": "纯新增词条（00–39分片均未收录）",
+      "examples": []
+    },
+    {
+      "w": "黑子",
+      "zh_cn": "黑子",
+      "zh_tw": "黑子",
+      "pinyin": "hei1 zi3",
+      "t": "anti-fan; hater; online troll (Internet slang) | sunspot (astronomy) | black stone (Go)",
+      "senses": [
+        {
+          "pos": "n.",
+          "en": "anti-fan; hater; online troll (Internet slang)",
+          "zh_note": "网络流行语，指专门针对某明星、公众人物、作品或品牌进行恶意抹黑、唱衰或持续攻击的人（与“粉丝”相对）。",
+          "examples": []
+        },
+        {
+          "pos": "n.",
+          "en": "sunspot (astronomy)",
+          "zh_note": "天文学义：太阳黑子的简称。",
+          "examples": []
+        },
+        {
+          "pos": "n.",
+          "en": "black stone (in Go)",
+          "zh_note": "围棋义：黑方棋子。",
+          "examples": []
+        }
+      ],
+      "usage_note": "多义词：当代高频用于网络语境指“恶意抹黑/唱衰者”（hater / anti-fan）；亦保留天文学“太阳黑子”及围棋“黑子”本义。",
+      "review_tier": "已经过人工初审",
+      "source_trust": "常规基础词（无需单列来源）",
+      "sources": [],
+      "source_urls": [],
+      "source_note": "用户 2026-12-23 指定新增",
+      "shard_overlap": "纯新增词条（00–39分片均未收录）",
+      "examples": []
+    },
+    {
+      "w": "灰色產業",
+      "zh_cn": "灰色产业",
+      "zh_tw": "灰色產業",
+      "pinyin": "hui1 se4 chan3 ye4",
+      "t": "gray industry; gray-market industry; legally borderline business sector",
+      "senses": [
+        {
+          "pos": "n.",
+          "en": "gray industry; gray-market industry; legally borderline or loosely regulated profit-making sector",
+          "zh_note": "指介于合法与非法之间、游走于法律监管盲区或打政策擦边球的营利性行业（常简称“灰产”，与“黑产”合称“黑灰产”）。",
+          "examples": []
+        }
+      ],
+      "usage_note": "财经、法律与互联网治理常用词，常与“黑色产业”并称“黑灰产”（black and gray industries / illicit online ecosystems）。",
+      "review_tier": "已经过人工初审",
+      "source_trust": "常规基础词（无需单列来源）",
+      "sources": [],
+      "source_urls": [],
+      "source_note": "用户 2026-12-23 指定新增",
+      "shard_overlap": "纯新增词条（00–39分片均未收录）",
+      "examples": []
+    },
+    {
+      "w": "天譴",
+      "zh_cn": "天谴",
+      "zh_tw": "天譴",
+      "pinyin": "tian1 qian3",
+      "t": "divine retribution; wrath of Heaven; heavenly punishment",
+      "senses": [
+        {
+          "pos": "n.",
+          "en": "divine retribution; wrath of Heaven; punishment from Heaven",
+          "zh_note": "原指上天的谴责与降罚，现代汉语中多用于强烈谴责恶行，意指必遭报应、天理不容。",
+          "examples": []
+        }
+      ],
+      "usage_note": "书面与口语皆常用，常构成“遭天谴”（to incur divine retribution / suffer the wrath of Heaven）。",
+      "review_tier": "已经过人工初审",
+      "source_trust": "常规基础词（无需单列来源）",
+      "sources": [],
+      "source_urls": [],
+      "source_note": "用户 2026-12-23 指定新增",
+      "shard_overlap": "已存在于 zh-en-17[477] (原译: anger)，合并时覆盖升级",
+      "examples": []
+    },
+    {
+      "w": "緣分",
+      "zh_cn": "缘分",
+      "zh_tw": "緣分",
+      "pinyin": "yuan2 fen4",
+      "t": "fate; destiny; serendipity; fated affinity (that brings people together)",
+      "senses": [
+        {
+          "pos": "n.",
+          "en": "fate; destiny; serendipity; fated affinity or bond between people",
+          "zh_note": "中国传统文化与日常高频词，指人与人或人与事物之间命中注定的相遇、相知或相守的机缘（亦作“缘份”）。",
+          "examples": []
+        }
+      ],
+      "usage_note": "文化特色高频词，英语无完全一对一等价词，按语境常译作 fate、destiny、serendipity 或 fated affinity。",
+      "review_tier": "已经过人工初审",
+      "source_trust": "常规基础词（无需单列来源）",
+      "sources": [],
+      "source_urls": [],
+      "source_note": "用户 2026-12-23 指定新增",
+      "shard_overlap": "纯新增词条（00–39分片均未收录）",
+      "examples": []
+    },
+    {
+      "w": "躺平",
+      "zh_cn": "躺平",
+      "zh_tw": "躺平",
+      "pinyin": "tang3 ping2",
+      "t": "lying flat (opting out of the rat race and intense social competition for a low-desire lifestyle) | to lie flat",
+      "senses": [
+        {
+          "pos": "v. / n.",
+          "en": "lying flat; opting out of intense social competition and rat-race pressure to live a minimalist, low-desire life (neologism/colloq.)",
+          "zh_note": "当代高频社会与网络流行词，指在高压竞争（“内卷”）环境下主动降低欲望、放弃过度奋斗、选择低压力低消费生活方式的心态与行为。",
+          "examples": []
+        },
+        {
+          "pos": "v.",
+          "en": "to lie flat; to lie down flat on one's back",
+          "zh_note": "本义：身体平躺。",
+          "examples": []
+        }
+      ],
+      "usage_note": "社会热词，国际媒体与学界已普遍采用直译加注形式 lying flat（常与“内卷”involution 对举）。",
+      "review_tier": "已经过人工初审",
+      "source_trust": "常规基础词（无需单列来源）",
+      "sources": [],
+      "source_urls": [],
+      "source_note": "用户 2026-12-23 指定新增",
+      "shard_overlap": "纯新增词条（00–39分片均未收录）",
+      "examples": []
+    },
+    {
+      "w": "暴力革命",
+      "zh_cn": "暴力革命",
+      "zh_tw": "暴力革命",
+      "pinyin": "bao4 li4 ge2 ming4",
+      "t": "violent revolution; armed revolution",
+      "senses": [
+        {
+          "pos": "n.",
+          "en": "violent revolution; armed revolution",
+          "zh_note": "政治学与历史学术语，指通过武装斗争或武力手段推翻既有政权与社会制度的革命方式。",
+          "examples": []
+        }
+      ],
+      "usage_note": "政治学与历史学正式术语，常与和平改革或议会道路相对。",
+      "review_tier": "已经过人工初审",
+      "source_trust": "常规基础词（无需单列来源）",
+      "sources": [],
+      "source_urls": [],
+      "source_note": "用户 2026-12-23 指定新增",
+      "shard_overlap": "纯新增词条（00–39分片均未收录）",
+      "examples": []
+    },
+    {
+      "w": "內卷",
+      "zh_cn": "内卷",
+      "zh_tw": "內卷",
+      "pinyin": "nei4 juan3",
+      "t": "involution; hyper-competition; rat race; self-defeating over-competition (sociology/Internet buzzword)",
+      "senses": [
+        {
+          "pos": "n. / v.",
+          "en": "involution; hyper-competition; rat race; zero-sum over-competition with diminishing returns (sociology/contemporary usage)",
+          "zh_note": "当代高频社会热词，原为人类学/社会学术语（Geertz 提出），现多指在有限资源下同行/群体内部不断加码投入、过度恶性竞争，却难以带来整体增量收益的现象（常与“躺平”对举）。",
+          "examples": []
+        }
+      ],
+      "usage_note": "当代高频社会热词，国际学界与媒体多沿用 involution，口语语境亦常译作 rat race、hyper-competition 或 zero-sum over-competition。",
+      "review_tier": "已经过人工初审",
+      "source_trust": "常规基础词（无需单列来源）",
+      "sources": [],
+      "source_urls": [],
+      "source_note": "用户 2026-12-24 指定新增",
+      "shard_overlap": "已存在于 zh-en-21[183] (原译: involution)，合并时覆盖升级",
+      "examples": []
+    },
+    {
+      "w": "惡性競爭",
+      "zh_cn": "恶性竞争",
+      "zh_tw": "惡性競爭",
+      "pinyin": "e4 xing4 jing4 zheng1",
+      "t": "cutthroat competition; vicious competition; destructive competition; race to the bottom (economics/business)",
+      "senses": [
+        {
+          "pos": "n.",
+          "en": "cutthroat competition; vicious competition; destructive competition; race to the bottom",
+          "zh_note": "经济、商业与竞争法高频术语，指企业或市场主体通过低于成本倾销、价格战、诋毁对手等损人不利己手段争夺市场份额，导致全行业利润恶化或秩序受损的竞争行为。",
+          "examples": []
+        }
+      ],
+      "usage_note": "财经与商法常用词，英语多译作 cutthroat competition、vicious competition 或 destructive competition。",
+      "review_tier": "已经过人工初审",
+      "source_trust": "常规基础词（无需单列来源）",
+      "sources": [],
+      "source_urls": [],
+      "source_note": "用户 2026-12-24 指定新增",
+      "shard_overlap": "纯新增词条（00–63全库均未收录）",
+      "examples": []
+    },
+    {
+      "w": "高薪低能",
+      "zh_cn": "高薪低能",
+      "zh_tw": "高薪低能",
+      "pinyin": "gao1 xin1 di1 neng2",
+      "t": "overpaid and underqualified; high pay, low competence; overpaid mediocrity (colloq./workplace)",
+      "senses": [
+        {
+          "pos": "phr. / adj.",
+          "en": "overpaid and underqualified; well-paid yet incompetent; high pay with low capability",
+          "zh_note": "职场与社会评论高频四字格，贬义，形容领取高额薪资但实际业务能力或产出远远不匹配的人员（常与“高分低能”结构平行）。",
+          "examples": []
+        }
+      ],
+      "usage_note": "职场评论高频贬义短语，指薪资待遇远高于实际工作能力。",
+      "review_tier": "已经过人工初审",
+      "source_trust": "常规基础词（无需单列来源）",
+      "sources": [],
+      "source_urls": [],
+      "source_note": "用户 2026-12-24 指定新增",
+      "shard_overlap": "纯新增词条（00–63全库均未收录）",
+      "examples": []
+    },
+    {
+      "w": "欣快",
+      "zh_cn": "欣快",
+      "zh_tw": "欣快",
+      "pinyin": "xin1 kuai4",
+      "t": "euphoria; pathological elation (psychiatry/clinical psychology)",
+      "senses": [
+        {
+          "pos": "n.",
+          "en": "euphoria; pathological elation; abnormally elevated mood (psychiatry/neurology)",
+          "zh_note": "精神医学与临床心理学术语，指与现实处境不相称的、过分高涨且缺乏深刻情感体验的愉快心境，常见于躁狂发作、双相情感障碍、器质性脑病或物质滥用。",
+          "examples": []
+        }
+      ],
+      "usage_note": "精神病学与临床心理学专名，对应英文核心术语 euphoria（区别于正常喜悦，具病理性心境高涨含义）。",
+      "review_tier": "已经过人工初审",
+      "source_trust": "常规基础词（无需单列来源）",
+      "sources": [],
+      "source_urls": [],
+      "source_note": "用户 2026-12-24 指定新增（心理疾病名词）",
+      "shard_overlap": "已存在于 zh-en-57[1041] (原译: bright)，合并时覆盖升级",
+      "examples": []
+    },
+    {
+      "w": "雙相I型",
+      "zh_cn": "双相I型",
+      "zh_tw": "雙相I型",
+      "pinyin": "shuang1 xiang4 yi1 xing2",
+      "t": "bipolar I disorder (psychiatry, DSM-5/ICD-11)",
+      "senses": [
+        {
+          "pos": "n.",
+          "en": "bipolar I disorder (psychiatry)",
+          "zh_note": "临床精神医学标准诊断术语（全称“双相I型障碍”，台常称“第一型双相情绪障碍症”），核心诊断特征为病程中至少出现过一次完整的躁狂发作（manic episode），常伴发重性抑郁发作或轻躁狂发作。",
+          "examples": []
+        }
+      ],
+      "usage_note": "精神医学标准诊断名（DSM-5 / ICD-11），规范英文为 bipolar I disorder（罗马数字 I）。",
+      "review_tier": "已经过人工初审",
+      "source_trust": "常规基础词（无需单列来源）",
+      "sources": [],
+      "source_urls": [],
+      "source_note": "用户 2026-12-24 指定新增（心理疾病名词）",
+      "shard_overlap": "纯新增词条（00–63全库均未收录）",
+      "examples": []
+    },
+    {
+      "w": "雙相II型",
+      "zh_cn": "双相II型",
+      "zh_tw": "雙相II型",
+      "pinyin": "shuang1 xiang4 er4 xing2",
+      "t": "bipolar II disorder (psychiatry, DSM-5/ICD-11)",
+      "senses": [
+        {
+          "pos": "n.",
+          "en": "bipolar II disorder (psychiatry)",
+          "zh_note": "临床精神医学标准诊断术语（全称“双相II型障碍”，台常称“第二型双相情绪障碍症”），核心特征为至少有一次轻躁狂发作（hypomanic episode）及一次重性抑郁发作，且从未出现过完全躁狂发作。",
+          "examples": []
+        }
+      ],
+      "usage_note": "精神医学标准诊断名（DSM-5 / ICD-11），规范英文为 bipolar II disorder（罗马数字 II）。",
+      "review_tier": "已经过人工初审",
+      "source_trust": "常规基础词（无需单列来源）",
+      "sources": [],
+      "source_urls": [],
+      "source_note": "用户 2026-12-24 指定新增（心理疾病名词）",
+      "shard_overlap": "纯新增词条（00–63全库均未收录）",
+      "examples": []
+    },
+    {
+      "w": "躁狂",
+      "zh_cn": "躁狂",
+      "zh_tw": "躁狂",
+      "pinyin": "zao4 kuang2",
+      "t": "mania; manic episode (psychiatry)",
+      "senses": [
+        {
+          "pos": "n. / adj.",
+          "en": "mania; manic episode; manic (psychiatry)",
+          "zh_note": "精神医学核心术语，指以情感高涨或易激惹、思维奔逸、言语增多、精力旺盛、睡眠需求显著减少及冲动行为为特征的病理性精神状态（发作期称 manic episode）。",
+          "examples": []
+        }
+      ],
+      "usage_note": "精神医学基础术语，名词译 mania，形容词译 manic，发作期译 manic episode（轻度表现称“轻躁狂” hypomania）。",
+      "review_tier": "已经过人工初审",
+      "source_trust": "常规基础词（无需单列来源）",
+      "sources": [],
+      "source_urls": [],
+      "source_note": "用户 2026-12-24 指定新增（心理疾病名词）",
+      "shard_overlap": "已存在于 zh-en-05[1802] (原译: crazy)，合并时覆盖升级",
+      "examples": []
+    },
+    {
+      "w": "社會學習",
+      "zh_cn": "社会学习",
+      "zh_tw": "社會學習",
+      "pinyin": "she4 hui4 xue2 xi2",
+      "t": "social learning (psychology/education, e.g., Bandura's social learning theory)",
+      "senses": [
+        {
+          "pos": "n.",
+          "en": "social learning (psychology/sociology/education)",
+          "zh_note": "心理学与教育学核心术语，指个体在社会情境中通过观察、模仿他人行为及其后果（替代强化）而习得新行为与认知的过程（代表理论为阿尔伯特·班杜拉的“社会学习理论” social learning theory）。",
+          "examples": []
+        }
+      ],
+      "usage_note": "心理学、教育学与行为科学标准术语，常构成“社会学习理论”（social learning theory）。",
+      "review_tier": "已经过人工初审",
+      "source_trust": "常规基础词（无需单列来源）",
+      "sources": [],
+      "source_urls": [],
+      "source_note": "用户 2026-12-24 指定新增",
+      "shard_overlap": "纯新增词条（00–63全库均未收录）",
+      "examples": []
+    },
+    {
+      "w": "網約車",
+      "zh_cn": "网约车",
+      "zh_tw": "網約車",
+      "pinyin": "wang3 yue1 che1",
+      "t": "ride-hailing; ride-hailing vehicle; app-based ride service (transport)",
+      "senses": [
+        {
+          "pos": "n.",
+          "en": "ride-hailing service; ride-hailing vehicle; app-based taxi / rideshare (transport)",
+          "zh_note": "全称“网络预约出租汽车”，指依托移动互联网平台预约调度的客运车辆及出行服务（如滴滴、Uber、Lyft 等；行业法规与新闻规范多译 ride-hailing，北美口语亦常用 rideshare）。",
+          "examples": []
+        }
+      ],
+      "usage_note": "现代交通与互联网经济高频词，正式及行业规范译作 ride-hailing / ride-hailing vehicle，北美日常口语亦常用 rideshare。",
+      "review_tier": "已经过人工初审",
+      "source_trust": "常规基础词（无需单列来源）",
+      "sources": [],
+      "source_urls": [],
+      "source_note": "用户 2026-12-24 指定新增",
+      "shard_overlap": "纯新增词条（00–63全库均未收录）",
+      "examples": []
+    },
+    {
+      "w": "外賣",
+      "zh_cn": "外卖",
+      "zh_tw": "外賣",
+      "pinyin": "wai4 mai4",
+      "t": "food delivery (door-to-door delivery) | takeout (US) / takeaway (UK) / pickup (self-collection at store)",
+      "senses": [
+        {
+          "pos": "n.",
+          "en": "food delivery; meal delivery; delivered food (door-to-door delivery)",
+          "zh_note": "送货上门形式：通过外卖平台或商家直接下单、由骑手配送至家门或办公地点的餐食及即时零售服务（如“点外卖” order food delivery / get delivery）。",
+          "examples": []
+        },
+        {
+          "pos": "n.",
+          "en": "takeout (US); takeaway (UK/Commonwealth); pickup / carryout / to-go order (in-store self-pickup)",
+          "zh_note": "门店自取/打包带走形式：线上提前下单或到店点餐后由顾客自行到店提取带走（不堂食，对应自提 pickup / carryout / takeout / takeaway）。",
+          "examples": []
+        }
+      ],
+      "usage_note": "现代餐饮高频词，英文须按履约方式区分：骑手送货上门译 food delivery / delivery；顾客门店自取或打包带走译 takeout（美）、takeaway（英/澳）或 in-store pickup / carryout。",
+      "review_tier": "已经过人工初审",
+      "source_trust": "常规基础词（无需单列来源）",
+      "sources": [],
+      "source_urls": [],
+      "source_note": "用户 2026-12-24 指定新增（按要求区分门店自取与送货上门）",
+      "shard_overlap": "纯新增词条（00–63全库均未收录）",
+      "examples": []
+    },
+    {
+      "w": "封城",
+      "zh_cn": "封城",
+      "zh_tw": "封城",
+      "pinyin": "feng1 cheng2",
+      "t": "citywide lockdown; urban lockdown; to place a city under lockdown",
+      "senses": [
+        {
+          "pos": "v./n.",
+          "en": "citywide lockdown; urban lockdown; to lock down a city",
+          "zh_note": "公共卫生与应急管理用语，指因重大疫情、灾害或安全事态对整座城市实施封闭管控、限制人员与交通进出。",
+          "examples": []
+        }
+      ],
+      "usage_note": "现代高频社会与公共卫生词汇，动词用法可译 place a city under lockdown / lock down a city，名词用法译 citywide lockdown / urban lockdown。",
+      "review_tier": "已经过人工初审",
+      "source_trust": "常规基础词（无需单列来源）",
+      "sources": [],
+      "source_urls": [],
+      "source_note": "用户 2026-12-24 指定新增",
+      "shard_overlap": "纯新增词条（00–63全库均未收录）",
+      "examples": []
+    },
+    {
+      "w": "清零",
+      "zh_cn": "清零",
+      "zh_tw": "清零",
+      "pinyin": "qing1 ling2",
+      "t": "to reset to zero; to clear to zero | zero-COVID policy; dynamic zero-COVID (public health)",
+      "senses": [
+        {
+          "pos": "v.",
+          "en": "to reset to zero; to clear to zero; to wipe clean",
+          "zh_note": "通用及财务、计算用语，指将计数器、余额、积分或库存归零清除。",
+          "examples": []
+        },
+        {
+          "pos": "n./v.",
+          "en": "zero-COVID; dynamic zero-COVID (policy); to eliminate all cases",
+          "zh_note": "公共卫生政策用语，指将特定区域内的传染病感染病例彻底清除归零（如「动态清零」dynamic zero-COVID policy）。",
+          "examples": []
+        }
+      ],
+      "usage_note": "兼具日常通用义（reset to zero / clear）与公共卫生政策义（zero-COVID / dynamic zero-COVID），须按语境区分。",
+      "review_tier": "已经过人工初审",
+      "source_trust": "常规基础词（无需单列来源）",
+      "sources": [],
+      "source_urls": [],
+      "source_note": "用户 2026-12-24 指定新增",
+      "shard_overlap": "纯新增词条（00–63全库均未收录）",
+      "examples": []
+    },
+    {
+      "w": "微笑抑鬱",
+      "zh_cn": "微笑抑郁",
+      "zh_tw": "微笑抑鬱",
+      "pinyin": "wei1 xiao4 yi4 yu4",
+      "t": "smiling depression (non-clinical descriptive term for masked depression)",
+      "senses": [
+        {
+          "pos": "n.",
+          "en": "smiling depression; high-functioning masked depression",
+          "zh_note": "常被称为「微笑抑郁症」或「阳光型抑郁」，并非 DSM-5 或 ICD-11 等正式医学诊断名，而是形容外表开朗合群、能正常应付工作与社交，内心却承受明显低落、空虚、疲惫或痛苦的状态；临床上往往更接近非典型抑郁症（atypical depression）或持续性抑郁表现。",
+          "examples": []
+        }
+      ],
+      "usage_note": "心理健康科普与社会高频词，非 DSM-5/ICD-11 正式诊断名称，临床多归入非典型抑郁症或持续性抑郁障碍相关表现。",
+      "review_tier": "已经过人工初审",
+      "source_trust": "常规基础词（无需单列来源）",
+      "sources": [],
+      "source_urls": [],
+      "source_note": "用户 2026-12-24 指定新增（含临床定位说明）",
+      "shard_overlap": "纯新增词条（00–63全库均未收录）",
+      "examples": []
+    },
+    {
+      "w": "惡劣心境",
+      "zh_cn": "恶劣心境",
+      "zh_tw": "惡劣心境",
+      "pinyin": "e4 lie4 xin1 jing4",
+      "t": "dysthymia; persistent depressive disorder (PDD)",
+      "senses": [
+        {
+          "pos": "n.",
+          "en": "dysthymia; persistent depressive disorder (PDD)",
+          "zh_note": "精神医学与临床心理学术语，指病程漫长（成人通常至少持续两年）、程度较轻但持续存在的心境低落障碍；DSM-5 已将其并入「持续性抑郁障碍」（persistent depressive disorder），ICD-11 仍保留 dysthymic disorder（恶劣心境障碍）。",
+          "examples": []
+        }
+      ],
+      "usage_note": "正式临床精神医学诊断术语，传统称 dysthymia，DSM-5 归入 persistent depressive disorder (PDD)。",
+      "review_tier": "已经过人工初审",
+      "source_trust": "常规基础词（无需单列来源）",
+      "sources": [],
+      "source_urls": [],
+      "source_note": "用户 2026-12-24 指定新增",
+      "shard_overlap": "纯新增词条（00–63全库均未收录）",
+      "examples": []
+    },
+    {
+      "w": "圓寂",
+      "zh_cn": "圆寂",
+      "zh_tw": "圓寂",
+      "pinyin": "yuan2 ji4",
+      "t": "parinirvana; to pass away (of a Buddhist monk or nun)",
+      "senses": [
+        {
+          "pos": "v./n.",
+          "en": "parinirvana; to enter nirvana; to pass away (of a Buddhist monastic)",
+          "zh_note": "佛教术语，原意为「功德圆满、寂灭烦恼」（梵语 parinirvāṇa 意译），中文常用作僧尼去世的敬辞与婉称。",
+          "examples": []
+        }
+      ],
+      "usage_note": "佛教专有敬辞，指僧尼逝世；学术语境译 parinirvana，一般新闻或传记语境可译 pass away (of a Buddhist monk/nun)。",
+      "review_tier": "已经过人工初审",
+      "source_trust": "常规基础词（无需单列来源）",
+      "sources": [],
+      "source_urls": [],
+      "source_note": "用户 2026-12-24 指定新增",
+      "shard_overlap": "纯新增词条（00–63全库均未收录）",
+      "examples": []
+    },
+    {
+      "w": "空心病",
+      "zh_cn": "空心病",
+      "zh_tw": "空心病",
+      "pinyin": "kong1 xin1 bing4",
+      "t": "hollow-heart syndrome; existential emptiness (colloquial psychological term)",
+      "senses": [
+        {
+          "pos": "n.",
+          "en": "hollow-heart syndrome; values-driven existential emptiness",
+          "zh_note": "当代中国心理学与教育领域流行词（由北京大学心理咨询师徐凯文提出，非正式医学诊断名），指由价值观缺失引发的强烈存在主义空虚感、意义感匮乏与内在动力枯竭。",
+          "examples": []
+        }
+      ],
+      "usage_note": "非正式精神医学诊断名。英文媒体常直译 hollow-heart syndrome / hollow-heart disease；若侧重准确传达核心心理内涵，existential emptiness（存在主义空虚）或 values-driven emptiness 比宽泛的 emptiness 更贴切。",
+      "review_tier": "已经过人工初审",
+      "source_trust": "常规基础词（无需单列来源）",
+      "sources": [],
+      "source_urls": [],
+      "source_note": "用户 2026-12-24 指定新增",
+      "shard_overlap": "纯新增词条（00–63全库均未收录）",
+      "examples": []
+    },
+    {
+      "w": "白羊座",
+      "zh_cn": "白羊座",
+      "zh_tw": "白羊座",
+      "pinyin": "bai2 yang2 zuo4",
+      "t": "Aries (constellation and astrological sign; the Ram)",
+      "senses": [
+        {
+          "pos": "n.",
+          "en": "Aries (the Ram; constellation and first sign of the zodiac)",
+          "zh_note": "黄道十二星座与占星十二宫第一宫，对应天文学中的白羊座（Aries），台湾地区亦常称「牡羊座」，占星日期通常为 3 月 21 日—4 月 19 日。",
+          "examples": []
+        }
+      ],
+      "usage_note": "黄道十二星座之一（3/21–4/19），台湾地区常见异称为「牡羊座」。",
+      "review_tier": "已经过人工初审",
+      "source_trust": "常规基础词（无需单列来源）",
+      "sources": [],
+      "source_urls": [],
+      "source_note": "用户 2026-12-24 指定新增（十二星座）",
+      "shard_overlap": "纯新增词条（00–63全库均未收录）",
+      "examples": []
+    },
+    {
+      "w": "金牛座",
+      "zh_cn": "金牛座",
+      "zh_tw": "金牛座",
+      "pinyin": "jin1 niu2 zuo4",
+      "t": "Taurus (constellation and astrological sign; the Bull)",
+      "senses": [
+        {
+          "pos": "n.",
+          "en": "Taurus (the Bull; constellation and second sign of the zodiac)",
+          "zh_note": "黄道十二星座与占星十二宫第二宫，对应天文学中的金牛座（Taurus），占星日期通常为 4 月 20 日—5 月 20 日。",
+          "examples": []
+        }
+      ],
+      "usage_note": "黄道十二星座之一（4/20–5/20），天文学与占星英文均作 Taurus。",
+      "review_tier": "已经过人工初审",
+      "source_trust": "常规基础词（无需单列来源）",
+      "sources": [],
+      "source_urls": [],
+      "source_note": "用户 2026-12-24 指定新增（十二星座）",
+      "shard_overlap": "纯新增词条（00–63全库均未收录）",
+      "examples": []
+    },
+    {
+      "w": "雙子座",
+      "zh_cn": "双子座",
+      "zh_tw": "雙子座",
+      "pinyin": "shuang1 zi3 zuo4",
+      "t": "Gemini (constellation and astrological sign; the Twins)",
+      "senses": [
+        {
+          "pos": "n.",
+          "en": "Gemini (the Twins; constellation and third sign of the zodiac)",
+          "zh_note": "黄道十二星座与占星十二宫第三宫，对应天文学中的双子座（Gemini），占星日期通常为 5 月 21 日—6 月 21 日。",
+          "examples": []
+        }
+      ],
+      "usage_note": "黄道十二星座之一（5/21–6/21），天文学与占星英文均作 Gemini。",
+      "review_tier": "已经过人工初审",
+      "source_trust": "常规基础词（无需单列来源）",
+      "sources": [],
+      "source_urls": [],
+      "source_note": "用户 2026-12-24 指定新增（十二星座）",
+      "shard_overlap": "纯新增词条（00–63全库均未收录）",
+      "examples": []
+    },
+    {
+      "w": "巨蟹座",
+      "zh_cn": "巨蟹座",
+      "zh_tw": "巨蟹座",
+      "pinyin": "ju4 xie4 zuo4",
+      "t": "Cancer (constellation and astrological sign; the Crab)",
+      "senses": [
+        {
+          "pos": "n.",
+          "en": "Cancer (the Crab; constellation and fourth sign of the zodiac)",
+          "zh_note": "黄道十二星座与占星十二宫第四宫，对应天文学中的巨蟹座（Cancer），占星日期通常为 6 月 22 日—7 月 22 日。",
+          "examples": []
+        }
+      ],
+      "usage_note": "黄道十二星座之一（6/22–7/22），英文首字母须大写 Cancer（区别于小写的癌症 cancer）。",
+      "review_tier": "已经过人工初审",
+      "source_trust": "常规基础词（无需单列来源）",
+      "sources": [],
+      "source_urls": [],
+      "source_note": "用户 2026-12-24 指定新增（十二星座）",
+      "shard_overlap": "纯新增词条（00–63全库均未收录）",
+      "examples": []
+    },
+    {
+      "w": "獅子座",
+      "zh_cn": "狮子座",
+      "zh_tw": "獅子座",
+      "pinyin": "shi1 zi3 zuo4",
+      "t": "Leo (constellation and astrological sign; the Lion)",
+      "senses": [
+        {
+          "pos": "n.",
+          "en": "Leo (the Lion; constellation and fifth sign of the zodiac)",
+          "zh_note": "黄道十二星座与占星十二宫第五宫，对应天文学中的狮子座（Leo），占星日期通常为 7 月 23 日—8 月 22 日。",
+          "examples": []
+        }
+      ],
+      "usage_note": "黄道十二星座之一（7/23–8/22），天文学与占星英文均作 Leo。",
+      "review_tier": "已经过人工初审",
+      "source_trust": "常规基础词（无需单列来源）",
+      "sources": [],
+      "source_urls": [],
+      "source_note": "用户 2026-12-24 指定新增（十二星座）",
+      "shard_overlap": "已存在于 zh-en-26[1183] (原译: Leo)，合并时覆盖升级",
+      "examples": []
+    },
+    {
+      "w": "處女座",
+      "zh_cn": "处女座",
+      "zh_tw": "處女座",
+      "pinyin": "chu3 nü3 zuo4",
+      "t": "Virgo (constellation and astrological sign; the Maiden)",
+      "senses": [
+        {
+          "pos": "n.",
+          "en": "Virgo (the Maiden; constellation and sixth sign of the zodiac)",
+          "zh_note": "黄道十二星座与占星十二宫第六宫，天文学规范中文名亦作「室女座」（Virgo），占星日期通常为 8 月 23 日—9 月 22 日。",
+          "examples": []
+        }
+      ],
+      "usage_note": "黄道十二星座之一（8/23–9/22），天文学专业文献多规范称「室女座」。",
+      "review_tier": "已经过人工初审",
+      "source_trust": "常规基础词（无需单列来源）",
+      "sources": [],
+      "source_urls": [],
+      "source_note": "用户 2026-12-24 指定新增（十二星座）",
+      "shard_overlap": "纯新增词条（00–63全库均未收录）",
+      "examples": []
+    },
+    {
+      "w": "天秤座",
+      "zh_cn": "天秤座",
+      "zh_tw": "天秤座",
+      "pinyin": "tian1 cheng4 zuo4",
+      "t": "Libra (constellation and astrological sign; the Scales)",
+      "senses": [
+        {
+          "pos": "n.",
+          "en": "Libra (the Scales; constellation and seventh sign of the zodiac)",
+          "zh_note": "黄道十二星座与占星十二宫第七宫，对应天文学中的天秤座（Libra），标准读音为 tiān chèng zuò，民间亦常异写为「天平座」，占星日期通常为 9 月 23 日—10 月 23 日。",
+          "examples": []
+        }
+      ],
+      "usage_note": "黄道十二星座之一（9/23–10/23），规范读音 tiān chèng zuò，日常亦见异写「天平座」。",
+      "review_tier": "已经过人工初审",
+      "source_trust": "常规基础词（无需单列来源）",
+      "sources": [],
+      "source_urls": [],
+      "source_note": "用户 2026-12-24 指定新增（十二星座）",
+      "shard_overlap": "纯新增词条（00–63全库均未收录）",
+      "examples": []
+    },
+    {
+      "w": "天蠍座",
+      "zh_cn": "天蝎座",
+      "zh_tw": "天蠍座",
+      "pinyin": "tian1 xie1 zuo4",
+      "t": "Scorpio (astrological sign); Scorpius (constellation; the Scorpion)",
+      "senses": [
+        {
+          "pos": "n.",
+          "en": "Scorpio (eighth sign of the zodiac); Scorpius (astronomical constellation)",
+          "zh_note": "黄道十二星座与占星十二宫第八宫，占星语境英文通用 Scorpio，天文学国际标准名作 Scorpius，占星日期通常为 10 月 24 日—11 月 22 日。",
+          "examples": []
+        }
+      ],
+      "usage_note": "黄道十二星座之一（10/24–11/22），日常占星用 Scorpio，天文学正式拉丁名用 Scorpius。",
+      "review_tier": "已经过人工初审",
+      "source_trust": "常规基础词（无需单列来源）",
+      "sources": [],
+      "source_urls": [],
+      "source_note": "用户 2026-12-24 指定新增（十二星座）",
+      "shard_overlap": "纯新增词条（00–63全库均未收录）",
+      "examples": []
+    },
+    {
+      "w": "射手座",
+      "zh_cn": "射手座",
+      "zh_tw": "射手座",
+      "pinyin": "she4 shou3 zuo4",
+      "t": "Sagittarius (constellation and astrological sign; the Archer)",
+      "senses": [
+        {
+          "pos": "n.",
+          "en": "Sagittarius (the Archer; constellation and ninth sign of the zodiac)",
+          "zh_note": "黄道十二星座与占星十二宫第九宫，天文学规范中文名亦作「人马座」（Sagittarius），占星日期通常为 11 月 23 日—12 月 21 日。",
+          "examples": []
+        }
+      ],
+      "usage_note": "黄道十二星座之一（11/23–12/21），天文学专业文献多规范称「人马座」。",
+      "review_tier": "已经过人工初审",
+      "source_trust": "常规基础词（无需单列来源）",
+      "sources": [],
+      "source_urls": [],
+      "source_note": "用户 2026-12-24 指定新增（十二星座）",
+      "shard_overlap": "纯新增词条（00–63全库均未收录）",
+      "examples": []
+    },
+    {
+      "w": "摩羯座",
+      "zh_cn": "摩羯座",
+      "zh_tw": "摩羯座",
+      "pinyin": "mo2 jie2 zuo4",
+      "t": "Capricorn (astrological sign); Capricornus (constellation; the Sea-Goat)",
+      "senses": [
+        {
+          "pos": "n.",
+          "en": "Capricorn (tenth sign of the zodiac); Capricornus (astronomical constellation)",
+          "zh_note": "黄道十二星座与占星十二宫第十宫，粤语及港澳台地区亦常称「山羊座」，民间亦偶作「魔羯座」；占星英文通用 Capricorn，天文学国际标准名作 Capricornus，占星日期通常为 12 月 22 日—1 月 19 日。",
+          "examples": []
+        }
+      ],
+      "usage_note": "黄道十二星座之一（12/22–1/19），亦称「山羊座」；日常占星用 Capricorn，天文学正式名用 Capricornus。",
+      "review_tier": "已经过人工初审",
+      "source_trust": "常规基础词（无需单列来源）",
+      "sources": [],
+      "source_urls": [],
+      "source_note": "用户 2026-12-24 指定新增（十二星座）",
+      "shard_overlap": "纯新增词条（00–63全库均未收录）",
+      "examples": []
+    },
+    {
+      "w": "水瓶座",
+      "zh_cn": "水瓶座",
+      "zh_tw": "水瓶座",
+      "pinyin": "shui3 ping2 zuo4",
+      "t": "Aquarius (constellation and astrological sign; the Water-Bearer)",
+      "senses": [
+        {
+          "pos": "n.",
+          "en": "Aquarius (the Water-Bearer; constellation and eleventh sign of the zodiac)",
+          "zh_note": "黄道十二星座与占星十二宫第十一宫，天文学规范中文名亦作「宝瓶座」（Aquarius），占星日期通常为 1 月 20 日—2 月 18 日。",
+          "examples": []
+        }
+      ],
+      "usage_note": "黄道十二星座之一（1/20–2/18），天文学专业文献多规范称「宝瓶座」。",
+      "review_tier": "已经过人工初审",
+      "source_trust": "常规基础词（无需单列来源）",
+      "sources": [],
+      "source_urls": [],
+      "source_note": "用户 2026-12-24 指定新增（十二星座）",
+      "shard_overlap": "纯新增词条（00–63全库均未收录）",
+      "examples": []
+    },
+    {
+      "w": "雙魚座",
+      "zh_cn": "双鱼座",
+      "zh_tw": "雙魚座",
+      "pinyin": "shuang1 yu2 zuo4",
+      "t": "Pisces (constellation and astrological sign; the Fishes)",
+      "senses": [
+        {
+          "pos": "n.",
+          "en": "Pisces (the Fishes; constellation and twelfth sign of the zodiac)",
+          "zh_note": "黄道十二星座与占星十二宫第十二宫，对应天文学中的双鱼座（Pisces），占星日期通常为 2 月 19 日—3 月 20 日。",
+          "examples": []
+        }
+      ],
+      "usage_note": "黄道十二星座之一（2/19–3/20），天文学与占星英文均作 Pisces。",
+      "review_tier": "已经过人工初审",
+      "source_trust": "常规基础词（无需单列来源）",
+      "sources": [],
+      "source_urls": [],
+      "source_note": "用户 2026-12-24 指定新增（十二星座）",
+      "shard_overlap": "纯新增词条（00–63全库均未收录）",
+      "examples": []
+    },
+    {
+      "w": "十二生肖",
+      "zh_cn": "十二生肖",
+      "zh_tw": "十二生肖",
+      "pinyin": "shi2 er4 sheng1 xiao4",
+      "t": "Chinese zodiac; the twelve Chinese zodiac signs (Rat, Ox, Tiger, Rabbit, Dragon, Snake, Horse, Goat/Sheep, Monkey, Rooster, Dog, Pig)",
+      "senses": [
+        {
+          "pos": "n.",
+          "en": "Chinese zodiac; the twelve animals of the Chinese zodiac",
+          "zh_note": "中国传统十二地支纪年对应的十二种生肖动物。英文作生肖专名时首字母通常大写，且与日常通用动物名词存在固定区分：鼠 Rat | 牛 Ox | 虎 Tiger | 兔 Rabbit | 龙 Dragon (Loong) | 蛇 Snake | 马 Horse | 羊 Goat / Sheep / Ram | 猴 Monkey | 鸡 Rooster | 狗 Dog | 猪 Pig。",
+          "examples": []
+        }
+      ],
+      "usage_note": "生肖专名对照总表（首字母大写，区别于日常通用动物词）：鼠 Rat、牛 Ox、虎 Tiger、兔 Rabbit、龙 Dragon (Loong)、蛇 Snake、马 Horse、羊 Goat/Sheep、猴 Monkey、鸡 Rooster、狗 Dog、猪 Pig。表达「……年」用 Year of the + 生肖专名（如 Year of the Ox）；「属……」用 born in the Year of the ...。",
+      "review_tier": "已经过人工初审",
+      "source_trust": "常规基础词（无需单列来源）",
+      "sources": [],
+      "source_urls": [],
+      "source_note": "用户 2026-12-24 指定新增（十二生肖总目与专名区分）",
+      "shard_overlap": "纯新增词条（00–63全库均未收录）",
+      "examples": []
+    },
+    {
+      "w": "生肖鼠",
+      "zh_cn": "生肖鼠",
+      "zh_tw": "生肖鼠",
+      "pinyin": "sheng1 xiao4 shu3",
+      "t": "Rat (1st sign of the Chinese zodiac; Year of the Rat)",
+      "senses": [
+        {
+          "pos": "n.",
+          "en": "the Rat (Chinese zodiac sign); Year of the Rat",
+          "zh_note": "十二生肖第一位（对应地支「子」）。英文固定用大写的 Rat（如 Year of the Rat / born in the Year of the Rat），而不使用指小型家鼠的通用词 mouse。",
+          "examples": []
+        }
+      ],
+      "usage_note": "通用词与生肖专名区分：日常「老鼠」可泛称 mouse/rat，但生肖固定用专名 Rat（Year of the Rat）。",
+      "review_tier": "已经过人工初审",
+      "source_trust": "常规基础词（无需单列来源）",
+      "sources": [],
+      "source_urls": [],
+      "source_note": "用户 2026-12-24 指定新增（十二生肖）",
+      "shard_overlap": "纯新增词条（00–63全库均未收录）",
+      "examples": []
+    },
+    {
+      "w": "生肖牛",
+      "zh_cn": "生肖牛",
+      "zh_tw": "生肖牛",
+      "pinyin": "sheng1 xiao4 niu2",
+      "t": "Ox (2nd sign of the Chinese zodiac; Year of the Ox)",
+      "senses": [
+        {
+          "pos": "n.",
+          "en": "the Ox (Chinese zodiac sign); Year of the Ox",
+          "zh_note": "十二生肖第二位（对应地支「丑」）。英文固定用大写的 Ox（如 Year of the Ox），不使用日常通用词 cow（母牛）、bull（公牛）或 cattle（牛群）。",
+          "examples": []
+        }
+      ],
+      "usage_note": "通用词与生肖专名区分：日常「牛」按性别与用途分 cow / bull / cattle / buffalo / ox，但生肖专名统一用 Ox（Year of the Ox）。",
+      "review_tier": "已经过人工初审",
+      "source_trust": "常规基础词（无需单列来源）",
+      "sources": [],
+      "source_urls": [],
+      "source_note": "用户 2026-12-24 指定新增（十二生肖）",
+      "shard_overlap": "纯新增词条（00–63全库均未收录）",
+      "examples": []
+    },
+    {
+      "w": "生肖虎",
+      "zh_cn": "生肖虎",
+      "zh_tw": "生肖虎",
+      "pinyin": "sheng1 xiao4 hu3",
+      "t": "Tiger (3rd sign of the Chinese zodiac; Year of the Tiger)",
+      "senses": [
+        {
+          "pos": "n.",
+          "en": "the Tiger (Chinese zodiac sign); Year of the Tiger",
+          "zh_note": "十二生肖第三位（对应地支「寅」）。生肖专名与通用词拼写相同，但生肖语境首字母大写 Tiger（Year of the Tiger）。",
+          "examples": []
+        }
+      ],
+      "usage_note": "通用词与生肖专名区分：日常用小写 tiger，生肖专名大写 Tiger（Year of the Tiger）。",
+      "review_tier": "已经过人工初审",
+      "source_trust": "常规基础词（无需单列来源）",
+      "sources": [],
+      "source_urls": [],
+      "source_note": "用户 2026-12-24 指定新增（十二生肖）",
+      "shard_overlap": "纯新增词条（00–63全库均未收录）",
+      "examples": []
+    },
+    {
+      "w": "生肖兔",
+      "zh_cn": "生肖兔",
+      "zh_tw": "生肖兔",
+      "pinyin": "sheng1 xiao4 tu4",
+      "t": "Rabbit (4th sign of the Chinese zodiac; Year of the Rabbit; occasionally Hare)",
+      "senses": [
+        {
+          "pos": "n.",
+          "en": "the Rabbit (Chinese zodiac sign); Year of the Rabbit",
+          "zh_note": "十二生肖第四位（对应地支「卯」）。英文生肖专名通行 Rabbit（Year of the Rabbit），偶见用 Hare（野兔），不用口语昵称 bunny。",
+          "examples": []
+        }
+      ],
+      "usage_note": "通用词与生肖专名区分：日常口语常见 bunny/rabbit/hare，生肖正式专名通行 Rabbit（偶作 Hare）。",
+      "review_tier": "已经过人工初审",
+      "source_trust": "常规基础词（无需单列来源）",
+      "sources": [],
+      "source_urls": [],
+      "source_note": "用户 2026-12-24 指定新增（十二生肖）",
+      "shard_overlap": "纯新增词条（00–63全库均未收录）",
+      "examples": []
+    },
+    {
+      "w": "生肖龍",
+      "zh_cn": "生肖龙",
+      "zh_tw": "生肖龍",
+      "pinyin": "sheng1 xiao4 long2",
+      "t": "Dragon (5th sign of the Chinese zodiac; Year of the Dragon; also Loong)",
+      "senses": [
+        {
+          "pos": "n.",
+          "en": "the Dragon / Loong (Chinese zodiac sign); Year of the Dragon",
+          "zh_note": "十二生肖第五位（对应地支「辰」）。国际通行译名作 Dragon（Year of the Dragon），近年中国对外传播亦常使用音译 Loong 以区分西方喷火恶龙意象。",
+          "examples": []
+        }
+      ],
+      "usage_note": "通用词与生肖专名区分：生肖国际通用大写 Dragon（Year of the Dragon），强调中华文化专属性时可用 Loong。",
+      "review_tier": "已经过人工初审",
+      "source_trust": "常规基础词（无需单列来源）",
+      "sources": [],
+      "source_urls": [],
+      "source_note": "用户 2026-12-24 指定新增（十二生肖）",
+      "shard_overlap": "纯新增词条（00–63全库均未收录）",
+      "examples": []
+    },
+    {
+      "w": "生肖蛇",
+      "zh_cn": "生肖蛇",
+      "zh_tw": "生肖蛇",
+      "pinyin": "sheng1 xiao4 she2",
+      "t": "Snake (6th sign of the Chinese zodiac; Year of the Snake; literary: Serpent)",
+      "senses": [
+        {
+          "pos": "n.",
+          "en": "the Snake (Chinese zodiac sign); Year of the Snake",
+          "zh_note": "十二生肖第六位（对应地支「巳」）。英文生肖专名通行 Snake（Year of the Snake），文学化表达偶用 Serpent。",
+          "examples": []
+        }
+      ],
+      "usage_note": "通用词与生肖专名区分：日常用小写 snake，生肖专名大写 Snake（Year of the Snake），文学语境偶作 Serpent。",
+      "review_tier": "已经过人工初审",
+      "source_trust": "常规基础词（无需单列来源）",
+      "sources": [],
+      "source_urls": [],
+      "source_note": "用户 2026-12-24 指定新增（十二生肖）",
+      "shard_overlap": "纯新增词条（00–63全库均未收录）",
+      "examples": []
+    },
+    {
+      "w": "生肖馬",
+      "zh_cn": "生肖马",
+      "zh_tw": "生肖馬",
+      "pinyin": "sheng1 xiao4 ma3",
+      "t": "Horse (7th sign of the Chinese zodiac; Year of the Horse)",
+      "senses": [
+        {
+          "pos": "n.",
+          "en": "the Horse (Chinese zodiac sign); Year of the Horse",
+          "zh_note": "十二生肖第七位（对应地支「午」）。英文固定用大写 Horse（Year of the Horse），不用特指性别或品种的 stallion / mare / pony。",
+          "examples": []
+        }
+      ],
+      "usage_note": "通用词与生肖专名区分：日常有 horse / stallion / mare / pony 等细分词，生肖统一用专名 Horse（Year of the Horse）。",
+      "review_tier": "已经过人工初审",
+      "source_trust": "常规基础词（无需单列来源）",
+      "sources": [],
+      "source_urls": [],
+      "source_note": "用户 2026-12-24 指定新增（十二生肖）",
+      "shard_overlap": "纯新增词条（00–63全库均未收录）",
+      "examples": []
+    },
+    {
+      "w": "生肖羊",
+      "zh_cn": "生肖羊",
+      "zh_tw": "生肖羊",
+      "pinyin": "sheng1 xiao4 yang2",
+      "t": "Goat; Sheep; Ram (8th sign of the Chinese zodiac; Year of the Goat / Sheep)",
+      "senses": [
+        {
+          "pos": "n.",
+          "en": "the Goat / Sheep / Ram (Chinese zodiac sign)",
+          "zh_note": "十二生肖第八位（对应地支「未」）。因中文「羊」不区分山羊与绵羊，英文生肖专名通行 Goat（山羊，现代民俗与学界较常见）或 Sheep（绵羊），亦偶作 Ram（公羊），不用 lamb（羔羊）。",
+          "examples": []
+        }
+      ],
+      "usage_note": "通用词与生肖专名区分：英语通用词严格区分 goat / sheep / ram / ewe / lamb，而生肖「羊」通行 Goat 或 Sheep（偶用 Ram），不用 lamb。",
+      "review_tier": "已经过人工初审",
+      "source_trust": "常规基础词（无需单列来源）",
+      "sources": [],
+      "source_urls": [],
+      "source_note": "用户 2026-12-24 指定新增（十二生肖）",
+      "shard_overlap": "纯新增词条（00–63全库均未收录）",
+      "examples": []
+    },
+    {
+      "w": "生肖猴",
+      "zh_cn": "生肖猴",
+      "zh_tw": "生肖猴",
+      "pinyin": "sheng1 xiao4 hou2",
+      "t": "Monkey (9th sign of the Chinese zodiac; Year of the Monkey)",
+      "senses": [
+        {
+          "pos": "n.",
+          "en": "the Monkey (Chinese zodiac sign); Year of the Monkey",
+          "zh_note": "十二生肖第九位（对应地支「申」）。英文固定用大写 Monkey（Year of the Monkey），不用 ape（猿）。",
+          "examples": []
+        }
+      ],
+      "usage_note": "通用词与生肖专名区分：日常猴类称 monkey（区别于 ape），生肖专名固定用大写 Monkey（Year of the Monkey）。",
+      "review_tier": "已经过人工初审",
+      "source_trust": "常规基础词（无需单列来源）",
+      "sources": [],
+      "source_urls": [],
+      "source_note": "用户 2026-12-24 指定新增（十二生肖）",
+      "shard_overlap": "纯新增词条（00–63全库均未收录）",
+      "examples": []
+    },
+    {
+      "w": "生肖雞",
+      "zh_cn": "生肖鸡",
+      "zh_tw": "生肖雞",
+      "pinyin": "sheng1 xiao4 ji1",
+      "t": "Rooster (10th sign of the Chinese zodiac; Year of the Rooster; BrE occasionally Cockerel)",
+      "senses": [
+        {
+          "pos": "n.",
+          "en": "the Rooster (Chinese zodiac sign); Year of the Rooster",
+          "zh_note": "十二生肖第十位（对应地支「酉」）。英文生肖专名固定用大写的 Rooster（公鸡，Year of the Rooster），不使用泛指家禽/鸡肉的 chicken 或母鸡 hen，亦避免歧义词 cock。",
+          "examples": []
+        }
+      ],
+      "usage_note": "通用词与生肖专名区分：日常「鸡」泛称 chicken / hen / chick，但生肖专名固定用 Rooster（Year of the Rooster），不可译作 Year of the Chicken。",
+      "review_tier": "已经过人工初审",
+      "source_trust": "常规基础词（无需单列来源）",
+      "sources": [],
+      "source_urls": [],
+      "source_note": "用户 2026-12-24 指定新增（十二生肖）",
+      "shard_overlap": "纯新增词条（00–63全库均未收录）",
+      "examples": []
+    },
+    {
+      "w": "生肖狗",
+      "zh_cn": "生肖狗",
+      "zh_tw": "生肖狗",
+      "pinyin": "sheng1 xiao4 gou3",
+      "t": "Dog (11th sign of the Chinese zodiac; Year of the Dog)",
+      "senses": [
+        {
+          "pos": "n.",
+          "en": "the Dog (Chinese zodiac sign); Year of the Dog",
+          "zh_note": "十二生肖第十一位（对应地支「戌」）。英文固定用大写 Dog（Year of the Dog），不用口语昵称 puppy 或 hound。",
+          "examples": []
+        }
+      ],
+      "usage_note": "通用词与生肖专名区分：日常有 dog / puppy / hound 等，生肖专名固定用大写 Dog（Year of the Dog）。",
+      "review_tier": "已经过人工初审",
+      "source_trust": "常规基础词（无需单列来源）",
+      "sources": [],
+      "source_urls": [],
+      "source_note": "用户 2026-12-24 指定新增（十二生肖）",
+      "shard_overlap": "纯新增词条（00–63全库均未收录）",
+      "examples": []
+    },
+    {
+      "w": "生肖豬",
+      "zh_cn": "生肖猪",
+      "zh_tw": "生肖豬",
+      "pinyin": "sheng1 xiao4 zhu1",
+      "t": "Pig (12th sign of the Chinese zodiac; Year of the Pig; also Boar)",
+      "senses": [
+        {
+          "pos": "n.",
+          "en": "the Pig / Boar (Chinese zodiac sign); Year of the Pig",
+          "zh_note": "十二生肖第十二位（对应地支「亥」）。英文生肖专名通行 Pig（Year of the Pig），日本及部分西方文化语境亦译作 Boar（野猪），不用 hog / swine / pork。",
+          "examples": []
+        }
+      ],
+      "usage_note": "通用词与生肖专名区分：日常有 pig / hog / swine / sow / boar 等，生肖专名通行 Pig（偶作 Boar），不用 swine 或 hog。",
+      "review_tier": "已经过人工初审",
+      "source_trust": "常规基础词（无需单列来源）",
+      "sources": [],
+      "source_urls": [],
+      "source_note": "用户 2026-12-24 指定新增（十二生肖）",
+      "shard_overlap": "纯新增词条（00–63全库均未收录）",
+      "examples": []
+    },
+    {
+      "w": "奧丁",
+      "zh_cn": "奥丁",
+      "zh_tw": "奧丁",
+      "pinyin": "ao4 ding1",
+      "t": "Odin (chief god of Norse mythology; Allfather)",
+      "senses": [
+        {
+          "pos": "n.",
+          "en": "Odin (Old Norse: Óðinn; chief of the Aesir gods)",
+          "zh_note": "北欧神话阿萨神族（Aesir）主神与众神之父（Allfather），司掌智慧、战争、诗歌、魔法与死亡，伴随双鸦胡金（Huginn）与雾尼（Muninn）。",
+          "examples": []
+        }
+      ],
+      "usage_note": "北欧神话主神专名，古诺尔斯语 Óðinn，英文标准拼写 Odin（英语星期三 Wednesday 词源即来自其古英语名 Wōden）。",
+      "review_tier": "已经过人工初审",
+      "source_trust": "常规基础词（无需单列来源）",
+      "sources": [],
+      "source_urls": [],
+      "source_note": "用户 2026-12-24 指定新增（北欧神话诸神）",
+      "shard_overlap": "纯新增词条（00–63全库均未收录）",
+      "examples": []
+    },
+    {
+      "w": "索爾",
+      "zh_cn": "索尔",
+      "zh_tw": "索爾",
+      "pinyin": "suo3 er3",
+      "t": "Thor (Norse god of thunder) | sol / G (musical solfège)",
+      "senses": [
+        {
+          "pos": "n.",
+          "en": "Thor (Old Norse: Þórr; Norse god of thunder, lightning, and protection)",
+          "zh_note": "北欧神话雷神（亦常译「托尔」），奥丁之子，手持雷神之锤妙尔尼尔（Mjölnir），守护阿斯加德与人类世界米德加尔特。",
+          "examples": []
+        },
+        {
+          "pos": "n.",
+          "en": "sol; G (fifth note of the musical solfège scale)",
+          "zh_note": "音乐唱名，指五线谱或简谱中的 G 音（sol / 5）。",
+          "examples": []
+        }
+      ],
+      "usage_note": "北欧神话雷神专名，大陆神话译著亦常译「托尔」，英文 Thor（英语星期四 Thursday 词源即来自 Thor）；另兼音乐唱名 sol (G) 义。",
+      "review_tier": "已经过人工初审",
+      "source_trust": "常规基础词（无需单列来源）",
+      "sources": [],
+      "source_urls": [],
+      "source_note": "用户 2026-12-24 指定新增（北欧神话诸神）",
+      "shard_overlap": "已存在于 zh-en-30[1385] (原译: G，音乐唱名义)，合并时补充北欧雷神主义并保留唱名义",
+      "examples": []
+    },
+    {
+      "w": "洛基",
+      "zh_cn": "洛基",
+      "zh_tw": "洛基",
+      "pinyin": "luo4 ji1",
+      "t": "Loki (Norse god of mischief and trickery)",
+      "senses": [
+        {
+          "pos": "n.",
+          "en": "Loki (Norse trickster god and shapeshifter)",
+          "zh_note": "北欧神话诡计、变形与恶作剧之神，巨人族血统却与奥丁结为义兄弟，既是诸神的帮手也是诸神黄昏（Ragnarök）的关键推手。",
+          "examples": []
+        }
+      ],
+      "usage_note": "北欧神话专名，英文拼写 Loki，注意与地理专名「落基山脉」（Rocky Mountains）区分。",
+      "review_tier": "已经过人工初审",
+      "source_trust": "常规基础词（无需单列来源）",
+      "sources": [],
+      "source_urls": [],
+      "source_note": "用户 2026-12-24 指定新增（北欧神话诸神）",
+      "shard_overlap": "纯新增词条（00–63全库均未收录）",
+      "examples": []
+    },
+    {
+      "w": "弗麗嘉",
+      "zh_cn": "弗丽嘉",
+      "zh_tw": "弗麗嘉",
+      "pinyin": "fu2 li4 jia1",
+      "t": "Frigg (Norse goddess of marriage, motherhood, and foresight; wife of Odin)",
+      "senses": [
+        {
+          "pos": "n.",
+          "en": "Frigg (queen of the Aesir gods in Norse mythology)",
+          "zh_note": "北欧神话阿萨神后、奥丁之妻，司掌婚姻、母性与预知，亦译「弗里嘉」，注意与华纳神族女神「芙蕾雅」（Freyja）区分。",
+          "examples": []
+        }
+      ],
+      "usage_note": "北欧神话天后专名，英文 Frigg（英语星期五 Friday 词源即来自 Frigg / Frīge）。",
+      "review_tier": "已经过人工初审",
+      "source_trust": "常规基础词（无需单列来源）",
+      "sources": [],
+      "source_urls": [],
+      "source_note": "用户 2026-12-24 指定新增（北欧神话诸神）",
+      "shard_overlap": "纯新增词条（00–63全库均未收录）",
+      "examples": []
+    },
+    {
+      "w": "芙蕾雅",
+      "zh_cn": "芙蕾雅",
+      "zh_tw": "芙蕾雅",
+      "pinyin": "fu2 lei3 ya3",
+      "t": "Freyja; Freya (Norse goddess of love, beauty, fertility, war, and seidhr magic)",
+      "senses": [
+        {
+          "pos": "n.",
+          "en": "Freyja / Freya (Vanir goddess of love, beauty, fertility, and magic)",
+          "zh_note": "北欧神话华纳神族（Vanir）女神，弗雷之妹，司掌爱情、美貌、丰饶、魔法（塞德法术）与战死者英灵（统领半数阵亡勇士归于弗尔克范格）。",
+          "examples": []
+        }
+      ],
+      "usage_note": "北欧神话专名，亦译「弗蕾亚」，英文学术多作 Freyja，通俗常作 Freya。",
+      "review_tier": "已经过人工初审",
+      "source_trust": "常规基础词（无需单列来源）",
+      "sources": [],
+      "source_urls": [],
+      "source_note": "用户 2026-12-24 指定新增（北欧神话诸神）",
+      "shard_overlap": "纯新增词条（00–63全库均未收录）",
+      "examples": []
+    },
+    {
+      "w": "弗雷",
+      "zh_cn": "弗雷",
+      "zh_tw": "弗雷",
+      "pinyin": "fu2 lei2",
+      "t": "Freyr; Frey (Norse god of fertility, prosperity, sunshine, and fair weather)",
+      "senses": [
+        {
+          "pos": "n.",
+          "en": "Freyr / Frey (Vanir god of fertility, peace, and prosperity)",
+          "zh_note": "北欧神话华纳神族（Vanir）主神之一，芙蕾雅之兄、尼奥尔德之子，司掌丰饶、和平、阳光与良辰，统治精灵之乡亚尔夫海姆（Álfheimr）。",
+          "examples": []
+        }
+      ],
+      "usage_note": "北欧神话丰饶之神专名，古诺尔斯语 Freyr，英文作 Freyr 或 Frey。",
+      "review_tier": "已经过人工初审",
+      "source_trust": "常规基础词（无需单列来源）",
+      "sources": [],
+      "source_urls": [],
+      "source_note": "用户 2026-12-24 指定新增（北欧神话诸神）",
+      "shard_overlap": "纯新增词条（00–63全库均未收录）",
+      "examples": []
+    },
+    {
+      "w": "提爾",
+      "zh_cn": "提尔",
+      "zh_tw": "提爾",
+      "pinyin": "ti2 er3",
+      "t": "Tyr (Norse god of war, law, and heroic justice)",
+      "senses": [
+        {
+          "pos": "n.",
+          "en": "Tyr (Old Norse: Týr; Norse god of war, justice, and oaths)",
+          "zh_note": "北欧神话战神与司法正义之神，为捆绑巨狼芬里尔（Fenrir）而牺牲右手，以勇毅守信著称。",
+          "examples": []
+        }
+      ],
+      "usage_note": "北欧神话战神专名，英文 Tyr / Týr（英语星期二 Tuesday 词源即来自其古英语名 Tīw）。",
+      "review_tier": "已经过人工初审",
+      "source_trust": "常规基础词（无需单列来源）",
+      "sources": [],
+      "source_urls": [],
+      "source_note": "用户 2026-12-24 指定新增（北欧神话诸神）",
+      "shard_overlap": "纯新增词条（00–63全库均未收录）",
+      "examples": []
+    },
+    {
+      "w": "海姆達爾",
+      "zh_cn": "海姆达尔",
+      "zh_tw": "海姆達爾",
+      "pinyin": "hai3 mu3 da2 er3",
+      "t": "Heimdall (watchman of the Norse gods and guardian of the Bifröst rainbow bridge)",
+      "senses": [
+        {
+          "pos": "n.",
+          "en": "Heimdall (Old Norse: Heimdallr; guardian of Bifröst)",
+          "zh_note": "北欧神话阿斯加德的守望之神，驻守彩虹桥（Bifröst），目力与听力极佳，手持加拉尔号角（Gjallarhorn），将于诸神黄昏来临时吹响警报。",
+          "examples": []
+        }
+      ],
+      "usage_note": "北欧神话守门神专名，英文通行 Heimdall，古诺尔斯语作 Heimdallr。",
+      "review_tier": "已经过人工初审",
+      "source_trust": "常规基础词（无需单列来源）",
+      "sources": [],
+      "source_urls": [],
+      "source_note": "用户 2026-12-24 指定新增（北欧神话诸神）",
+      "shard_overlap": "纯新增词条（00–63全库均未收录）",
+      "examples": []
+    },
+    {
+      "w": "巴德爾",
+      "zh_cn": "巴德尔",
+      "zh_tw": "巴德爾",
+      "pinyin": "ba1 de2 er3",
+      "t": "Baldr; Balder (Norse god of light, purity, and joy)",
+      "senses": [
+        {
+          "pos": "n.",
+          "en": "Baldr / Balder (son of Odin and Frigg; Norse god of light and beauty)",
+          "zh_note": "北欧神话光明、纯洁与喜悦之神，奥丁与弗丽嘉之子，因洛基设局死于槲寄生枝箭下，其陨落成为诸神黄昏的前奏。",
+          "examples": []
+        }
+      ],
+      "usage_note": "北欧神话光明之神专名，英文作 Baldr 或 Balder。",
+      "review_tier": "已经过人工初审",
+      "source_trust": "常规基础词（无需单列来源）",
+      "sources": [],
+      "source_urls": [],
+      "source_note": "用户 2026-12-24 指定新增（北欧神话诸神）",
+      "shard_overlap": "纯新增词条（00–63全库均未收录）",
+      "examples": []
+    },
+    {
+      "w": "赫爾",
+      "zh_cn": "赫尔",
+      "zh_tw": "赫爾",
+      "pinyin": "he4 er3",
+      "t": "Hel; Hela (Norse goddess of the underworld and ruler of Helheim)",
+      "senses": [
+        {
+          "pos": "n.",
+          "en": "Hel (Norse goddess of death and the underworld realm of the same name)",
+          "zh_note": "北欧神话冥界女王（亦译「海拉」），洛基与女巨人安格尔伯达之女，掌管亡灵国度冥界赫尔海姆（Helheim），收容非战死之亡魂。",
+          "examples": []
+        }
+      ],
+      "usage_note": "北欧神话冥界女神专名，古诺尔斯语及英文神话正名作 Hel（漫威等流行文化多作 Hela / 海拉）。",
+      "review_tier": "已经过人工初审",
+      "source_trust": "常规基础词（无需单列来源）",
+      "sources": [],
+      "source_urls": [],
+      "source_note": "用户 2026-12-24 指定新增（北欧神话诸神）",
+      "shard_overlap": "纯新增词条（00–63全库均未收录）",
+      "examples": []
+    },
+    {
+      "w": "伊登",
+      "zh_cn": "伊登",
+      "zh_tw": "伊登",
+      "pinyin": "yi1 deng1",
+      "t": "Idunn; Idun (Norse goddess of youth and keeper of the golden apples)",
+      "senses": [
+        {
+          "pos": "n.",
+          "en": "Idunn / Idun (Old Norse: Iðunn; keeper of the apples of immortality)",
+          "zh_note": "北欧神话青春女神（亦译「伊敦」），诗歌之神布拉吉之妻，掌管令众神永葆青春的金苹果。",
+          "examples": []
+        }
+      ],
+      "usage_note": "北欧神话青春女神专名，亦译「伊敦」，英文作 Idunn / Idun（古诺尔斯语 Iðunn）。",
+      "review_tier": "已经过人工初审",
+      "source_trust": "常规基础词（无需单列来源）",
+      "sources": [],
+      "source_urls": [],
+      "source_note": "用户 2026-12-24 指定新增（北欧神话诸神）",
+      "shard_overlap": "纯新增词条（00–63全库均未收录）",
+      "examples": []
+    },
+    {
+      "w": "尼奧爾德",
+      "zh_cn": "尼奥尔德",
+      "zh_tw": "尼奧爾德",
+      "pinyin": "ni2 ao4 er3 de2",
+      "t": "Njord; Njörðr (Norse god of the sea, wind, seafaring, and wealth)",
+      "senses": [
+        {
+          "pos": "n.",
+          "en": "Njord / Njörðr (Vanir god of the sea, wind, fishing, and prosperity)",
+          "zh_note": "北欧神话华纳神族海神与风神，弗雷与芙蕾雅之父，司掌海洋、航海、渔业与财富。",
+          "examples": []
+        }
+      ],
+      "usage_note": "北欧神话海神专名，英文通用 Njord，古诺尔斯语作 Njörðr。",
+      "review_tier": "已经过人工初审",
+      "source_trust": "常规基础词（无需单列来源）",
+      "sources": [],
+      "source_urls": [],
+      "source_note": "用户 2026-12-24 指定新增（北欧神话诸神）",
+      "shard_overlap": "纯新增词条（00–63全库均未收录）",
+      "examples": []
+    },
+    {
+      "w": "布拉吉",
+      "zh_cn": "布拉吉",
+      "zh_tw": "布拉吉",
+      "pinyin": "bu4 la1 ji2",
+      "t": "Bragi (Norse god of poetry, eloquence, and skaldic music)",
+      "senses": [
+        {
+          "pos": "n.",
+          "en": "Bragi (Norse god of poetry and music; husband of Idunn)",
+          "zh_note": "北欧神话诗歌、音乐与雄辩之神，青春女神伊登之夫，被尊为吟游诗人（skald）的守护神。",
+          "examples": []
+        }
+      ],
+      "usage_note": "北欧神话诗歌之神专名，英文拼写 Bragi。",
+      "review_tier": "已经过人工初审",
+      "source_trust": "常规基础词（无需单列来源）",
+      "sources": [],
+      "source_urls": [],
+      "source_note": "用户 2026-12-24 指定新增（北欧神话诸神）",
+      "shard_overlap": "纯新增词条（00–63全库均未收录）",
+      "examples": []
+    },
+    {
+      "w": "斯卡蒂",
+      "zh_cn": "斯卡蒂",
+      "zh_tw": "斯卡蒂",
+      "pinyin": "si1 ka3 di4",
+      "t": "Skadi; Skaði (Norse goddess of winter, mountains, skiing, and bowhunting)",
+      "senses": [
+        {
+          "pos": "n.",
+          "en": "Skadi / Skaði (Norse giantess and goddess of winter and hunting)",
+          "zh_note": "北欧神话冬季、山岳、滑雪与弓猎女神（亦译「丝卡蒂」），出身霜巨人族，曾与海神尼奥尔德联姻。",
+          "examples": []
+        }
+      ],
+      "usage_note": "北欧神话冬神专名，英文作 Skadi / Skaði。",
+      "review_tier": "已经过人工初审",
+      "source_trust": "常规基础词（无需单列来源）",
+      "sources": [],
+      "source_urls": [],
+      "source_note": "用户 2026-12-24 指定新增（北欧神话诸神）",
+      "shard_overlap": "纯新增词条（00–63全库均未收录）",
+      "examples": []
+    },
+    {
+      "w": "瓦爾基里",
+      "zh_cn": "瓦尔基里",
+      "zh_tw": "瓦爾基里",
+      "pinyin": "wa3 er3 ji1 li3",
+      "t": "Valkyrie (Norse female warrior spirits who choose the slain for Valhalla)",
+      "senses": [
+        {
+          "pos": "n.",
+          "en": "Valkyrie (Old Norse: Valkyrja; 'chooser of the slain')",
+          "zh_note": "北欧神话女武神（意译「女武神」，音译「瓦尔基里」），奉奥丁之命巡视战场，甄选英勇战死的勇士英灵引领至英灵殿（Valhalla）。",
+          "examples": []
+        }
+      ],
+      "usage_note": "北欧神话专名，古诺尔斯语原意为「甄选战死者之人」，中文常意译「女武神」或音译「瓦尔基里」。",
+      "review_tier": "已经过人工初审",
+      "source_trust": "常规基础词（无需单列来源）",
+      "sources": [],
+      "source_urls": [],
+      "source_note": "用户 2026-12-24 指定新增（北欧神话诸神）",
+      "shard_overlap": "纯新增词条（00–63全库均未收录）",
+      "examples": []
+    },
+    {
+      "w": "鐘錶",
+      "zh_cn": "钟表",
+      "zh_tw": "鐘錶",
+      "pinyin": "zhong1 biao3",
+      "t": "clocks and watches; timepieces; horology (everyday/industry)",
+      "senses": [
+        {
+          "pos": "n.",
+          "en": "clocks and watches; timepieces (everyday/horology)",
+          "zh_note": "日常与制表业高频统称，泛指各类计时器（座钟、挂钟、手表、怀表等）；专业制表工艺与行业亦可对应 horology / watchmaking。",
+          "examples": []
+        }
+      ],
+      "usage_note": "日常与制表业高频统称，泛指座钟、挂钟、手表、怀表等各类计时器（简体作「钟表」，繁体多作「鐘錶」）。",
+      "review_tier": "已经过人工初审",
+      "source_trust": "常规基础词（无需单列来源）",
+      "sources": [],
+      "source_urls": [],
+      "source_note": "用户 2026-12-27 指定新增",
+      "shard_overlap": "纯新增词条（00–63全库均未收录）",
+      "examples": []
+    },
+    {
+      "w": "惡性通貨膨脹",
+      "zh_cn": "恶性通货膨胀",
+      "zh_tw": "惡性通貨膨脹",
+      "pinyin": "e4 xing4 tong1 huo4 peng2 zhang4",
+      "t": "hyperinflation (macroeconomics: rapid, excessive, and out-of-control general price increases, commonly abbreviated as 惡性通脹)",
+      "senses": [
+        {
+          "pos": "n.",
+          "en": "hyperinflation (macroeconomics/finance)",
+          "zh_note": "宏观经济学核心术语（简称「恶性通胀」，台湾亦称「恶性通膨」），指物价总水平以失控速度飙升、货币购买力急剧崩溃的极端通胀状态（学界常以月通胀率超过 50% 作为经典界定标准）。",
+          "examples": []
+        }
+      ],
+      "usage_note": "宏观经济学核心术语，简称「恶性通胀」（台湾常用「恶性通膨」），对应标准英文术语 hyperinflation。",
+      "review_tier": "已经过人工初审",
+      "source_trust": "常规基础词（无需单列来源）",
+      "sources": [],
+      "source_urls": [],
+      "source_note": "用户 2026-12-27 指定新增（含简称：恶性通胀）",
+      "shard_overlap": "纯新增词条（00–63全库均未收录）",
+      "examples": []
+    },
+    {
+      "w": "蟾宮折桂",
+      "zh_cn": "蟾宫折桂",
+      "zh_tw": "蟾宮折桂",
+      "pinyin": "chan2 gong1 zhe2 gui4",
+      "t": "to pluck osmanthus in the Moon Palace; to pass the imperial examinations with top honors; to achieve academic or competitive triumph (classical idiom)",
+      "senses": [
+        {
+          "pos": "idiom",
+          "en": "to pass the imperial examinations with distinction; to win top academic honors (lit. to pluck an osmanthus branch in the Moon Palace)",
+          "zh_note": "中国传统吉祥成语，「蟾宫」指月宫，神话传说月中有桂树，古人以「蟾宫折桂」比喻科举登第、金榜题名，现常用于祝贺考学夺魁或竞赛折桂。",
+          "examples": []
+        }
+      ],
+      "usage_note": "中国传统吉祥成语，原指科举登第、金榜题名，现代常用于祝贺中榜夺魁、学业有成。",
+      "review_tier": "已经过人工初审",
+      "source_trust": "常规基础词（无需单列来源）",
+      "sources": [],
+      "source_urls": [],
+      "source_note": "用户 2026-12-27 指定新增",
+      "shard_overlap": "已存在于 zh-en-36[1601]（L1快车道），合并时覆盖升级",
+      "examples": []
+    },
+    {
+      "w": "印鈔抵債",
+      "zh_cn": "印钞抵债",
+      "zh_tw": "印鈔抵債",
+      "pinyin": "yin4 chao1 di3 zhai4",
+      "t": "debt monetization; monetizing public debt; printing money to pay off debt (macroeconomics/public finance)",
+      "senses": [
+        {
+          "pos": "v. / n.",
+          "en": "debt monetization; printing money to finance or pay off government debt (macroeconomics/public finance)",
+          "zh_note": "宏观经济与财政金融常用语，指政府通过中央银行增发货币（财政赤字货币化）来偿还或稀释公共债务的做法，过度实施极易引发高通胀甚至恶性通胀。",
+          "examples": []
+        }
+      ],
+      "usage_note": "宏观经济与财政金融高频词，正式经济学表述对应「债务货币化 / 财政赤字货币化」（debt monetization / monetizing debt），媒体语境常直译 printing money to pay off debt。",
+      "review_tier": "已经过人工初审",
+      "source_trust": "常规基础词（无需单列来源）",
+      "sources": [],
+      "source_urls": [],
+      "source_note": "用户 2026-12-27 指定新增",
+      "shard_overlap": "纯新增词条（00–63全库均未收录）",
+      "examples": []
+    },
+    {
+      "w": "懷錶",
+      "zh_cn": "怀表",
+      "zh_tw": "懷錶",
+      "pinyin": "huai2 biao3",
+      "t": "pocket watch (horology/everyday: portable watch designed to be carried in a pocket, often attached to a fob chain)",
+      "senses": [
+        {
+          "pos": "n.",
+          "en": "pocket watch (horology/everyday)",
+          "zh_note": "日常与制表业名词，指配表链、放于衣袋中随身携带的便携式机械或石英计时表（简体作「怀表」，繁体作「懷錶」）。",
+          "examples": []
+        }
+      ],
+      "usage_note": "日常与制表业高频名词，指放于衣袋中随身携带的便携式计时表（英文标准词 pocket watch）。",
+      "review_tier": "已经过人工初审",
+      "source_trust": "常规基础词（无需单列来源）",
+      "sources": [],
+      "source_urls": [],
+      "source_note": "用户 2026-12-27 指定新增",
+      "shard_overlap": "已存在于 zh-en-35[795]（L1快车道），合并时覆盖升级",
+      "examples": []
+    },
+    {
+      "w": "摩擦性失業",
+      "zh_cn": "摩擦性失业",
+      "zh_tw": "摩擦性失業",
+      "pinyin": "mo2 ca1 xing4 shi1 ye4",
+      "t": "frictional unemployment (labor economics: short-term temporary unemployment occurring as workers transition between jobs or enter the labor force)",
+      "senses": [
+        {
+          "pos": "n.",
+          "en": "frictional unemployment (macroeconomics/labor economics)",
+          "zh_note": "宏观经济学与劳动经济学核心术语，指劳动者在更换工作、毕业初入职场或求职匹配过程中因信息不完全与搜寻耗时而产生的短期、自愿或过渡性失业（与「结构性失业」「周期性失业」并称）。",
+          "examples": []
+        }
+      ],
+      "usage_note": "宏观经济学与劳动经济学核心术语，指求职匹配与岗位转换过程中自然发生的短期过渡性失业（与「结构性失业」structural unemployment、「周期性失业」cyclical unemployment 并称）。",
+      "review_tier": "已经过人工初审",
+      "source_trust": "常规基础词（无需单列来源）",
+      "sources": [],
+      "source_urls": [],
+      "source_note": "用户 2026-12-27 指定新增",
+      "shard_overlap": "纯新增词条（00–63全库均未收录）",
+      "examples": []
+    }
+  ]
+}
