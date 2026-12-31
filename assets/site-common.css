@@ -165,3 +165,12 @@ header .brand small { font-size: 10px; letter-spacing: .16em; }
   html { scroll-behavior: auto; }
   .bw-nav-dropdown > summary::after { transition: none; }
 }
+
+
+/* V1.2 homepage header wrap: keep the brand on row one and the full nav on row two on narrow screens. */
+@media (max-width: 720px) {
+  header .navigation { flex-wrap: wrap; padding-top: 9px; padding-bottom: 9px; }
+  header .navigation > .brand { flex: 0 0 auto; }
+  header .navigation > .bw-site-nav { flex: 1 0 100%; width: 100%; }
+}
+.bw-nav-menu a small { display: block; margin-top: 3px; color: #87968b; font-size: 10px; font-weight: 400; line-height: 1.4; }

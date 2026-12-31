@@ -1,11 +1,11 @@
-/* BearWiki shared navigation — V1.1 */
+/* BearWiki shared navigation — V1.3 */
 (() => {
   "use strict";
   const currentScript = document.currentScript;
   if (!currentScript || !currentScript.src) return;
   const base = new URL("../", currentScript.src);
   const url = (path) => new URL(path, base).pathname;
-  const withHash = (path, hash) => url(path) + (hash || "");
+  const withQuery = (path, query) => url(path) + (query ? "?" + query : "");
   const nav = document.querySelector("header nav");
   if (!nav) return;
 
@@ -17,7 +17,7 @@
   const isKnowledge = matches("knowledge/");
   const isEntertainment = matches("entertainment/");
 
-  const link = (label, href, extra = "") => `<a href="${href}" ${extra}>${label}</a>`;
+  const link = (label, href, extra = "") => `<a href="${href}" target="_blank" rel="noopener noreferrer" ${extra}>${label}</a>`;
   const dropdown = (label, active, items) => `
     <details class="bw-nav-dropdown">
       <summary ${active ? 'aria-current="page"' : ""}>${label}</summary>
@@ -26,8 +26,9 @@
 
   const dictionaryItems = [
     link("全部词典", url("dictionary/"), 'class="bw-menu-all"'),
-    link("汉英 / 英汉检索", withHash("dictionary/", "#direction")),
-    link("英英释义", withHash("dictionary/", "#direction"))
+    link("汉英检索", withQuery("dictionary/", "direction=zh-en")),
+    link("英汉检索", withQuery("dictionary/", "direction=en-zh")),
+    link("英英释义", withQuery("dictionary/", "direction=en-en"))
   ];
   const glossaryItems = [
     link("全部领域", url("glossaries/"), 'class="bw-menu-all"'),
@@ -49,11 +50,22 @@
     dropdown("通用词典", isDictionary, dictionaryItems),
     dropdown("英中术语", isGlossary, glossaryItems),
     dropdown("知识专题", isKnowledge, knowledgeItems),
-    link("娱乐", url("entertainment/horizon-riders/"), isEntertainment ? 'aria-current="page"' : "")
+    dropdown("娱乐", isEntertainment, [
+      link("全部游戏", url("")+"#entertainment", 'class="bw-menu-all"'),
+      link("极境飞驰 · 摩托竞速", url("entertainment/horizon-riders/")),
+      link("词炮防线 · 英语打字", url("entertainment/word-turret/"))
+    ])
   ].join("");
 
   const menus = [...nav.querySelectorAll(".bw-nav-dropdown")];
   menus.forEach((menu) => menu.addEventListener("toggle", () => {
+    if (menu.open) {
+      const panel = menu.querySelector(".bw-nav-menu");
+      panel.style.transform = "";
+      const r = panel.getBoundingClientRect();
+      const dx = Math.max(8-r.left, Math.min(0, document.documentElement.clientWidth-8-r.right));
+      panel.style.transform = "translateX("+dx+"px)";
+    }
     if (menu.open) menus.filter((other) => other !== menu).forEach((other) => { other.open = false; });
   }));
   document.addEventListener("click", (event) => {
@@ -63,7 +75,7 @@
     if (event.key === "Escape") menus.forEach((menu) => { menu.open = false; });
   });
 
-  // Preserve direct menu shortcuts to the dictionary's existing direction selector.
+  // Apply the requested dictionary direction when a navigation shortcut is used.
   const params = new URLSearchParams(location.search);
   const direction = params.get("direction");
   if (isDictionary && direction) {
