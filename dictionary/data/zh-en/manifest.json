@@ -1,6 +1,95 @@
 {
-  "version": "1.0",
-  "shards": [
-    "zh-en-00.json"
-  ]
+  "version": "2.0",
+  "mode": "merged_index",
+  "index": "indexes/zh-en-00-19.json",
+  "origins": {
+    "shard_00": {
+      "file": "shards/zh-en-00.json",
+      "group": "shard_entries"
+    },
+    "new_entry": {
+      "file": "shards/zh-en-00.json",
+      "group": "new_entries"
+    },
+    "shard_01": {
+      "file": "shards/zh-en-01.json",
+      "group": "shard_entries"
+    },
+    "shard_02": {
+      "file": "shards/zh-en-02.json",
+      "group": "shard_entries"
+    },
+    "shard_03": {
+      "file": "shards/zh-en-03.json",
+      "group": "shard_entries"
+    },
+    "shard_04": {
+      "file": "shards/zh-en-04.json",
+      "group": "shard_entries"
+    },
+    "shard_05": {
+      "file": "shards/zh-en-05.json",
+      "group": "shard_entries"
+    },
+    "shard_06": {
+      "file": "shards/zh-en-06.json",
+      "group": "shard_entries"
+    },
+    "shard_07": {
+      "file": "shards/zh-en-07.json",
+      "group": "shard_entries"
+    },
+    "shard_08": {
+      "file": "shards/zh-en-08.json",
+      "group": "shard_entries"
+    },
+    "shard_09": {
+      "file": "shards/zh-en-09.json",
+      "group": "shard_entries"
+    },
+    "shard_10": {
+      "file": "shards/zh-en-10.json",
+      "group": "shard_entries"
+    },
+    "shard_11": {
+      "file": "shards/zh-en-11.json",
+      "group": "shard_entries"
+    },
+    "shard_12": {
+      "file": "shards/zh-en-12.json",
+      "group": "shard_entries"
+    },
+    "shard_13": {
+      "file": "shards/zh-en-13.json",
+      "group": "shard_entries"
+    },
+    "shard_14": {
+      "file": "shards/zh-en-14.json",
+      "group": "shard_entries"
+    },
+    "shard_15": {
+      "file": "shards/zh-en-15.json",
+      "group": "shard_entries"
+    },
+    "shard_16": {
+      "file": "shards/zh-en-16.json",
+      "group": "shard_entries"
+    },
+    "shard_17": {
+      "file": "shards/zh-en-17.json",
+      "group": "shard_entries"
+    },
+    "shard_18": {
+      "file": "shards/zh-en-18.json",
+      "group": "shard_entries"
+    },
+    "shard_19": {
+      "file": "shards/zh-en-19.json",
+      "group": "shard_entries"
+    },
+    "new_entry_pool_v1.6": {
+      "file": "shards/new_entry_pool_v1.6.json",
+      "group": "new_entries"
+    }
+  }
 }
